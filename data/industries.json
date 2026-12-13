@@ -1,0 +1,19 @@
+[
+  { "id": "internet", "name": "互联网 / 科技", "en": "INTERNET & TECH", "color": "#2F6BFF", "desc": "产品、平台与数字服务，运营和增长岗位最密集的赛道。" },
+  { "id": "electronics", "name": "电子 / 半导体 / 通信", "en": "ELECTRONICS & SEMICONDUCTOR", "color": "#7C3AED", "desc": "芯片、通信与硬件制造，技术密集、产业链长。" },
+  { "id": "energy", "name": "能源 / 电力 / 化工", "en": "ENERGY & CHEMICALS", "color": "#D97706", "desc": "能源、电力与化工，央国企集中，周期性强。" },
+  { "id": "manufacturing", "name": "制造 / 工业 / 材料", "en": "MANUFACTURING & MATERIALS", "color": "#475569", "desc": "工业、材料与装备制造，民企 500 强的主力板块。" },
+  { "id": "auto", "name": "汽车 / 新能源", "en": "AUTO & EV", "color": "#16A34A", "desc": "整车、零部件与新能源，直营和用户运营并重。" },
+  { "id": "consumer", "name": "消费 / 零售 / 快消", "en": "CONSUMER & RETAIL", "color": "#E11D48", "desc": "零售、快消与品牌，离消费者和渠道最近。" },
+  { "id": "finance", "name": "金融 / 保险", "en": "FINANCE & INSURANCE", "color": "#0E7490", "desc": "银行、保险与资本市场，强监管、重流程。" },
+  { "id": "health", "name": "医药 / 医疗 / 健康", "en": "HEALTHCARE", "color": "#DB2777", "desc": "医药、医疗与健康服务，长决策链路。" },
+  { "id": "agriculture", "name": "农业 / 食品", "en": "AGRICULTURE & FOOD", "color": "#65A30D", "desc": "农业、食品与供应链，国家重点龙头企业集中。" },
+  { "id": "culture", "name": "文化 / 传媒 / 娱乐", "en": "CULTURE & MEDIA", "color": "#EA580C", "desc": "文化、传媒与娱乐，内容和 IP 驱动。" },
+  { "id": "logistics", "name": "物流 / 交通 / 供应链", "en": "LOGISTICS & SUPPLY CHAIN", "color": "#0F766E", "desc": "物流、交通与供应链，网络和履约效率优先。" },
+  { "id": "construction", "name": "建筑 / 地产 / 基础设施", "en": "CONSTRUCTION & INFRASTRUCTURE", "color": "#A16207", "desc": "建筑、地产与基础设施，项目制、重资产。" },
+  { "id": "consulting", "name": "咨询 / 专业服务", "en": "CONSULTING", "color": "#64748B", "desc": "咨询、审计与专业服务，训练结构化能力。" },
+  { "id": "education", "name": "教育 / 旅游", "en": "EDUCATION & TRAVEL", "color": "#0891B2", "desc": "教育与旅游服务，重体验和精细化运营。" },
+  { "id": "public", "name": "环保 / 公用事业", "en": "ENVIRONMENT & UTILITIES", "color": "#059669", "desc": "环保与公用事业，政策驱动、稳定经营。" },
+  { "id": "defense", "name": "军工 / 航空航天", "en": "DEFENSE & AEROSPACE", "color": "#1E3A8A", "desc": "军工与航空航天，央企为主，门槛高。" },
+  { "id": "other", "name": "其他", "en": "OTHER", "color": "#94A3B8", "desc": "暂未归入以上行业的公司，持续复核。" }
+]

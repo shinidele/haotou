@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haotou.pages.dev/sitemap.xml

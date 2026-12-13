@@ -1,0 +1,1802 @@
+{
+  "c008": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.cec.com.cn/",
+    "error": null
+  },
+  "c006": {
+    "ok": true,
+    "status": 200,
+    "final": "https://norincogroupzhaopin.zhiye.com/",
+    "error": null
+  },
+  "c002": {
+    "ok": true,
+    "status": 200,
+    "final": "https://galaxy.zhiye.com/",
+    "error": null
+  },
+  "c001": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cnnc.zhiye.com/campus",
+    "error": null
+  },
+  "c005": {
+    "ok": true,
+    "status": 200,
+    "final": "https://mp.weixin.qq.com/s/bdOL9bKCtQnkzmAipJjEjw",
+    "error": null
+  },
+  "c013": {
+    "ok": false,
+    "status": null,
+    "final": "https://job.sinopec.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c014": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnooc.com.cn",
+    "error": null
+  },
+  "c009": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.aecc.cn/",
+    "error": null
+  },
+  "c004": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zghkyjy.zhiye.com/",
+    "error": null
+  },
+  "c017": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.csg.cn/",
+    "error": null
+  },
+  "c011": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crtamg.com.cn/",
+    "error": null
+  },
+  "c021": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.spic.com.cn",
+    "error": null
+  },
+  "c022": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ctg.com.cn",
+    "error": null
+  },
+  "c026": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinaunicom.com.cn/",
+    "error": null
+  },
+  "c027": {
+    "ok": false,
+    "status": null,
+    "final": "https://job.10086.cn/",
+    "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1010)>"
+  },
+  "c018": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chng.com.cn/",
+    "error": null
+  },
+  "c020": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chd.com.cn/site/2/index.html",
+    "error": null
+  },
+  "c029": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cndg.com/",
+    "error": null
+  },
+  "c015": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pipechina.com.cn/index.html",
+    "error": null
+  },
+  "c031": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.faw.com.cn/",
+    "error": null
+  },
+  "c030": {
+    "ok": true,
+    "status": 200,
+    "final": "https://career.cec.com.cn/",
+    "error": null
+  },
+  "c033": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cfhi.com",
+    "error": null
+  },
+  "c007": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.csgc.com.cn",
+    "error": null
+  },
+  "c034": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.sinomach.com.cn/",
+    "error": null
+  },
+  "c037": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ansteel.cn",
+    "error": null
+  },
+  "c038": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.baowugroup.com",
+    "error": null
+  },
+  "c035": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.harbin-electric.com/",
+    "error": null
+  },
+  "c036": {
+    "ok": true,
+    "status": 200,
+    "final": "https://dew.dongfang.com/rczp/xyzp.htm",
+    "error": null
+  },
+  "c040": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinalco.com.cn",
+    "error": null
+  },
+  "c039": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cmr-co.com/",
+    "error": null
+  },
+  "c025": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.chinatelecom.com.cn/wt/TELE/web/index#/",
+    "error": null
+  },
+  "c042": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.airchina.com.cn/",
+    "error": null
+  },
+  "c043": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.ceair.com/",
+    "error": null
+  },
+  "c044": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.csair.com/",
+    "error": null
+  },
+  "c045": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinochem.com.cn/",
+    "error": null
+  },
+  "c047": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.minmetals.com.cn",
+    "error": null
+  },
+  "c041": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.coscoshipping.com",
+    "error": null
+  },
+  "c050": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinograin.com.cn",
+    "error": null
+  },
+  "c049": {
+    "ok": true,
+    "status": 200,
+    "final": "https://mp.weixin.qq.com/s/h0Saino74B-et18AT5tGww",
+    "error": null
+  },
+  "c046": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cofco.com",
+    "error": null
+  },
+  "c056": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.comac.cc",
+    "error": null
+  },
+  "c051": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.csnwd.com.cn/",
+    "error": null
+  },
+  "c058": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.ciecc.com.cn/",
+    "error": null
+  },
+  "c052": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sdic.com.cn/cn/index.htm",
+    "error": null
+  },
+  "c057": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cecep.cn/",
+    "error": null
+  },
+  "c053": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cmhk.zhiye.com/campus",
+    "error": null
+  },
+  "c054": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crc.com.hk",
+    "error": null
+  },
+  "c063": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cisri.com.cn/",
+    "error": null
+  },
+  "c059": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cctgroup.com.cn",
+    "error": null
+  },
+  "c055": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ctg.cn/",
+    "error": null
+  },
+  "c061": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cctegjob.iguopin.com/campus",
+    "error": null
+  },
+  "c065": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.chinasalt.com.cn/xwzx/zytz/ff8080819d8a8bd6019ff8aa10682a2a.html",
+    "error": null
+  },
+  "c062": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cam.com.cn/",
+    "error": null
+  },
+  "c064": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cncec.com.cn",
+    "error": null
+  },
+  "c066": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnbm.com.cn",
+    "error": null
+  },
+  "c024": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chnenergy.com.cn/planSerch?kinds=3",
+    "error": null
+  },
+  "c060": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chinacoal.com/",
+    "error": null
+  },
+  "c070": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.grinm.com/",
+    "error": null
+  },
+  "c067": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnmc.com.cn",
+    "error": null
+  },
+  "c073": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cabr.cn/",
+    "error": null
+  },
+  "c071": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bgrimm.com/",
+    "error": null
+  },
+  "c076": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crsc.cn:443/",
+    "error": null
+  },
+  "c075": {
+    "ok": true,
+    "status": 200,
+    "final": "https://changan.zhiye.com/Campus",
+    "error": null
+  },
+  "c074": {
+    "ok": true,
+    "status": 200,
+    "final": "https://csrgc.zhiye.com/campus",
+    "error": null
+  },
+  "c077": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crec.cn",
+    "error": null
+  },
+  "c078": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crcc.cn",
+    "error": null
+  },
+  "c069": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crrg.com.cn/",
+    "error": null
+  },
+  "c082": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cfgc.cn/",
+    "error": null
+  },
+  "c083": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinopharm.com/recruitment.html",
+    "error": null
+  },
+  "c087": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ccgc.cn/?mod=zhaopin&tid=129",
+    "error": null
+  },
+  "c079": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.ccccltd.cn/",
+    "error": null
+  },
+  "c084": {
+    "ok": true,
+    "status": 200,
+    "final": "https://polynew.zhiye.com/campus",
+    "error": null
+  },
+  "c088": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xxcig.com/",
+    "error": null
+  },
+  "c086": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cmgb.com.cn/",
+    "error": null
+  },
+  "c085": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cctc.cn/",
+    "error": null
+  },
+  "c092": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ceec.net.cn",
+    "error": null
+  },
+  "c091": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.powerchina.cn/",
+    "error": null
+  },
+  "c090": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.casc.com.cn/cas/",
+    "error": null
+  },
+  "c093": {
+    "ok": true,
+    "status": 200,
+    "final": "https://china-an.iguopin.com/",
+    "error": null
+  },
+  "c072": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.ciic.com.cn/",
+    "error": null
+  },
+  "c098": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cee-group.cn",
+    "error": null
+  },
+  "c102": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.jd.com/",
+    "error": null
+  },
+  "c100": {
+    "ok": false,
+    "status": null,
+    "final": "http://www.crhc.cn/",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c103": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus-talent.alibaba.com/campus/index",
+    "error": null
+  },
+  "c095": {
+    "ok": true,
+    "status": 200,
+    "final": "http://job.cgnpc.com.cn/clients/home",
+    "error": null
+  },
+  "c101": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ccic.com/",
+    "error": null
+  },
+  "c106": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.byd.com/",
+    "error": null
+  },
+  "c104": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hengli.com/invest/hlsh",
+    "error": null
+  },
+  "c107": {
+    "ok": true,
+    "status": 200,
+    "final": "https://join.qq.com/post.html",
+    "error": null
+  },
+  "c115": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.qingshanpaper.com",
+    "error": null
+  },
+  "c114": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.midea.com/schoolOut",
+    "error": null
+  },
+  "c110": {
+    "ok": true,
+    "status": 200,
+    "final": "https://shenghonggroup.zhiye.com/campus",
+    "error": null
+  },
+  "c121": {
+    "ok": true,
+    "status": 200,
+    "final": "https://lcudcc.sdbys.com/campus/view/id/743437",
+    "error": null
+  },
+  "c122": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.sf-express.com/",
+    "error": null
+  },
+  "c108": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.risesun.cn",
+    "error": null
+  },
+  "c128": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.qdtnp.com",
+    "error": null
+  },
+  "c124": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hailiangstock.com/career.html",
+    "error": null
+  },
+  "c136": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjhtkg.com",
+    "error": null
+  },
+  "c135": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjtkgf.com",
+    "error": null
+  },
+  "c126": {
+    "ok": true,
+    "status": 200,
+    "final": "https://tongwei.zhiye.com/",
+    "error": null
+  },
+  "c145": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tcltech.com/join-us",
+    "error": null
+  },
+  "c139": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.nanshan.com.cn/talent-development-society.html",
+    "error": null
+  },
+  "c134": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.gwm.cn/SU692d3058ea11b01b6c54d0ea/pb/index.html#/",
+    "error": null
+  },
+  "c141": {
+    "ok": true,
+    "status": 200,
+    "final": "https://chint.com/join_us.html",
+    "error": null
+  },
+  "c096": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.niuqizp.com/job-vUl5ZaLMN.html",
+    "error": null
+  },
+  "c140": {
+    "ok": true,
+    "status": 200,
+    "final": "https://easthope1.zhiye.com/",
+    "error": null
+  },
+  "c151": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.enn-ng.com/zh/join/index.html",
+    "error": null
+  },
+  "c152": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gcl-et.com/careers.html",
+    "error": null
+  },
+  "c146": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.youngor.com/zp/31.html",
+    "error": null
+  },
+  "c167": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cmbc.com.cn",
+    "error": null
+  },
+  "c156": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wondersgroup.com",
+    "error": null
+  },
+  "c157": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tcltech.com",
+    "error": null
+  },
+  "c094": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinagoldgroup.com/zghj/xwzx/mtgz/2026/9/I1551173253865668608.html",
+    "error": null
+  },
+  "c175": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaogongzuo.kuaishou.com/",
+    "error": null
+  },
+  "c160": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sokon.zhiye.com/Campus",
+    "error": null
+  },
+  "c164": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.muyuanfoods.com",
+    "error": null
+  },
+  "c163": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.lixiang.com/employ/campus.html",
+    "error": null
+  },
+  "c184": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yili.com/joinus",
+    "error": null
+  },
+  "c112": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.lenovo.com/zh_CN/careers",
+    "error": null
+  },
+  "c173": {
+    "ok": true,
+    "status": 200,
+    "final": "https://digitalchina.zhiye.com/campus",
+    "error": null
+  },
+  "c180": {
+    "ok": true,
+    "status": 200,
+    "final": "https://mhr.ly.com/recruit/portal/",
+    "error": null
+  },
+  "c172": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xinfengming.com",
+    "error": null
+  },
+  "c177": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sany.zhiye.com/campus?c=1",
+    "error": null
+  },
+  "c170": {
+    "ok": true,
+    "status": 200,
+    "final": "https://talent.baidu.com/jobs/",
+    "error": null
+  },
+  "c176": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tianjin-port.com",
+    "error": null
+  },
+  "c195": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jiebai.com",
+    "error": null
+  },
+  "c191": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huaqin.com/jiaruhuaqin/join",
+    "error": null
+  },
+  "c202": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huayou.com",
+    "error": null
+  },
+  "c194": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h-tech.cn",
+    "error": null
+  },
+  "c185": {
+    "ok": true,
+    "status": 200,
+    "final": "https://haid1.zhiye.com/campus",
+    "error": null
+  },
+  "c201": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tbea.com/join.html",
+    "error": null
+  },
+  "c186": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.stl-chem.com/career.html",
+    "error": null
+  },
+  "c199": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jingbo.zhiye.com/campus/",
+    "error": null
+  },
+  "c203": {
+    "ok": true,
+    "status": 200,
+    "final": "https://goertek.hotjob.cn/",
+    "error": null
+  },
+  "c210": {
+    "ok": true,
+    "status": 200,
+    "final": "https://ke.zhiye.com/campus",
+    "error": null
+  },
+  "c204": {
+    "ok": true,
+    "status": 200,
+    "final": "https://m.ztt.cn/job.html",
+    "error": null
+  },
+  "c216": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sunzhaopin.sinosig.com/zpdt",
+    "error": null
+  },
+  "c225": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.juxingnongmu.cn",
+    "error": null
+  },
+  "c232": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.trinasolar.com",
+    "error": null
+  },
+  "c215": {
+    "ok": true,
+    "status": 200,
+    "final": "https://auxgroup.zhiye.com/campus",
+    "error": null
+  },
+  "c229": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.longi.com/en/career/",
+    "error": null
+  },
+  "c264": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yto.net.cn",
+    "error": null
+  },
+  "c246": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hi-techspring.com/Detail.aspx?p1=5&p2=18",
+    "error": null
+  },
+  "c263": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.baofengenergy.com",
+    "error": null
+  },
+  "c273": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.nio.com/",
+    "error": null
+  },
+  "c256": {
+    "ok": true,
+    "status": 200,
+    "final": "https://hnlens.zhiye.com/campus/",
+    "error": null
+  },
+  "c247": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hyrmtt.com.cn",
+    "error": null
+  },
+  "c244": {
+    "ok": true,
+    "status": 200,
+    "final": "https://delixi-electric3.zhiye.com/campus",
+    "error": null
+  },
+  "c286": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinaerdos.com",
+    "error": null
+  },
+  "c284": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.skyworthdigital.com/job2.html",
+    "error": null
+  },
+  "c269": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yhchaoshi.zhiye.com/Campus",
+    "error": null
+  },
+  "c236": {
+    "ok": true,
+    "status": 200,
+    "final": "https://landarun.zhiye.com/404?errorpath=%2fcampus%2f",
+    "error": null
+  },
+  "c291": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zhenshi.com",
+    "error": null
+  },
+  "c304": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shuanghui.net/job-50.html",
+    "error": null
+  },
+  "c298": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.600869.com",
+    "error": null
+  },
+  "c307": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.complant-ltd.com",
+    "error": null
+  },
+  "c301": {
+    "ok": true,
+    "status": 200,
+    "final": "https://huafeng.zhiye.com/",
+    "error": null
+  },
+  "c314": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.suning.com",
+    "error": null
+  },
+  "c300": {
+    "ok": true,
+    "status": 200,
+    "final": "https://kingfa.zhiye.com/campus",
+    "error": null
+  },
+  "c317": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dongnanwangjia.com",
+    "error": null
+  },
+  "c308": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hbyh.cn",
+    "error": null
+  },
+  "c338": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.peacebird.com",
+    "error": null
+  },
+  "c346": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.dahuatech.com/#/page",
+    "error": null
+  },
+  "c340": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.kedachina.com.cn/job/",
+    "error": null
+  },
+  "c321": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shuangliang.com",
+    "error": null
+  },
+  "c334": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zongshen.zhiye.com/campus",
+    "error": null
+  },
+  "c356": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dawnprene.com",
+    "error": null
+  },
+  "c365": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnhu.com",
+    "error": null
+  },
+  "c323": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wolong-neg.com",
+    "error": null
+  },
+  "c352": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hybiotech.com/rczp.html",
+    "error": null
+  },
+  "c371": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yangzijiang.zhiye.com/Campus",
+    "error": null
+  },
+  "c380": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zto.com",
+    "error": null
+  },
+  "c382": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jtexpress.cn/distM/joinUs.html",
+    "error": null
+  },
+  "c290": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjshc.com",
+    "error": null
+  },
+  "c375": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.weixing.cn/join.html",
+    "error": null
+  },
+  "c395": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinacamel.com",
+    "error": null
+  },
+  "c360": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gdguangdong.com",
+    "error": null
+  },
+  "c385": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jfyiyao.com",
+    "error": null
+  },
+  "c373": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jchxmc.com",
+    "error": null
+  },
+  "c397": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yjgf.com/join-us/",
+    "error": null
+  },
+  "c393": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hxgro.com",
+    "error": null
+  },
+  "c403": {
+    "ok": true,
+    "status": 200,
+    "final": "https://newlink.zhiye.com/social",
+    "error": null
+  },
+  "c402": {
+    "ok": true,
+    "status": 200,
+    "final": "https://befar.zhiye.com/campus",
+    "error": null
+  },
+  "c407": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yongding.com.cn/join.html",
+    "error": null
+  },
+  "c405": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.semirbiz.com",
+    "error": null
+  },
+  "c396": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huadongmedicine.com/careers/",
+    "error": null
+  },
+  "c437": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tesla.cn",
+    "error": null
+  },
+  "c426": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.unilever.com/en",
+    "error": null
+  },
+  "c430": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.coca-colacompany.com/careers",
+    "error": null
+  },
+  "c448": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.schneider-electric.cn/zh/about-us/careers/overview/",
+    "error": null
+  },
+  "c288": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bhcc.cn",
+    "error": null
+  },
+  "c427": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.loreal.com/en",
+    "error": null
+  },
+  "c456": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.apple.com/careers/cn/",
+    "error": null
+  },
+  "c425": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pgcareers.com/apac/en",
+    "error": null
+  },
+  "c455": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.microsoft.com/v2/global/en/home.html",
+    "error": null
+  },
+  "c458": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ibm.com/us-en",
+    "error": null
+  },
+  "c460": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sap.cn/index.html",
+    "error": null
+  },
+  "c459": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.oracle.com/careers/",
+    "error": null
+  },
+  "c464": {
+    "ok": true,
+    "status": 200,
+    "final": "https://dearsamsung.zhiye.com/campus/jobs5",
+    "error": null
+  },
+  "c446": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bosch.com/careers/",
+    "error": null
+  },
+  "c466": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sony.com.cn/content/sonyportal_hr/Social_recruitment.html",
+    "error": null
+  },
+  "c428": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.mars.com/global/en",
+    "error": null
+  },
+  "c463": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hp.com/cn-zh/hp-information.html",
+    "error": null
+  },
+  "c432": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.nike.com/zh-cn/",
+    "error": null
+  },
+  "c447": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.siemens.com/en_US/externaljobs",
+    "error": null
+  },
+  "c475": {
+    "ok": true,
+    "status": 200,
+    "final": "https://shiseido.zhiye.com/social",
+    "error": null
+  },
+  "c488": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mckinsey.com.cn",
+    "error": null
+  },
+  "c467": {
+    "ok": true,
+    "status": 200,
+    "final": "https://panasonic.cn/recruit/",
+    "error": null
+  },
+  "c484": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.sanofi.cn/china",
+    "error": null
+  },
+  "c491": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.accenture.com/cn-zh/careers",
+    "error": null
+  },
+  "c477": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.jnj.com.cn/jnj",
+    "error": null
+  },
+  "c480": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.roche.com/global/en",
+    "error": null
+  },
+  "c105": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huawei.com/cn/",
+    "error": null
+  },
+  "c490": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bain.cn/join.php?act=job",
+    "error": null
+  },
+  "c495": {
+    "ok": true,
+    "status": 200,
+    "final": "https://kpmg.com/cn/zh/careers.html",
+    "error": null
+  },
+  "c489": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.bcg.com/global/en",
+    "error": null
+  },
+  "c109": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.geely.com/",
+    "error": null
+  },
+  "c492": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.deloitte.com/cn/zh/cn-careers.html",
+    "error": null
+  },
+  "c120": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.taikang.com/",
+    "error": null
+  },
+  "c138": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gree.com.cn/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.gree.com.cn'. (_ssl.c:1010)>"
+  },
+  "c125": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ejianlong.com/",
+    "error": null
+  },
+  "c131": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cmoc.com/",
+    "error": null
+  },
+  "c133": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.didiglobal.com/",
+    "error": null
+  },
+  "c137": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fosun.com/",
+    "error": null
+  },
+  "c150": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ztgt.com/",
+    "error": null
+  },
+  "c142": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.antgroup.com/",
+    "error": null
+  },
+  "c449": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.abb/china/zh/early-careers",
+    "error": null
+  },
+  "c174": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.longfor.com/",
+    "error": null
+  },
+  "c251": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.anta.com/",
+    "error": null
+  },
+  "c254": {
+    "ok": false,
+    "status": 406,
+    "final": "https://www.jasolar.com/",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  "c496": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ogilvy.com/careers",
+    "error": null
+  },
+  "c154": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jointown.com/",
+    "error": null
+  },
+  "c457": {
+    "ok": true,
+    "status": 200,
+    "final": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen",
+    "error": null
+  },
+  "c318": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sunwoda.com/",
+    "error": null
+  },
+  "c322": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/",
+    "error": null
+  },
+  "c345": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bosideng.com/",
+    "error": null
+  },
+  "c196": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wens.com.cn/",
+    "error": null
+  },
+  "c319": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.joyson.com/",
+    "error": null
+  },
+  "c351": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yundaex.com/cn/index.php",
+    "error": null
+  },
+  "c235": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jssfx.com/",
+    "error": null
+  },
+  "c265": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.transsion.com/zh-CN",
+    "error": null
+  },
+  "c370": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.nbdeli.com/",
+    "error": null
+  },
+  "c408": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xiaopeng.com/",
+    "error": null
+  },
+  "c422": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fuyaogroup.com/",
+    "error": null
+  },
+  "c398": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shenzhouintl.com/",
+    "error": null
+  },
+  "c012": {
+    "ok": false,
+    "status": 412,
+    "final": "https://www.cnpc.com.cn",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c019": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cdt.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c032": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.dfmc.com.cn/zhaopin/rencaizhaopin.html",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c016": {
+    "ok": false,
+    "status": 412,
+    "final": "https://job.sgepri.sgcc.com.cn/nari-career-ui/homepage",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c068": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.creg.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c048": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gtgroup.com.cn",
+    "error": "<urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1010)>"
+  },
+  "c386": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yadea.com/",
+    "error": null
+  },
+  "c089": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.travelsky.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.travelsky.com'. (_ssl.c:1010)>"
+  },
+  "c081": {
+    "ok": false,
+    "status": 458,
+    "final": "http://www.cnadc.com.cn/",
+    "error": "HTTP Error 458: status code 458"
+  },
+  "c099": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.chinalogistics.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c113": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hengyishihua.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hengyishihua.com'. (_ssl.c:1010)>"
+  },
+  "c097": {
+    "ok": false,
+    "status": 412,
+    "final": "http://www.namkwong.com.mo/",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c153": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dmsh.com.cn/portal/mainPage",
+    "error": null
+  },
+  "c123": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.shaganggf.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  "c144": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sunasia.com",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c159": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hla.com,www.hla.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c130": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.wxdoneed.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.wxdoneed.com'. (_ssl.c:1010)>"
+  },
+  "c189": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hemei.cn",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c161": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/social-recruitment/wynca/117946#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c118": {
+    "ok": false,
+    "status": 302,
+    "final": "https://talent.catl.com/social-recruitment/catlhr/96144/#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c193": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app-tc.mokahr.com/social-recruitment/vipshophr/10038",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c221": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.xjguanghui.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.xjguanghui.com'. (_ssl.c:1010)>"
+  },
+  "c212": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/jinkosolar/41896",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c241": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hkhc.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hkhc.com.cn'. (_ssl.c:1010)>"
+  },
+  "c218": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/social-recruitment/seazen/168435?locale=zh-CN#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c242": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cecsec.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cecsec.cn'. (_ssl.c:1010)>"
+  },
+  "c239": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/m/campus-recruitment/sungrow/94416",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c350": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.evebattery.com/",
+    "error": null
+  },
+  "c295": {
+    "ok": false,
+    "status": 404,
+    "final": "https://bluefocus.jobs.feishu.cn/066083",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c297": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c320": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c329": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.yitaicoal.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.yitaicoal.com'. (_ssl.c:1010)>"
+  },
+  "c347": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.desaybattery.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c354": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c359": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/sto/126265",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c378": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hikinginternational.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hikinginternational.com'. (_ssl.c:1010)>"
+  },
+  "c381": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/lingyiitech/182049",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c383": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cqrb.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  "c391": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/yst/68367",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c415": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c424": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c198": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.newhope.cn/",
+    "error": "<urlopen error timed out>"
+  },
+  "c429": {
+    "ok": false,
+    "status": 403,
+    "final": "https://www.nestle.com.cn",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c440": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.mercedes-benz.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c454": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.intel.com/content/www/us/en/jobs.html",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c461": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.cisco.com/global/en",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c478": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.pfizer.com.cn/zh-hans/careers-cn",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c003": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.casic.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  "c413": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cngr.cn/",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  "c482": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.astrazeneca.com/china-zh",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c080": {
+    "ok": false,
+    "status": null,
+    "final": "http://www.cict.com/",
+    "error": "<urlopen error timed out>"
+  },
+  "c272": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sdjlky.com",
+    "error": "<urlopen error timed out>"
+  },
+  "c274": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ncpc.com",
+    "error": "<urlopen error timed out>"
+  },
+  "c275": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.tdgd.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  "c439": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.bmwgroup.jobs/en.html",
+    "error": "The read operation timed out"
+  }
+}

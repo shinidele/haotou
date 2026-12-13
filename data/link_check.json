@@ -1,0 +1,3002 @@
+{
+  "c005": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.csic.com.cn/index.html",
+    "error": null
+  },
+  "c008": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.cec.com.cn/",
+    "error": null
+  },
+  "c006": {
+    "ok": true,
+    "status": 200,
+    "final": "https://norincogroupzhaopin.zhiye.com/",
+    "error": null
+  },
+  "c007": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.csgc.com.cn",
+    "error": null
+  },
+  "c002": {
+    "ok": true,
+    "status": 200,
+    "final": "https://galaxy.zhiye.com/",
+    "error": null
+  },
+  "c001": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cnnc.zhiye.com/campus",
+    "error": null
+  },
+  "c014": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnooc.com.cn",
+    "error": null
+  },
+  "c012": {
+    "ok": false,
+    "status": 412,
+    "final": "https://www.cnpc.com.cn",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c004": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zghkyjy.zhiye.com/",
+    "error": null
+  },
+  "c013": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.sinopec.com/",
+    "error": null
+  },
+  "c019": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cdt.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c016": {
+    "ok": false,
+    "status": 412,
+    "final": "https://job.sgepri.sgcc.com.cn/nari-career-ui/homepage",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c011": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crtamg.com.cn/",
+    "error": null
+  },
+  "c017": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.csg.cn/",
+    "error": null
+  },
+  "c009": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.aecc.cn/",
+    "error": null
+  },
+  "c018": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chng.com.cn/",
+    "error": null
+  },
+  "c022": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ctg.com.cn",
+    "error": null
+  },
+  "c021": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.spic.com.cn",
+    "error": null
+  },
+  "c026": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.chinaunicom.com.cn/",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c020": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chd.com.cn/site/2/index.html",
+    "error": null
+  },
+  "c015": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pipechina.com.cn/index.html",
+    "error": null
+  },
+  "c027": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.10086.cn/",
+    "error": null
+  },
+  "c028": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.csnc.cn/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c025": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.chinatelecom.com.cn/wt/TELE/web/index#/",
+    "error": null
+  },
+  "c032": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.dfmc.com.cn/zhaopin/rencaizhaopin.html",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c030": {
+    "ok": true,
+    "status": 200,
+    "final": "https://career.cec.com.cn/",
+    "error": null
+  },
+  "c034": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.sinomach.com.cn/",
+    "error": null
+  },
+  "c031": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.faw.com.cn/",
+    "error": null
+  },
+  "c037": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ansteel.cn",
+    "error": null
+  },
+  "c038": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.baowugroup.com",
+    "error": null
+  },
+  "c033": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cfhi.com",
+    "error": null
+  },
+  "c029": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cndg.com/",
+    "error": null
+  },
+  "c036": {
+    "ok": true,
+    "status": 200,
+    "final": "https://dew.dongfang.com/rczp/xyzp.htm",
+    "error": null
+  },
+  "c039": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cmr-co.com/",
+    "error": null
+  },
+  "c044": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.csair.com/",
+    "error": null
+  },
+  "c040": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinalco.com.cn",
+    "error": null
+  },
+  "c042": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.airchina.com.cn/",
+    "error": null
+  },
+  "c043": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.ceair.com/",
+    "error": null
+  },
+  "c047": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.minmetals.com.cn",
+    "error": null
+  },
+  "c046": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cofco.com",
+    "error": null
+  },
+  "c045": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinochem.com.cn/",
+    "error": null
+  },
+  "c049": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cscec.com/",
+    "error": null
+  },
+  "c051": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.csnwd.com.cn/",
+    "error": null
+  },
+  "c050": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinograin.com.cn",
+    "error": null
+  },
+  "c035": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.harbin-electric.com/",
+    "error": null
+  },
+  "c048": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gtgroup.com.cn",
+    "error": "<urlopen error [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1010)>"
+  },
+  "c056": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.comac.cc",
+    "error": null
+  },
+  "c054": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crc.com.hk",
+    "error": null
+  },
+  "c058": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.ciecc.com.cn/",
+    "error": null
+  },
+  "c052": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sdic.com.cn/cn/index.htm",
+    "error": null
+  },
+  "c041": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.coscoshipping.com",
+    "error": null
+  },
+  "c053": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cmhk.zhiye.com/campus",
+    "error": null
+  },
+  "c057": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cecep.cn/",
+    "error": null
+  },
+  "c024": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chnenergy.com.cn/planSerch?kinds=3",
+    "error": null
+  },
+  "c063": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cisri.com.cn/",
+    "error": null
+  },
+  "c055": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ctg.cn/",
+    "error": null
+  },
+  "c059": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cctgroup.com.cn",
+    "error": null
+  },
+  "c064": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cncec.com.cn",
+    "error": null
+  },
+  "c065": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.chinasalt.com.cn/xwzx/zytz/ff8080819d8a8bd6019ff8aa10682a2a.html",
+    "error": null
+  },
+  "c068": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.creg.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c062": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cam.com.cn/",
+    "error": null
+  },
+  "c060": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.chinacoal.com/",
+    "error": null
+  },
+  "c066": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnbm.com.cn",
+    "error": null
+  },
+  "c061": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cctegjob.iguopin.com/campus",
+    "error": null
+  },
+  "c070": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.grinm.com/",
+    "error": null
+  },
+  "c071": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bgrimm.com/",
+    "error": null
+  },
+  "c067": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnmc.com.cn",
+    "error": null
+  },
+  "c077": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crec.cn",
+    "error": null
+  },
+  "c076": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crsc.cn:443/",
+    "error": null
+  },
+  "c073": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cabr.cn/",
+    "error": null
+  },
+  "c069": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crrg.com.cn/",
+    "error": null
+  },
+  "c074": {
+    "ok": true,
+    "status": 200,
+    "final": "https://csrgc.zhiye.com/campus",
+    "error": null
+  },
+  "c075": {
+    "ok": true,
+    "status": 200,
+    "final": "https://changan.zhiye.com/Campus",
+    "error": null
+  },
+  "c082": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cfgc.cn/",
+    "error": null
+  },
+  "c078": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crcc.cn",
+    "error": null
+  },
+  "c079": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.ccccltd.cn/",
+    "error": null
+  },
+  "c083": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinopharm.com/recruitment.html",
+    "error": null
+  },
+  "c085": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cctc.cn/",
+    "error": null
+  },
+  "c087": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ccgc.cn/?mod=zhaopin&tid=129",
+    "error": null
+  },
+  "c084": {
+    "ok": true,
+    "status": 200,
+    "final": "https://polynew.zhiye.com/campus",
+    "error": null
+  },
+  "c088": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xxcig.com/",
+    "error": null
+  },
+  "c089": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.travelsky.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.travelsky.com'. (_ssl.c:1010)>"
+  },
+  "c086": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cmgb.com.cn/",
+    "error": null
+  },
+  "c092": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ceec.net.cn",
+    "error": null
+  },
+  "c093": {
+    "ok": true,
+    "status": 200,
+    "final": "https://china-an.iguopin.com/",
+    "error": null
+  },
+  "c090": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.casc.com.cn/cas/",
+    "error": null
+  },
+  "c094": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinagoldgroup.com/zghj/xwzx/mtgz/2026/9/I1551173253865668608.html",
+    "error": null
+  },
+  "c091": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.powerchina.cn/",
+    "error": null
+  },
+  "c098": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cee-group.cn",
+    "error": null
+  },
+  "c099": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.chinalogistics.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c095": {
+    "ok": true,
+    "status": 200,
+    "final": "http://job.cgnpc.com.cn/clients/home",
+    "error": null
+  },
+  "c101": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ccic.com/",
+    "error": null
+  },
+  "c100": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.crhc.cn/",
+    "error": null
+  },
+  "c103": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus-talent.alibaba.com/campus/index",
+    "error": null
+  },
+  "c102": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.jd.com/",
+    "error": null
+  },
+  "c105": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huawei.com/cn/",
+    "error": null
+  },
+  "c096": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.niuqizp.com/job-vUl5ZaLMN.html",
+    "error": null
+  },
+  "c104": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hengli.com/invest/hlsh",
+    "error": null
+  },
+  "c106": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.byd.com/",
+    "error": null
+  },
+  "c109": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.geely.com/",
+    "error": null
+  },
+  "c108": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.risesun.cn",
+    "error": null
+  },
+  "c107": {
+    "ok": true,
+    "status": 200,
+    "final": "https://join.qq.com/post.html",
+    "error": null
+  },
+  "c097": {
+    "ok": false,
+    "status": 412,
+    "final": "http://www.namkwong.com.mo/",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c111": {
+    "ok": false,
+    "status": null,
+    "final": "https://weiqiaocy.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  "c113": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hengyishihua.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hengyishihua.com'. (_ssl.c:1010)>"
+  },
+  "c114": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.midea.com/schoolOut",
+    "error": null
+  },
+  "c110": {
+    "ok": true,
+    "status": 200,
+    "final": "https://shenghonggroup.zhiye.com/campus",
+    "error": null
+  },
+  "c115": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.qingshanpaper.com",
+    "error": null
+  },
+  "c116": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hbjyjt.com/talent.html",
+    "error": null
+  },
+  "c119": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.meituan.com/",
+    "error": null
+  },
+  "c120": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.taikang.com/",
+    "error": null
+  },
+  "c117": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mi.com/",
+    "error": null
+  },
+  "c121": {
+    "ok": true,
+    "status": 200,
+    "final": "https://lcudcc.sdbys.com/campus/view/id/743437",
+    "error": null
+  },
+  "c122": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.sf-express.com/",
+    "error": null
+  },
+  "c123": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.shaganggf.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  "c124": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hailiangstock.com/career.html",
+    "error": null
+  },
+  "c125": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ejianlong.com/",
+    "error": null
+  },
+  "c126": {
+    "ok": true,
+    "status": 200,
+    "final": "https://tongwei.zhiye.com/",
+    "error": null
+  },
+  "c112": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.lenovo.com/zh_CN/careers",
+    "error": null
+  },
+  "c128": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.qdtnp.com",
+    "error": null
+  },
+  "c129": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.duofugroup.com",
+    "error": null
+  },
+  "c118": {
+    "ok": false,
+    "status": 302,
+    "final": "https://talent.catl.com/social-recruitment/catlhr/96144/#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c127": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jinansteel.com/index.html",
+    "error": null
+  },
+  "c130": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.wxdoneed.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.wxdoneed.com'. (_ssl.c:1010)>"
+  },
+  "c131": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cmoc.com/",
+    "error": null
+  },
+  "c132": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.delongsteel.com",
+    "error": null
+  },
+  "c133": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.didiglobal.com/",
+    "error": null
+  },
+  "c136": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjhtkg.com",
+    "error": null
+  },
+  "c135": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjtkgf.com",
+    "error": null
+  },
+  "c138": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gree.com.cn/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.gree.com.cn'. (_ssl.c:1010)>"
+  },
+  "c134": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaopin.gwm.cn/SU692d3058ea11b01b6c54d0ea/pb/index.html#/",
+    "error": null
+  },
+  "c137": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fosun.com/",
+    "error": null
+  },
+  "c139": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.nanshan.com.cn/talent-development-society.html",
+    "error": null
+  },
+  "c141": {
+    "ok": true,
+    "status": 200,
+    "final": "https://chint.com/join_us.html",
+    "error": null
+  },
+  "c144": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sunasia.com",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c142": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.antgroup.com/",
+    "error": null
+  },
+  "c146": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.youngor.com/zp/31.html",
+    "error": null
+  },
+  "c140": {
+    "ok": true,
+    "status": 200,
+    "final": "https://easthope1.zhiye.com/",
+    "error": null
+  },
+  "c145": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tcltech.com/join-us",
+    "error": null
+  },
+  "c143": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sinogiantgroup.com/group_news_details/184.html",
+    "error": null
+  },
+  "c147": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.zallcn.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c151": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.enn-ng.com/zh/join/index.html",
+    "error": null
+  },
+  "c150": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ztgt.com/",
+    "error": null
+  },
+  "c148": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.everrising.cn",
+    "error": null
+  },
+  "c149": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.lihuayi.com",
+    "error": null
+  },
+  "c152": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gcl-et.com/careers.html",
+    "error": null
+  },
+  "c155": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wfhrcn.com/index.php/Portal/List/lists/id/v4N4GhpVDGbrTsfGETIlihYjs=",
+    "error": null
+  },
+  "c157": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tcltech.com",
+    "error": null
+  },
+  "c156": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wondersgroup.com",
+    "error": null
+  },
+  "c159": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hla.com,www.hla.com.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c072": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.ciic.com.cn/",
+    "error": null
+  },
+  "c160": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sokon.zhiye.com/Campus",
+    "error": null
+  },
+  "c154": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jointown.com/",
+    "error": null
+  },
+  "c162": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jxgt.cn",
+    "error": null
+  },
+  "c164": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.muyuanfoods.com",
+    "error": null
+  },
+  "c163": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.lixiang.com/employ/campus.html",
+    "error": null
+  },
+  "c161": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/social-recruitment/wynca/117946#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c167": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cmbc.com.cn",
+    "error": null
+  },
+  "c168": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fuyegroup.com/index.php/human/campus.html",
+    "error": null
+  },
+  "c165": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cbnb.com.cn/cn/rcln",
+    "error": null
+  },
+  "c158": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.johnstonframework.com/",
+    "error": null
+  },
+  "c169": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.rockcheck.com/job/",
+    "error": null
+  },
+  "c170": {
+    "ok": true,
+    "status": 200,
+    "final": "https://talent.baidu.com/jobs/social",
+    "error": null
+  },
+  "c172": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xinfengming.com",
+    "error": null
+  },
+  "c174": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.longfor.com/",
+    "error": null
+  },
+  "c171": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pygt.cn",
+    "error": null
+  },
+  "c175": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zhaogongzuo.kuaishou.com/",
+    "error": null
+  },
+  "c173": {
+    "ok": true,
+    "status": 200,
+    "final": "https://digitalchina.zhiye.com/campus",
+    "error": null
+  },
+  "c176": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tianjin-port.com",
+    "error": null
+  },
+  "c003": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.casic.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  "c177": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sany.zhiye.com/campus?c=1",
+    "error": null
+  },
+  "c180": {
+    "ok": true,
+    "status": 200,
+    "final": "https://mhr.ly.com/recruit/portal/",
+    "error": null
+  },
+  "c182": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pinduoduo.com",
+    "error": null
+  },
+  "c178": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.ddh-group.com/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c179": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cainiao.com/about-us-join-us.html",
+    "error": null
+  },
+  "c184": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yili.com/joinus",
+    "error": null
+  },
+  "c181": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xdgro.com/job/list.html",
+    "error": null
+  },
+  "c186": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.stl-chem.com/career.html",
+    "error": null
+  },
+  "c185": {
+    "ok": true,
+    "status": 200,
+    "final": "https://haid1.zhiye.com/campus",
+    "error": null
+  },
+  "c153": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dmsh.com.cn/portal/mainPage",
+    "error": null
+  },
+  "c183": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.xinhaigroup.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c189": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hemei.cn",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c190": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.qylyjt.cn/jion/1798612737635561472.html",
+    "error": null
+  },
+  "c192": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.zjshpc.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c191": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huaqin.com/jiaruhuaqin/join",
+    "error": null
+  },
+  "c188": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gxslyj.com/recruit.html",
+    "error": null
+  },
+  "c187": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xincj.com",
+    "error": null
+  },
+  "c195": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jiebai.com",
+    "error": null
+  },
+  "c197": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sbtjt.com/",
+    "error": null
+  },
+  "c193": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app-tc.mokahr.com/social-recruitment/vipshophr/10038",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c199": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jingbo.zhiye.com/campus/",
+    "error": null
+  },
+  "c201": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tbea.com/join.html",
+    "error": null
+  },
+  "c200": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.eversun-chn.com/jobs.html",
+    "error": null
+  },
+  "c202": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huayou.com",
+    "error": null
+  },
+  "c203": {
+    "ok": true,
+    "status": 200,
+    "final": "https://goertek.hotjob.cn/",
+    "error": null
+  },
+  "c196": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wens.com.cn/",
+    "error": null
+  },
+  "c205": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jxfangda-steels.com",
+    "error": null
+  },
+  "c204": {
+    "ok": true,
+    "status": 200,
+    "final": "https://m.ztt.cn/job.html",
+    "error": null
+  },
+  "c207": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.fangtongzhou.com/join/",
+    "error": null
+  },
+  "c206": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjzhongtian.com/join.html?id=1",
+    "error": null
+  },
+  "c209": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.luqingshihua.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c208": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.taihangsteel.cn/ce_99.html",
+    "error": null
+  },
+  "c194": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h-tech.cn",
+    "error": null
+  },
+  "c213": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.qichengshihua.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c210": {
+    "ok": true,
+    "status": 200,
+    "final": "https://ke.zhiye.com/campus",
+    "error": null
+  },
+  "c211": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.rizhaosteel.com/concept.htm",
+    "error": null
+  },
+  "c214": {
+    "ok": true,
+    "status": 200,
+    "final": "https://fuhaikonggu.com/join.html",
+    "error": null
+  },
+  "c215": {
+    "ok": true,
+    "status": 200,
+    "final": "https://auxgroup.zhiye.com/campus",
+    "error": null
+  },
+  "c212": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/jinkosolar/41896",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c080": {
+    "ok": false,
+    "status": null,
+    "final": "http://www.cict.com/",
+    "error": "<urlopen error timed out>"
+  },
+  "c081": {
+    "ok": false,
+    "status": null,
+    "final": "http://www.cnadc.com.cn/",
+    "error": "<urlopen error timed out>"
+  },
+  "c216": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sunzhaopin.sinosig.com/zpdt",
+    "error": null
+  },
+  "c219": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.tranvic.com/html/lianxiwomen/jituanzhaopin/",
+    "error": null
+  },
+  "c222": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.jinjiang-group.com/news/list.php?catid=20",
+    "error": null
+  },
+  "c220": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fb.com.cn",
+    "error": null
+  },
+  "c224": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.yuhuasteel.com",
+    "error": null
+  },
+  "c225": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.juxingnongmu.cn",
+    "error": null
+  },
+  "c223": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.envision-group.com",
+    "error": null
+  },
+  "c226": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.luxcaseict.com/Development.aspx",
+    "error": null
+  },
+  "c218": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/social-recruitment/seazen/168435?locale=zh-CN#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c228": {
+    "ok": false,
+    "status": null,
+    "final": "https://huatai.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'huatai.com'. (_ssl.c:1010)>"
+  },
+  "c227": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.grand-trade.com",
+    "error": null
+  },
+  "c232": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.trinasolar.com",
+    "error": null
+  },
+  "c229": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.longi.com/en/career/",
+    "error": null
+  },
+  "c230": {
+    "ok": true,
+    "status": 200,
+    "final": "https://about.mysteel.com/career.html",
+    "error": null
+  },
+  "c231": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sdcxjs.com/",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c221": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.xjguanghui.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.xjguanghui.com'. (_ssl.c:1010)>"
+  },
+  "c233": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.eastran.net",
+    "error": null
+  },
+  "c237": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hxqcgf.com/Job",
+    "error": null
+  },
+  "c234": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sxtfsh.com/jobs_1.html",
+    "error": null
+  },
+  "c240": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.tsglgt.cn",
+    "error": null
+  },
+  "c238": {
+    "ok": true,
+    "status": 200,
+    "final": "https://nwygroup.com/join",
+    "error": null
+  },
+  "c236": {
+    "ok": true,
+    "status": 200,
+    "final": "https://landarun.zhiye.com/404?errorpath=%2fcampus%2f",
+    "error": null
+  },
+  "c242": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cecsec.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cecsec.cn'. (_ssl.c:1010)>"
+  },
+  "c241": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hkhc.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hkhc.com.cn'. (_ssl.c:1010)>"
+  },
+  "c235": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jssfx.com/",
+    "error": null
+  },
+  "c243": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.xinjin.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.xinjin.cn'. (_ssl.c:1010)>"
+  },
+  "c239": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/m/campus-recruitment/sungrow/94416",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c244": {
+    "ok": true,
+    "status": 200,
+    "final": "https://delixi-electric3.zhiye.com/campus",
+    "error": null
+  },
+  "c249": {
+    "ok": false,
+    "status": 403,
+    "final": "https://www.xhcf.com",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c247": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hyrmtt.com.cn",
+    "error": null
+  },
+  "c246": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hi-techspring.com/Detail.aspx?p1=5&p2=18",
+    "error": null
+  },
+  "c248": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.sdqirun.cn",
+    "error": null
+  },
+  "c251": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.anta.com/",
+    "error": null
+  },
+  "c253": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ironarmy.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ironarmy.com'. (_ssl.c:1010)>"
+  },
+  "c245": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/social-recruitment/hfsp/37148",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c252": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sdhualong.cn",
+    "error": null
+  },
+  "c250": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gtig.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  "c254": {
+    "ok": false,
+    "status": 406,
+    "final": "https://www.jasolar.com/",
+    "error": "HTTP Error 406: Not Acceptable"
+  },
+  "c255": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.qajjxc.cn/job.html",
+    "error": null
+  },
+  "c256": {
+    "ok": true,
+    "status": 200,
+    "final": "https://hnlens.zhiye.com/campus/",
+    "error": null
+  },
+  "c261": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.dhpetro.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c257": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fjsjlgx.com",
+    "error": null
+  },
+  "c260": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yidianjituan.com/rencai/2.html",
+    "error": null
+  },
+  "c258": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xiuzheng.com/",
+    "error": null
+  },
+  "c264": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yto.net.cn",
+    "error": null
+  },
+  "c263": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.baofengenergy.com",
+    "error": null
+  },
+  "c267": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.wenanjituan.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  "c266": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.jggroup.cn",
+    "error": null
+  },
+  "c262": {
+    "ok": false,
+    "status": 412,
+    "final": "https://www.binjiang.com.cn",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  "c270": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.tianyuanmengye.com/job/",
+    "error": null
+  },
+  "c271": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.gxhcnf.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.gxhcnf.com'. (_ssl.c:1010)>"
+  },
+  "c268": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.rsun.com/index/company/recruit.html",
+    "error": null
+  },
+  "c269": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yhchaoshi.zhiye.com/Campus",
+    "error": null
+  },
+  "c265": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.transsion.com/zh-CN",
+    "error": null
+  },
+  "c273": {
+    "ok": true,
+    "status": 200,
+    "final": "https://campus.nio.com/",
+    "error": null
+  },
+  "c259": {
+    "ok": false,
+    "status": 302,
+    "final": "https://jobs.fulltruckalliance.com/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c277": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.lihengsteel.com",
+    "error": null
+  },
+  "c278": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.aisidi.com",
+    "error": null
+  },
+  "c279": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.mingyanggroup.com.cn/hr/job.aspx?MenuID=02060201&aoto=0",
+    "error": null
+  },
+  "c276": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ydstjt.com",
+    "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+  },
+  "c281": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.hixih.com.cn",
+    "error": null
+  },
+  "c282": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.hope-full.com.cn/html/mfwdt.html",
+    "error": null
+  },
+  "c283": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.hoshinegroup.com/index.html",
+    "error": null
+  },
+  "c284": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.skyworthdigital.com/job2.html",
+    "error": null
+  },
+  "c285": {
+    "ok": false,
+    "status": null,
+    "final": "http://www.fj-sanbao.com",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c280": {
+    "ok": true,
+    "status": 200,
+    "final": "http://ll.luligroup.com:8122/index.php?m=content&c=index&a=lists&catid=11",
+    "error": null
+  },
+  "c286": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinaerdos.com",
+    "error": null
+  },
+  "c287": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.shengxinggroup.com/",
+    "error": "Remote end closed connection without response"
+  },
+  "c289": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sdjcsh.com",
+    "error": null
+  },
+  "c166": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.chaowei.com/",
+    "error": "<urlopen error timed out>"
+  },
+  "c291": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zhenshi.com",
+    "error": null
+  },
+  "c292": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.klsh.com/portal.php?mod=view&aid=1452",
+    "error": null
+  },
+  "c288": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bhcc.cn",
+    "error": null
+  },
+  "c290": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zjshc.com",
+    "error": null
+  },
+  "c293": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.sxjbjt.com",
+    "error": null
+  },
+  "c296": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.fujiagroup.com/talent/",
+    "error": null
+  },
+  "c297": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c295": {
+    "ok": false,
+    "status": 404,
+    "final": "https://bluefocus.jobs.feishu.cn/066083",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c298": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.600869.com",
+    "error": null
+  },
+  "c299": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnhwjt.com",
+    "error": null
+  },
+  "c300": {
+    "ok": true,
+    "status": 200,
+    "final": "https://kingfa.zhiye.com/campus",
+    "error": null
+  },
+  "c302": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dahangroup.com",
+    "error": null
+  },
+  "c301": {
+    "ok": true,
+    "status": 200,
+    "final": "https://huafeng.zhiye.com/",
+    "error": null
+  },
+  "c304": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shuanghui.net/job-50.html",
+    "error": null
+  },
+  "c303": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/apply/huitongda/3951#/",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c198": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.newhope.cn/",
+    "error": "<urlopen error timed out>"
+  },
+  "c306": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jyjlyl.com/JobPosting_list.html",
+    "error": null
+  },
+  "c307": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.complant-ltd.com",
+    "error": null
+  },
+  "c309": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.qxh.com.cn/",
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  "c308": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hbyh.cn",
+    "error": null
+  },
+  "c310": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.shenghuagroup.com/talent/69.html",
+    "error": null
+  },
+  "c312": {
+    "ok": true,
+    "status": 200,
+    "final": "https://hr.hongshigroup.com/recruitDetail.html?id=",
+    "error": null
+  },
+  "c311": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.wumart.com",
+    "error": null
+  },
+  "c314": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.suning.com",
+    "error": null
+  },
+  "c315": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.lxgroup.cn/a/hr/boshi/index.html",
+    "error": null
+  },
+  "c305": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.panhuagroup.com/",
+    "error": null
+  },
+  "c317": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dongnanwangjia.com",
+    "error": null
+  },
+  "c318": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sunwoda.com/",
+    "error": null
+  },
+  "c217": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.liyegroup.com/",
+    "error": "<urlopen error timed out>"
+  },
+  "c319": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.joyson.com/",
+    "error": null
+  },
+  "c320": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c321": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shuangliang.com",
+    "error": null
+  },
+  "c322": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.h3c.com/",
+    "error": null
+  },
+  "c324": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yfgg.com",
+    "error": null
+  },
+  "c325": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.builder.net.cn/news/44/",
+    "error": null
+  },
+  "c326": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ahcjxc.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.ahcjxc.com'. (_ssl.c:1010)>"
+  },
+  "c327": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ueiibi.com",
+    "error": null
+  },
+  "c323": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wolong-neg.com",
+    "error": null
+  },
+  "c329": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.yitaicoal.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.yitaicoal.com'. (_ssl.c:1010)>"
+  },
+  "c328": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.scykjt.cn",
+    "error": null
+  },
+  "c331": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.bochang.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c330": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.ctrip.com/",
+    "error": null
+  },
+  "c334": {
+    "ok": true,
+    "status": 200,
+    "final": "https://zongshen.zhiye.com/campus",
+    "error": null
+  },
+  "c335": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.wanyanggroup.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c336": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.shtggroup.com",
+    "error": null
+  },
+  "c337": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wudeli.com/zhaopin/",
+    "error": null
+  },
+  "c338": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.peacebird.com",
+    "error": null
+  },
+  "c339": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wantonggroup.com/job/linian/",
+    "error": null
+  },
+  "c272": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sdjlky.com",
+    "error": "<urlopen error timed out>"
+  },
+  "c340": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.kedachina.com.cn/job/",
+    "error": null
+  },
+  "c274": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ncpc.com",
+    "error": "<urlopen error timed out>"
+  },
+  "c275": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.tdgd.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  "c342": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xintaishihua.com",
+    "error": null
+  },
+  "c344": {
+    "ok": false,
+    "status": null,
+    "final": "https://sd-jiuyang.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>"
+  },
+  "c345": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bosideng.com/",
+    "error": null
+  },
+  "c347": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.desaybattery.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c346": {
+    "ok": true,
+    "status": 200,
+    "final": "https://job.dahuatech.com/#/page",
+    "error": null
+  },
+  "c349": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.wujogroup.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.wujogroup.com'. (_ssl.c:1010)>"
+  },
+  "c350": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.evebattery.com/",
+    "error": null
+  },
+  "c351": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yundaex.com/cn/index.php",
+    "error": null
+  },
+  "c348": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xinghaigroup.com/talent-2047-2147.html",
+    "error": null
+  },
+  "c354": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c355": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huaqin.com/jiaruhuaqin/join",
+    "error": null
+  },
+  "c352": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hybiotech.com/rczp.html",
+    "error": null
+  },
+  "c357": {
+    "ok": false,
+    "status": 468,
+    "final": "https://www.neptunus.com",
+    "error": "HTTP Error 468: "
+  },
+  "c356": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dawnprene.com",
+    "error": null
+  },
+  "c358": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinafasten.com/zh_CN/hr/399.html",
+    "error": null
+  },
+  "c360": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gdguangdong.com",
+    "error": null
+  },
+  "c361": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.sunrich-group.com",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c359": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/sto/126265",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c353": {
+    "ok": true,
+    "status": 200,
+    "final": "https://pointgold.com",
+    "error": null
+  },
+  "c363": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mideadc.com/news/list/5130.html",
+    "error": null
+  },
+  "c364": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dmssc.cn",
+    "error": null
+  },
+  "c366": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.baoyejs.com/",
+    "error": null
+  },
+  "c365": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.cnhu.com",
+    "error": null
+  },
+  "c368": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.jtyggroup.com",
+    "error": null
+  },
+  "c367": {
+    "ok": true,
+    "status": 200,
+    "final": "https://cn.csisolar.com/aboutus/",
+    "error": null
+  },
+  "c369": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.liyuan99.com/list-23-1.html",
+    "error": null
+  },
+  "c370": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.nbdeli.com/",
+    "error": null
+  },
+  "c371": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yangzijiang.zhiye.com/Campus",
+    "error": null
+  },
+  "c372": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hbanfeng.com/hr_list/1.html",
+    "error": null
+  },
+  "c316": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.jinyafu.com/",
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  "c375": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.weixing.cn/join.html",
+    "error": null
+  },
+  "c373": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jchxmc.com",
+    "error": null
+  },
+  "c377": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xinlikang.com",
+    "error": null
+  },
+  "c378": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.hikinginternational.com",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.hikinginternational.com'. (_ssl.c:1010)>"
+  },
+  "c376": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.yulian.com.cn/rencaiguihua.html",
+    "error": null
+  },
+  "c380": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zto.com",
+    "error": null
+  },
+  "c379": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yutong.com/",
+    "error": null
+  },
+  "c382": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jtexpress.cn/distM/joinUs.html",
+    "error": null
+  },
+  "c383": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cqrb.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  "c385": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.jfyiyao.com",
+    "error": null
+  },
+  "c381": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/lingyiitech/182049",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c384": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tadee.cn/h-col-290.html",
+    "error": null
+  },
+  "c387": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.jrcopper.cn",
+    "error": null
+  },
+  "c294": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.daohuaxiang.com/",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  "c390": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xyb2b.com",
+    "error": null
+  },
+  "c388": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.lttg.cn/about/join",
+    "error": null
+  },
+  "c392": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.aosensteel.com",
+    "error": null
+  },
+  "c386": {
+    "ok": true,
+    "status": 200,
+    "final": "https://yadea.com/",
+    "error": null
+  },
+  "c393": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hxgro.com",
+    "error": null
+  },
+  "c395": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinacamel.com",
+    "error": null
+  },
+  "c389": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.worldgroup.com.cn/index.php?m=content&c=index&a=lists&catid=94",
+    "error": null
+  },
+  "c391": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/yst/68367",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c397": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yjgf.com/join-us/",
+    "error": null
+  },
+  "c396": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.huadongmedicine.com/careers/",
+    "error": null
+  },
+  "c398": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.shenzhouintl.com/",
+    "error": null
+  },
+  "c394": {
+    "ok": true,
+    "status": 200,
+    "final": "https://dekanggroup.com/zh-cn/",
+    "error": null
+  },
+  "c399": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.95549.cn",
+    "error": null
+  },
+  "c400": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yalu.com/",
+    "error": null
+  },
+  "c404": {
+    "ok": false,
+    "status": null,
+    "final": "https://jinfengshuini.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'jinfengshuini.cn'. (_ssl.c:1010)>"
+  },
+  "c402": {
+    "ok": true,
+    "status": 200,
+    "final": "https://befar.zhiye.com/campus",
+    "error": null
+  },
+  "c403": {
+    "ok": true,
+    "status": 200,
+    "final": "https://newlink.zhiye.com/social",
+    "error": null
+  },
+  "c408": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.xiaopeng.com/",
+    "error": null
+  },
+  "c407": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.yongding.com.cn/join.html",
+    "error": null
+  },
+  "c409": {
+    "ok": true,
+    "status": 200,
+    "final": "https://wecruit.hotjob.cn/SU5fbf206844e80013a876a1a5/pb/social.html",
+    "error": null
+  },
+  "c410": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.xinyuechem.cn/join",
+    "error": null
+  },
+  "c405": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.semirbiz.com",
+    "error": null
+  },
+  "c412": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.wfjt.com/rc.php",
+    "error": null
+  },
+  "c313": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.qiancheng.com/",
+    "error": "<urlopen error timed out>"
+  },
+  "c415": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c416": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.cn-nthq.com",
+    "error": null
+  },
+  "c417": {
+    "ok": true,
+    "status": 200,
+    "final": "https://gkgd.cn/gkgd/jiaruwomen/",
+    "error": null
+  },
+  "c414": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.zyfholdings.com/rczp/#41",
+    "error": null
+  },
+  "c411": {
+    "ok": true,
+    "status": 200,
+    "final": "https://tianjie.com/",
+    "error": null
+  },
+  "c419": {
+    "ok": true,
+    "status": 200,
+    "final": "https://hnlshm4.zhiye.com/",
+    "error": null
+  },
+  "c418": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.haitian.com/",
+    "error": null
+  },
+  "c420": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chenglil.com",
+    "error": null
+  },
+  "c422": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.fuyaogroup.com/",
+    "error": null
+  },
+  "c423": {
+    "ok": true,
+    "status": 200,
+    "final": "http://www.haiwaihai.com",
+    "error": null
+  },
+  "c424": {
+    "ok": false,
+    "status": 521,
+    "final": "https://www.portshanghai.com.cn",
+    "error": "HTTP Error 521: "
+  },
+  "c425": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.pgcareers.com/apac/en",
+    "error": null
+  },
+  "c421": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.aode.com/",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  "c426": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.unilever.com/en",
+    "error": null
+  },
+  "c427": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.loreal.com/en",
+    "error": null
+  },
+  "c332": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.zrjt.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  "c430": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.coca-colacompany.com/careers",
+    "error": null
+  },
+  "c431": {
+    "ok": false,
+    "status": 403,
+    "final": "https://www.pepsico.com/careers",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c429": {
+    "ok": false,
+    "status": 403,
+    "final": "https://www.nestle.com.cn",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c432": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.nike.com/zh-cn/",
+    "error": null
+  },
+  "c434": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.starbucks.com/",
+    "error": null
+  },
+  "c436": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.yum.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c435": {
+    "ok": false,
+    "status": 403,
+    "final": "https://careers.mcdonalds.com/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c438": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.volkswagen-group.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c433": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.adidas-group.com/",
+    "error": null
+  },
+  "c440": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.mercedes-benz.com.cn",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c362": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.tiangong.com.cn/",
+    "error": "<urlopen error timed out>"
+  },
+  "c428": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.mars.com/global/en",
+    "error": null
+  },
+  "c437": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.tesla.cn",
+    "error": null
+  },
+  "c443": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.nissan.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c442": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.honda.com/us/en",
+    "error": null
+  },
+  "c441": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.toyota.com/us/en",
+    "error": null
+  },
+  "c446": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bosch.com/careers/",
+    "error": null
+  },
+  "c445": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.careers.ford.com/en",
+    "error": null
+  },
+  "c447": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.siemens.com/en_US/externaljobs",
+    "error": null
+  },
+  "c448": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.schneider-electric.cn/zh/about-us/careers/overview/",
+    "error": null
+  },
+  "c451": {
+    "ok": false,
+    "status": null,
+    "final": "https://jobs.gecareers.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c401": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.rszjpc.com",
+    "error": "<urlopen error timed out>"
+  },
+  "c449": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.abb/china/zh/early-careers",
+    "error": null
+  },
+  "c454": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.intel.com/content/www/us/en/jobs.html",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c453": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.3m.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c452": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.honeywell.com/us/en/careers",
+    "error": null
+  },
+  "c413": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.cngr.cn/",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  "c455": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.microsoft.com/v2/global/en/home.html",
+    "error": null
+  },
+  "c456": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.apple.com/careers/cn/",
+    "error": null
+  },
+  "c450": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.careers.philips.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c459": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.oracle.com/careers/",
+    "error": null
+  },
+  "c458": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ibm.com/us-en",
+    "error": null
+  },
+  "c460": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sap.cn/index.html",
+    "error": null
+  },
+  "c463": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.hp.com/cn-zh/hp-information.html",
+    "error": null
+  },
+  "c461": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.cisco.com/global/en",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c464": {
+    "ok": true,
+    "status": 200,
+    "final": "https://dearsamsung.zhiye.com/campus/jobs5",
+    "error": null
+  },
+  "c466": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.sony.com.cn/content/sonyportal_hr/Social_recruitment.html",
+    "error": null
+  },
+  "c468": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.canon.com/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c467": {
+    "ok": true,
+    "status": 200,
+    "final": "https://panasonic.cn/recruit/",
+    "error": null
+  },
+  "c469": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.nikon.com/careers/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c444": {
+    "ok": true,
+    "status": 200,
+    "final": "https://search-careers.gm.com/en/",
+    "error": null
+  },
+  "c471": {
+    "ok": false,
+    "status": 403,
+    "final": "https://www.mitsubishicorp.com/jp/en/careers/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c470": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.fujifilm.com/careers/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c465": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.lg.com/",
+    "error": null
+  },
+  "c475": {
+    "ok": true,
+    "status": 200,
+    "final": "https://shiseido.zhiye.com/social",
+    "error": null
+  },
+  "c474": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.kao.com/careers/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c457": {
+    "ok": true,
+    "status": 200,
+    "final": "https://atoz.amazon/en-us/jobs/#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen",
+    "error": null
+  },
+  "c476": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.unicharm.com/careers/",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  "c478": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.pfizer.com.cn/zh-hans/careers-cn",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c477": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.jnj.com.cn/jnj",
+    "error": null
+  },
+  "c480": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.roche.com/global/en",
+    "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  "c482": {
+    "ok": false,
+    "status": null,
+    "final": "https://careers.astrazeneca.com/china-zh",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  "c472": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.hitachi.com/",
+    "error": null
+  },
+  "c483": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.gsk.com/en-gb/careers/",
+    "error": null
+  },
+  "c462": {
+    "ok": true,
+    "status": 200,
+    "final": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/zh-CN/sites/careers",
+    "error": null
+  },
+  "c481": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.novartis.com/careers",
+    "error": null
+  },
+  "c341": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.desheng.com.cn/",
+    "error": "<urlopen error timed out>"
+  },
+  "c486": {
+    "ok": false,
+    "status": 403,
+    "final": "https://careers.lilly.com/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "c488": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.mckinsey.com.cn",
+    "error": null
+  },
+  "c473": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.toshiba.com/careers/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c490": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.bain.cn/join.php?act=job",
+    "error": null
+  },
+  "c489": {
+    "ok": true,
+    "status": 200,
+    "final": "https://careers.bcg.com/global/en",
+    "error": null
+  },
+  "c479": {
+    "ok": false,
+    "status": null,
+    "final": "https://jobs.merck.com/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  "c487": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.novonordisk.com/careers.html",
+    "error": null
+  },
+  "c494": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.ey.com/zh_cn/careers",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  "c495": {
+    "ok": true,
+    "status": 200,
+    "final": "https://kpmg.com/cn/zh/careers.html",
+    "error": null
+  },
+  "c484": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.sanofi.cn/china",
+    "error": null
+  },
+  "c439": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.bmwgroup.jobs/en.html",
+    "error": "The read operation timed out"
+  },
+  "c496": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.ogilvy.com/careers",
+    "error": null
+  },
+  "c491": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.accenture.com/cn-zh/careers",
+    "error": null
+  },
+  "c501": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.icbc.com.cn",
+    "error": null
+  },
+  "c502": {
+    "ok": true,
+    "status": 200,
+    "final": "http://job.ccb.com/",
+    "error": null
+  },
+  "c503": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.chinapost.com.cn",
+    "error": null
+  },
+  "c493": {
+    "ok": false,
+    "status": 302,
+    "final": "https://app.mokahr.com/campus-recruitment/pwc/148260?locale=zh-CN",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "c505": {
+    "ok": true,
+    "status": 200,
+    "final": "https://sailuntire.zhiye.com/campus",
+    "error": null
+  },
+  "c492": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.deloitte.com/cn/zh/cn-careers.html",
+    "error": null
+  },
+  "c504": {
+    "ok": true,
+    "status": 200,
+    "final": "https://ximalaya.zhiye.com/404?errorpath=%2fintern",
+    "error": null
+  },
+  "c500": {
+    "ok": false,
+    "status": 404,
+    "final": "https://www.ikea.com/global/en/careers/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "c506": {
+    "ok": true,
+    "status": 200,
+    "final": "https://itg.zhiye.com/alljob/",
+    "error": null
+  },
+  "c497": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.wpp.com/en/careers",
+    "error": null
+  },
+  "c485": {
+    "ok": true,
+    "status": 200,
+    "final": "https://jobs.bayer.com/zh/",
+    "error": null
+  },
+  "c499": {
+    "ok": true,
+    "status": 200,
+    "final": "https://www.dentsu.com/careers",
+    "error": null
+  },
+  "c498": {
+    "ok": false,
+    "status": null,
+    "final": "https://www.publicisgroupe.com/en/careers",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  }
+}

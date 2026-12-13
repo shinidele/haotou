@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>反馈与链接失效 · 好投 HAOTOU</title>
+  <meta name="description" content="反馈链接失效、补充公司或对好投提出建议。">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body class="legal-page">
+  <header class="legal-header">
+    <a class="brand" href="/" aria-label="好投首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 30 30"><path d="M7 21 21 7"></path><path d="M10 7h11v11"></path></svg>
+      </span>
+      <span class="brand-name">好投<span>HAOTOU</span></span>
+    </a>
+    <a class="legal-back" href="/">返回公司地图 →</a>
+  </header>
+
+  <main class="legal-wrap feedback-wrap">
+    <p class="section-kicker">FEEDBACK</p>
+    <h1>反馈与链接失效</h1>
+    <p class="legal-lead">发现入口打不开、公司信息有误，或者想补充一家国家级名单里的公司，欢迎告诉我。链接失效会优先处理。</p>
+
+    <div class="feedback-card">
+      <span class="feedback-icon" aria-hidden="true">↗</span>
+      <div>
+        <h2>打开反馈表单</h2>
+        <p>反馈内容包括：类型（链接失效 / 补充公司 / 其他）、公司名、问题说明；联系方式选填。</p>
+        <p class="feedback-status" id="feedback-status">正在检查反馈表单配置…</p>
+      </div>
+      <a class="btn btn-dark" id="feedback-link" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">打开表单</a>
+    </div>
+
+    <section>
+      <h2>处理时效</h2>
+      <p>链接失效：48 小时内核实；补充公司：7 天内决定是否收录；其他反馈：7 天内回复。首批 300 家期间优先处理影响投递的入口问题。</p>
+    </section>
+
+    <section>
+      <h2>不想填表？</h2>
+      <p>也可以先回到公司地图，用「加入看板」记录你想投的公司。看板备注只存在你的浏览器里，不会自动发给运营者。</p>
+    </section>
+
+    <p class="legal-updated">最近更新：2026-12-13</p>
+  </main>
+
+  <script src="assets/config.js"></script>
+  <script>
+    (function () {
+      var url = window.HAOTOU_FEEDBACK_URL || "";
+      var link = document.getElementById("feedback-link");
+      var status = document.getElementById("feedback-status");
+      if (url) {
+        link.href = url;
+        link.removeAttribute("aria-disabled");
+        link.removeAttribute("target");
+        link.textContent = "打开表单";
+        status.textContent = "反馈表单已配置，提交后由运营者统一处理。";
+      } else {
+        link.href = "#";
+        link.setAttribute("aria-disabled", "true");
+        link.classList.add("is-disabled");
+        link.textContent = "待配置";
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          status.textContent = "反馈表单尚未配置。上线前会在 assets/config.js 填入金数据/腾讯问卷链接。";
+        });
+        status.textContent = "反馈表单待配置：在 assets/config.js 填入 HAOTOU_FEEDBACK_URL 后即可使用。";
+      }
+    })();
+  </script>
+</body>
+</html>

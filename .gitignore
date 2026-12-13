@@ -1,0 +1,9 @@
+.chrome-profile/
+.chrome-profile-*/
+dist/
+data/raw/
+docs/screenshots/
+screenshots/
+*.log
+.env
+.env.*

@@ -1,0 +1,33 @@
+{
+  "total": 300,
+  "byOwnership": {
+    "state": 98,
+    "private": 163,
+    "foreign": 39
+  },
+  "byIndustry": {
+    "defense": 10,
+    "electronics": 12,
+    "finance": 10,
+    "energy": 44,
+    "internet": 19,
+    "auto": 10,
+    "manufacturing": 92,
+    "logistics": 16,
+    "agriculture": 12,
+    "construction": 13,
+    "culture": 4,
+    "public": 2,
+    "consulting": 10,
+    "consumer": 17,
+    "health": 13,
+    "other": 16
+  },
+  "verified": 243,
+  "review": 57,
+  "careers": 184,
+  "officialHome": 52,
+  "autumn": 152,
+  "intern": 47,
+  "note": "首批 300 家；243 家链接通过 HTTP 核验，57 家待人工复核。"
+}

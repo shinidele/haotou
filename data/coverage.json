@@ -1,0 +1,35 @@
+{
+  "total": 500,
+  "byOwnership": {
+    "state": 103,
+    "private": 321,
+    "foreign": 76
+  },
+  "byIndustry": {
+    "defense": 10,
+    "electronics": 15,
+    "finance": 18,
+    "energy": 60,
+    "internet": 29,
+    "auto": 18,
+    "manufacturing": 202,
+    "logistics": 21,
+    "agriculture": 15,
+    "construction": 17,
+    "culture": 5,
+    "public": 2,
+    "consulting": 15,
+    "consumer": 24,
+    "health": 20,
+    "other": 29
+  },
+  "withEntry": 500,
+  "verified": 380,
+  "review": 120,
+  "careers": 284,
+  "officialHome": 216,
+  "autumn": 181,
+  "intern": 59,
+  "missing": 0,
+  "note": "500 家全部有官方入口；380 家 HTTP 核验通过，120 家待复核。"
+}

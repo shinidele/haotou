@@ -2,6 +2,8 @@
 .chrome-profile-*/
 .wrangler/
 dist/
+review-results.csv
+data/review-results.csv
 data/raw/
 docs/screenshots/
 screenshots/

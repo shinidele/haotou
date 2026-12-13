@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review 工作台 · 好投</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .review-page { background: #f4f1e8; min-height: 100vh; }
+    .review-head { max-width: 1240px; margin: 0 auto; padding: 28px 24px 16px; display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+    .review-head h1 { margin: 6px 0 0; font-size: 36px; letter-spacing: -.05em; }
+    .review-head p { margin: 6px 0 0; color: var(--muted); font-size: 12px; }
+    .review-main { max-width: 1240px; margin: 0 auto; padding: 0 24px 80px; }
+    .review-stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .review-stat { padding: 9px 12px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--surface); font-size: 11px; }
+    .review-stat b { font-family: var(--font-mono); font-size: 15px; }
+    .review-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
+    .review-toolbar select, .review-toolbar button { height: 32px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); font: inherit; font-size: 11px; }
+    .review-table-wrap { overflow: auto; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); }
+    .review-table { width: 100%; border-collapse: collapse; min-width: 1080px; }
+    .review-table th, .review-table td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-size: 11px; }
+    .review-table th { position: sticky; top: 0; background: #ece8dc; z-index: 1; font-size: 9px; color: var(--muted); }
+    .review-table tr:last-child td { border-bottom: 0; }
+    .review-name { font-weight: 700; color: var(--ink); }
+    .review-sub { margin-top: 3px; color: var(--muted-light); font-family: var(--font-mono); font-size: 9px; }
+    .review-url { display: block; max-width: 300px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--green-mid); font-size: 10px; }
+    .review-url:hover { text-decoration: underline; }
+    .review-code { display: inline-block; padding: 1px 5px; border-radius: 3px; background: #fbf2dc; color: #8a6410; font-family: var(--font-mono); font-size: 9px; }
+    .review-actions { display: flex; flex-wrap: wrap; gap: 4px; min-width: 190px; }
+    .review-actions button { padding: 5px 7px; border: 1px solid var(--line-strong); border-radius: 4px; background: #fff; font-size: 10px; cursor: pointer; }
+    .review-actions button.is-active[data-result="verified"] { background: #e8f5e9; border-color: #7bbf85; color: #1d6b2b; }
+    .review-actions button.is-active[data-result="official_home"] { background: #e8f0ff; border-color: #8aa9e8; color: #1d4ed8; }
+    .review-actions button.is-active[data-result="broken"] { background: #fdeaea; border-color: #e2a0a0; color: #a12323; }
+    .review-note { width: 170px; height: 30px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-size: 10px; }
+    .review-empty { padding: 60px 20px; text-align: center; color: var(--muted); }
+    .review-done { opacity: .55; }
+    @media (max-width: 700px) {
+      .review-head { display: block; }
+      .review-main { padding: 0 12px 60px; }
+      .review-head { padding: 20px 12px 12px; }
+    }
+  </style>
+</head>
+<body class="review-page">
+  <header class="review-head">
+    <div>
+      <p class="section-kicker">LINK REVIEW / LOCAL ONLY</p>
+      <h1>Review 工作台</h1>
+      <p>只处理 status=review 的链接。结果只保存在本机 localStorage；复核完导出 CSV，再跑导入脚本。</p>
+    </div>
+    <a class="legal-back" href="/">← 返回网站</a>
+  </header>
+
+  <main class="review-main">
+    <div class="review-stats" id="review-stats"></div>
+    <div class="review-toolbar">
+      <select id="review-filter" aria-label="筛选">
+        <option value="all">全部 review</option>
+        <option value="pending">未处理</option>
+        <option value="verified">已通过</option>
+        <option value="official_home">改为官网</option>
+        <option value="broken">失效</option>
+        <option value="skipped">跳过</option>
+      </select>
+      <button type="button" id="review-export">导出 review-results.csv</button>
+      <button type="button" id="review-clear">清空本地结果</button>
+      <span class="review-code" id="review-progress"></span>
+    </div>
+    <div class="review-table-wrap">
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>公司</th>
+            <th>入口</th>
+            <th>HTTP</th>
+            <th>结果</th>
+            <th>备注</th>
+          </tr>
+        </thead>
+        <tbody id="review-body"></tbody>
+      </table>
+      <div class="review-empty" id="review-empty" hidden>没有符合筛选条件的链接。</div>
+    </div>
+  </main>
+
+  <script src="assets/data.js"></script>
+  <script>
+    (function () {
+      "use strict";
+      var STORAGE_KEY = "haotou-review-v1";
+      var data = window.HAOTOU_DATA || { companies: [], industries: [] };
+      var industryName = {};
+      (data.industries || []).forEach(function (item) { industryName[item.id] = item.name; });
+      var reviews = (data.companies || []).filter(function (item) { return item.status === "review"; });
+      var state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      var filter = "all";
+
+      var els = {
+        stats: document.getElementById("review-stats"),
+        body: document.getElementById("review-body"),
+        empty: document.getElementById("review-empty"),
+        filter: document.getElementById("review-filter"),
+        export: document.getElementById("review-export"),
+        clear: document.getElementById("review-clear"),
+        progress: document.getElementById("review-progress")
+      };
+
+      function save() {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      }
+
+      function resultOf(id) {
+        return (state[id] && state[id].result) || "pending";
+      }
+
+      function label(value) {
+        return { verified: "通过", official_home: "官网", broken: "失效", skipped: "跳过", pending: "未处理" }[value] || value;
+      }
+
+      function escapeHtml(value) {
+        return String(value || "").replace(/[&<>"']/g, function (char) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char];
+        });
+      }
+
+      function safeUrl(value) {
+        return /^https?:\/\//i.test(value || "") ? value : "";
+      }
+
+      function renderStats() {
+        var counts = { verified: 0, official_home: 0, broken: 0, skipped: 0, pending: 0 };
+        reviews.forEach(function (item) { counts[resultOf(item.id)] += 1; });
+        els.stats.innerHTML = [
+          ["review 总数", reviews.length],
+          ["已通过", counts.verified],
+          ["改为官网", counts.official_home],
+          ["失效", counts.broken],
+          ["跳过", counts.skipped],
+          ["未处理", counts.pending]
+        ].map(function (pair) {
+          return '<span class="review-stat">' + pair[0] + ' <b>' + pair[1] + '</b></span>';
+        }).join("");
+        els.progress.textContent = "已处理 " + (reviews.length - counts.pending) + " / " + reviews.length;
+      }
+
+      function render() {
+        var list = reviews.filter(function (item) {
+          return filter === "all" || resultOf(item.id) === filter;
+        });
+        els.empty.hidden = list.length > 0;
+        els.body.innerHTML = list.map(function (item, index) {
+          var result = resultOf(item.id);
+          var url = safeUrl(item.url);
+          var official = safeUrl(item.officialUrl);
+          var code = item.lastCheckStatus ? String(item.lastCheckStatus) : "未检";
+          var buttons = [
+            ["verified", "通过"],
+            ["official_home", "改官网"],
+            ["broken", "失效"],
+            ["skipped", "跳过"]
+          ].map(function (pair) {
+            return '<button type="button" data-id="' + item.id + '" data-result="' + pair[0] + '" class="' + (result === pair[0] ? "is-active" : "") + '">' + pair[1] + '</button>';
+          }).join("");
+          return '<tr class="' + (result !== "pending" ? "review-done" : "") + '">' +
+            '<td>' + (index + 1) + '</td>' +
+            '<td><div class="review-name">' + escapeHtml(item.shortName || item.name) + '</div><div class="review-sub">' + escapeHtml(item.name) + ' · ' + escapeHtml(item.ownershipDetail) + ' · ' + escapeHtml(industryName[item.industry] || item.industry) + '</div></td>' +
+            '<td>' + (url ? '<a class="review-url" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(url) + '</a>' : '<span class="review-code">无链接</span>') +
+              (official && official !== url ? '<a class="review-url" href="' + escapeHtml(official) + '" target="_blank" rel="noopener noreferrer">官网：' + escapeHtml(official) + '</a>' : '') +
+              '<div class="review-sub">' + escapeHtml(item.linkType === "careers" ? "直达招聘页" : "官网入口") + '</div></td>' +
+            '<td><span class="review-code">' + escapeHtml(code) + '</span></td>' +
+            '<td><div class="review-actions">' + buttons + '</div></td>' +
+            '<td><input class="review-note" data-id="' + item.id + '" value="' + escapeHtml(state[item.id] && state[item.id].note || "") + '" placeholder="备注/正确链接"></td>' +
+            '</tr>';
+        }).join("");
+      }
+
+      els.body.addEventListener("click", function (event) {
+        var button = event.target.closest("button[data-id][data-result]");
+        if (!button) return;
+        var id = button.dataset.id;
+        var result = button.dataset.result;
+        var company = reviews.find(function (item) { return item.id === id; });
+        state[id] = state[id] || {};
+        state[id].result = result;
+        if (result === "official_home" && company && company.officialUrl) state[id].url = company.officialUrl;
+        save();
+        renderStats();
+        render();
+      });
+
+      els.body.addEventListener("input", function (event) {
+        var input = event.target.closest("input[data-id]");
+        if (!input) return;
+        var id = input.dataset.id;
+        state[id] = state[id] || {};
+        state[id].note = input.value;
+        save();
+      });
+
+      els.filter.addEventListener("change", function () {
+        filter = els.filter.value;
+        render();
+      });
+
+      els.export.addEventListener("click", function () {
+        var rows = [["id", "name", "result", "url", "note"]];
+        reviews.forEach(function (item) {
+          var entry = state[item.id] || {};
+          rows.push([item.id, item.name, entry.result || "pending", entry.url || item.url || "", entry.note || ""]);
+        });
+        var csv = rows.map(function (row) {
+          return row.map(function (cell) { return '"' + String(cell).replace(/"/g, '""') + '"'; }).join(",");
+        }).join("\r\n");
+        var blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8" });
+        var link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "review-results.csv";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(link.href);
+      });
+
+      els.clear.addEventListener("click", function () {
+        if (!window.confirm("清空本机所有复核结果？")) return;
+        state = {};
+        save();
+        renderStats();
+        render();
+      });
+
+      if (!reviews.length) {
+        els.empty.hidden = false;
+        els.empty.textContent = "当前没有 status=review 的公司。";
+      }
+      renderStats();
+      render();
+    })();
+  </script>
+</body>
+</html>

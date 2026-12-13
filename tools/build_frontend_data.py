@@ -37,10 +37,13 @@ for index, company in enumerate(companies, start=1):
         "intern": bool(company.get("intern")),
         "autumn": bool(company.get("autumn")),
         "url": company.get("careersUrl") or company.get("officialUrl") or "",
+        "officialUrl": company.get("officialUrl") or "",
         "linkType": link_type,
         "source": source,
         "sourceLabel": source_labels.get(source, "国家名单"),
         "status": company.get("status", "linked"),
+        "lastCheckStatus": company.get("lastCheckStatus"),
+        "lastCheckedAt": company.get("lastCheckedAt"),
         "lastVerifiedAt": company.get("lastVerifiedAt"),
         "order": index,
     })

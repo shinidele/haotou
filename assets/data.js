@@ -11127,6 +11127,6 @@ window.HAOTOU_DATA = {
     "industries": 17,
     "ownership": 3,
     "updatedAt": "2026.12",
-    "note": "500 家全部有官方入口；380 家 HTTP 核验通过，120 家待复核。"
+    "note": "500 家全部有官方入口；436 家核验通过，64 家待复核。"
   }
 };

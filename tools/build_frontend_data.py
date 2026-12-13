@@ -56,7 +56,10 @@ payload = {
         "industries": len(industries),
         "ownership": 3,
         "updatedAt": "2026.12",
-        "note": "500 家全部有官方入口；380 家 HTTP 核验通过，120 家待复核。"
+        "note": "500 家全部有官方入口；%d 家核验通过，%d 家待复核。" % (
+            sum(1 for c in companies if c.get("status") == "verified"),
+            sum(1 for c in companies if c.get("status") == "review"),
+        )
     }
 }
 Path("assets/data.js").write_text(

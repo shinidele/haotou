@@ -1,5 +1,6 @@
 .chrome-profile/
 .chrome-profile-*/
+.wrangler/
 dist/
 data/raw/
 docs/screenshots/

@@ -34,6 +34,8 @@ node serve.js
 
 上线前逐项过 [LAUNCH.md](LAUNCH.md)。
 
+自动部署（GitHub Actions → Pages）见 [GITHUB_DEPLOY.md](GITHUB_DEPLOY.md)。
+
 Cloudflare Pages：
 
 - Framework preset：None

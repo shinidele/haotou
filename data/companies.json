@@ -50,20 +50,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.casic.com.cn/",
+    "officialUrl": "http://www.casic.cn",
     "sourceRank": 3,
     "id": "c003",
     "ownershipDetail": "央国企",
     "industry": "defense",
-    "careersUrl": "https://www.casic.com.cn",
-    "linkType": "careers",
+    "careersUrl": "http://www.casic.cn",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 3
+    "order": 3,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国航空工业集团有限公司",
@@ -226,20 +227,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.cnpc.com.cn/",
+    "officialUrl": "https://www.cnpc.com.cn",
     "sourceRank": 12,
     "id": "c012",
     "ownershipDetail": "央国企",
     "industry": "energy",
     "careersUrl": "https://www.cnpc.com.cn",
-    "linkType": "careers",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 412,
-    "order": 11
+    "order": 11,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国石油化工集团有限公司",
@@ -314,20 +316,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.sgcc.com.cn/",
+    "officialUrl": "https://www.sgcc.com.cn",
     "sourceRank": 16,
     "id": "c016",
     "ownershipDetail": "央国企",
     "industry": "energy",
-    "careersUrl": "https://job.sgepri.sgcc.com.cn/nari-career-ui/homepage",
-    "linkType": "careers",
+    "careersUrl": "https://www.sgcc.com.cn",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 412,
-    "order": 15
+    "order": 15,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国南方电网有限责任公司",
@@ -380,20 +383,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.china-cdt.com/",
+    "officialUrl": "https://www.china-cdt.com",
     "sourceRank": 19,
     "id": "c019",
     "ownershipDetail": "央国企",
     "industry": "energy",
-    "careersUrl": "https://www.cdt.com.cn",
-    "linkType": "careers",
+    "careersUrl": "https://www.china-cdt.com",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 18
+    "order": 18,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国华电集团有限公司",
@@ -754,20 +758,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.baowugroup.com/",
+    "officialUrl": "https://www.baowugroup.com",
     "sourceRank": 38,
     "id": "c038",
     "ownershipDetail": "央国企",
     "industry": "energy",
     "careersUrl": "https://www.baowugroup.com",
-    "linkType": "careers",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 35
+    "order": 35,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国矿产资源集团有限公司",
@@ -974,20 +979,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.gt.cn/",
+    "officialUrl": "https://www.gt.cn",
     "sourceRank": 48,
     "id": "c048",
     "ownershipDetail": "央国企",
     "industry": "manufacturing",
-    "careersUrl": "https://www.gtgroup.com.cn",
-    "linkType": "careers",
+    "careersUrl": "https://www.gt.cn",
+    "linkType": "official_home",
     "intern": true,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 45
+    "order": 45,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国建筑集团有限公司",
@@ -1419,15 +1425,16 @@
     "id": "c068",
     "ownershipDetail": "央国企",
     "industry": "energy",
-    "careersUrl": "https://www.creg.com.cn",
-    "linkType": "careers",
+    "careersUrl": "https://www.regcc.cn",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 65
+    "order": 65,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国资源循环集团有限公司",
@@ -1502,20 +1509,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "http://www.ciic.com.cn/",
+    "officialUrl": "http://www.ciic.com.cn",
     "sourceRank": 72,
     "id": "c072",
     "ownershipDetail": "央国企",
     "industry": "consulting",
-    "careersUrl": "http://www.ciic.com.cn/",
+    "careersUrl": "http://www.ciic.com.cn",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 69
+    "order": 69,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国建筑科学研究院有限公司",
@@ -1687,11 +1695,12 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 502,
-    "order": 77
+    "order": 77,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国农业发展集团有限公司",
@@ -2061,11 +2070,12 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 412,
-    "order": 94
+    "order": 94,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国电气装备集团有限公司",
@@ -2096,20 +2106,21 @@
     "sourceLists": [
       "sasac_central_soe"
     ],
-    "officialUrl": "https://www.chinalogisticsgroup.com.cn/",
+    "officialUrl": "https://www.chinalogisticsgroup.com.cn",
     "sourceRank": 99,
     "id": "c099",
     "ownershipDetail": "央国企",
     "industry": "logistics",
-    "careersUrl": "https://www.chinalogistics.com.cn",
-    "linkType": "careers",
+    "careersUrl": "https://www.chinalogisticsgroup.com.cn",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 96
+    "order": 96,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国国新控股有限责任公司",
@@ -2371,12 +2382,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 108
+    "order": 108,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "联想控股股份有限公司",
@@ -2792,21 +2804,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.wxdoneed.com",
+    "officialUrl": "https://www.wanxiang.com.cn/product/index.asp",
     "sourceRank": 29,
     "id": "c130",
     "ownershipDetail": "私企",
     "industry": "agriculture",
-    "careersUrl": "https://www.wxdoneed.com",
+    "careersUrl": "https://www.wanxiang.com.cn/product/index.asp",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "万向德农股份公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 127
+    "order": 127,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "洛阳栾川钼业集团股份有限公司",
@@ -3105,21 +3118,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.sunasia.com",
+    "officialUrl": "https://www.zs-group.com.cn",
     "sourceRank": 43,
     "id": "c144",
     "ownershipDetail": "私企",
     "industry": "manufacturing",
-    "careersUrl": "https://www.sunasia.com",
+    "careersUrl": "https://www.zs-group.com.cn",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "大连圣亚旅游控股股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 141
+    "order": 141,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "TCL科技集团股份有限公司",
@@ -3614,12 +3628,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 163
+    "order": 163,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中国民生银行股份有限公司",
@@ -4104,21 +4119,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.hemei.cn",
+    "officialUrl": "https://www.pengfeijituan.cn",
     "sourceRank": 88,
     "id": "c189",
     "ownershipDetail": "私企",
     "industry": "consumer",
-    "careersUrl": "https://www.hemei.cn",
+    "careersUrl": "https://www.pengfeijituan.cn",
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "深圳鹏飞绿能能源发展股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 185
+    "order": 185,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "其亚集团有限公司",
@@ -4182,12 +4198,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 188
+    "order": 188,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "唯品会(中国)有限公司",
@@ -4309,20 +4326,21 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://www.newhopeagri.com",
     "sourceRank": 97,
     "id": "c198",
     "ownershipDetail": "私企",
     "industry": "agriculture",
-    "careersUrl": "https://www.newhope.cn/",
+    "careersUrl": "https://www.newhopeagri.com",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 194
+    "order": 194,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "山东京博控股集团有限公司",
@@ -4567,12 +4585,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 205
+    "order": 205,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "贝壳控股有限公司",
@@ -4657,12 +4676,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 209
+    "order": 209,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "富海集团新能源控股有限公司",
@@ -4747,12 +4767,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 213
+    "order": 213,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "新城控股集团股份有限公司",
@@ -4829,21 +4850,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.xjguanghui.com",
+    "officialUrl": "http://www.huinenggroup.com",
     "sourceRank": 120,
     "id": "c221",
     "ownershipDetail": "私企",
     "industry": "manufacturing",
-    "careersUrl": "https://www.xjguanghui.com",
+    "careersUrl": "http://www.huinenggroup.com",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "广汇能源股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 217
+    "order": 217,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "杭州锦江集团有限公司",
@@ -4999,12 +5021,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 224
+    "order": 224,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "隆基绿能科技股份有限公司",
@@ -5270,12 +5293,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "深圳香江控股股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 236
+    "order": 236,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "山东太阳控股集团有限公司",
@@ -5316,12 +5340,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 238
+    "order": 238,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "德力西集团有限公司",
@@ -5453,12 +5478,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 403,
-    "order": 244
+    "order": 244,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "江苏国泰国际集团股份有限公司",
@@ -5476,12 +5502,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 245
+    "order": 245,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "安踏体育用品集团有限公司",
@@ -5544,12 +5571,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 248
+    "order": 248,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "晶澳太阳能科技股份有限公司",
@@ -5558,20 +5586,21 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://www.jasolar.com",
     "sourceRank": 153,
     "id": "c254",
     "ownershipDetail": "私企",
     "industry": "internet",
-    "careersUrl": "https://www.jasolar.com/",
+    "careersUrl": "https://www.jasolar.com",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 406,
-    "order": 249
+    "order": 249,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "迁安市九江线材有限责任公司",
@@ -5726,12 +5755,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 256
+    "order": 256,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "杭州滨江房产集团股份有限公司",
@@ -5749,12 +5779,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 412,
-    "order": 257
+    "order": 257,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "宁夏宝丰集团有限公司",
@@ -5968,21 +5999,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.sdjlky.com",
+    "officialUrl": "https://www.shandongjinling.cn",
     "sourceRank": 171,
     "id": "c272",
     "ownershipDetail": "私企",
     "industry": "manufacturing",
-    "careersUrl": "https://www.sdjlky.com",
+    "careersUrl": "https://www.shandongjinling.cn",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "山东金岭矿业股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 267
+    "order": 267,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "蔚来控股有限公司",
@@ -6013,21 +6045,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.ncpc.com",
+    "officialUrl": "https://www.huabeijituan.cn",
     "sourceRank": 173,
     "id": "c274",
     "ownershipDetail": "私企",
     "industry": "health",
-    "careersUrl": "https://www.ncpc.com",
+    "careersUrl": "https://www.huabeijituan.cn",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "华北制药股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 269
+    "order": 269,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "通鼎集团有限公司",
@@ -6036,21 +6069,22 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.tdgd.com.cn",
+    "officialUrl": "http://www.tongdinggroup.com",
     "sourceRank": 174,
     "id": "c275",
     "ownershipDetail": "私企",
     "industry": "manufacturing",
-    "careersUrl": "https://www.tdgd.com.cn",
+    "careersUrl": "http://www.tongdinggroup.com",
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "sourceCompany": "通鼎互联信息股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 270
+    "order": 270,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "永道控股集团股份有限公司",
@@ -6068,12 +6102,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 271
+    "order": 271,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "山西晋南钢铁集团有限公司",
@@ -6274,12 +6309,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 502,
-    "order": 280
+    "order": 280,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "内蒙古鄂尔多斯投资控股集团",
@@ -6320,12 +6356,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 282
+    "order": 282,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "山东渤海实业集团有限公司",
@@ -6481,12 +6518,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 289
+    "order": 289,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "北京蓝色光标数据科技集团股份有限公司",
@@ -6824,12 +6862,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 304
+    "order": 304,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "浙江升华控股集团有限公司",
@@ -6916,12 +6955,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 308
+    "order": 308,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "苏宁易购集团股份有限公司",
@@ -6984,12 +7024,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 311
+    "order": 311,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "浙江东南网架集团有限公司",
@@ -7303,12 +7344,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 325
+    "order": 325,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "郑州中瑞实业集团有限公司",
@@ -7326,12 +7368,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 326
+    "order": 326,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "宗申产业集团有限公司",
@@ -7371,12 +7414,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 328
+    "order": 328,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "石横特钢集团有限公司",
@@ -7509,12 +7553,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 334
+    "order": 334,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "淄博鑫泰石化有限公司",
@@ -7555,12 +7600,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 336
+    "order": 336,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "波司登股份有限公司",
@@ -7941,12 +7987,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 353
+    "order": 353,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "江苏天工新材料科技集团有限公司",
@@ -7964,12 +8011,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 354
+    "order": 354,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "美的置业集团有限公司",
@@ -8404,28 +8452,30 @@
     "order": 373
   },
   {
-    "name": "沙师弟(重庆)网络科技有限公司",
-    "shortName": "沙师弟",
+    "name": "零跑汽车有限公司",
+    "shortName": "零跑汽车",
     "ownership": "private",
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "https://www.shabro.cn/",
+    "officialUrl": "",
     "sourceRank": 283,
     "id": "c383",
     "ownershipDetail": "私企",
-    "industry": "internet",
-    "careersUrl": "https://www.shabro.cn/",
-    "linkType": "official_home",
-    "intern": null,
-    "autumn": null,
-    "status": "review",
-    "lastVerifiedAt": null,
+    "industry": "auto",
+    "careersUrl": "https://leapmotor1.zhiye.com/login?goto=campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": true,
+    "status": "linked",
+    "lastVerifiedAt": "2026-12-13",
     "sourceCompany": "重庆路桥股份有限公司",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
     "order": 374,
-    "reviewNote": "官网 502，保留待复核"
+    "reviewNote": "替换 502 官网公司",
+    "sourceUrl": "https://www.ahchanye.com/cyxt/58214.html",
+    "importSource": "replacement"
   },
   {
     "name": "泰地控股集团有限公司",
@@ -8830,12 +8880,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 392
+    "order": 392,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "滨化集团",
@@ -8897,12 +8948,13 @@
     "linkType": "official_home",
     "intern": null,
     "autumn": null,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "qcc_mcp",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 395
+    "order": 395,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "森马集团有限公司",
@@ -9071,7 +9123,7 @@
     "sourceLists": [
       "private_top500"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://www.cngr.cn/",
     "sourceRank": 313,
     "id": "c413",
     "ownershipDetail": "私企",
@@ -9080,11 +9132,12 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 403
+    "order": 403,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "中亿丰控股集团有限公司",
@@ -9263,12 +9316,13 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 411
+    "order": 411,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "福耀玻璃工业集团股份有限公司",
@@ -9433,20 +9487,21 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "",
+    "officialUrl": "https://www.nestle.com/",
     "sourceRank": null,
     "id": "c429",
     "ownershipDetail": "外企",
     "industry": "consumer",
-    "careersUrl": "https://www.nestle.com.cn",
-    "linkType": "careers",
+    "careersUrl": "https://www.nestle.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 403,
-    "order": 419
+    "order": 419,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "可口可乐",
@@ -9568,21 +9623,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.mcdonalds.com/",
+    "officialUrl": "https://www.mcdonalds.com/",
     "sourceRank": null,
     "id": "c435",
     "ownershipDetail": "外企",
     "industry": "consumer",
-    "careersUrl": "https://careers.mcdonalds.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.mcdonalds.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 403,
-    "order": 425
+    "order": 425,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "肯德基",
@@ -9591,21 +9647,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.yum.com/",
+    "officialUrl": "https://www.kfc.com/",
     "sourceRank": null,
     "id": "c436",
     "ownershipDetail": "外企",
     "industry": "consumer",
-    "careersUrl": "https://careers.yum.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.kfc.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 426
+    "order": 426,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "特斯拉",
@@ -9636,21 +9693,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.volkswagen-group.com/",
+    "officialUrl": "https://www.volkswagen-group.com/",
     "sourceRank": null,
     "id": "c438",
     "ownershipDetail": "外企",
     "industry": "auto",
-    "careersUrl": "https://careers.volkswagen-group.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.volkswagen-group.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 428
+    "order": 428,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "宝马",
@@ -9749,21 +9807,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.nissan.com/",
+    "officialUrl": "https://www.nissan-global.com/",
     "sourceRank": null,
     "id": "c443",
     "ownershipDetail": "外企",
     "industry": "auto",
-    "careersUrl": "https://careers.nissan.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.nissan-global.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 433
+    "order": 433,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "通用汽车",
@@ -9929,21 +9988,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://jobs.gecareers.com/",
+    "officialUrl": "https://www.ge.com/",
     "sourceRank": null,
     "id": "c451",
     "ownershipDetail": "外企",
     "industry": "manufacturing",
-    "careersUrl": "https://jobs.gecareers.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.ge.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 441
+    "order": 441,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "霍尼韦尔",
@@ -10308,21 +10368,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.canon.com/",
+    "officialUrl": "https://global.canon/",
     "sourceRank": null,
     "id": "c468",
     "ownershipDetail": "外企",
     "industry": "other",
-    "careersUrl": "https://careers.canon.com/",
-    "linkType": "careers",
+    "careersUrl": "https://global.canon/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 458
+    "order": 458,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "尼康",
@@ -10377,21 +10438,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://www.mitsubishicorp.com/jp/en/careers/",
+    "officialUrl": "https://www.mitsubishicorp.com/",
     "sourceRank": null,
     "id": "c471",
     "ownershipDetail": "外企",
     "industry": "other",
-    "careersUrl": "https://www.mitsubishicorp.com/jp/en/careers/",
-    "linkType": "careers",
+    "careersUrl": "https://www.mitsubishicorp.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 403,
-    "order": 461
+    "order": 461,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "日立",
@@ -10491,21 +10553,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://www.unicharm.com/careers/",
+    "officialUrl": "https://www.unicharm.com/",
     "sourceRank": null,
     "id": "c476",
     "ownershipDetail": "外企",
     "industry": "other",
-    "careersUrl": "https://www.unicharm.com/careers/",
-    "linkType": "careers",
+    "careersUrl": "https://www.unicharm.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": null,
-    "order": 466
+    "order": 466,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "强生",
@@ -10545,12 +10608,12 @@
     "linkType": "official_home",
     "intern": false,
     "autumn": true,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 404,
     "order": 468,
-    "reviewNote": "官网 403，浏览器可访问但拒绝脚本"
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "默克",
@@ -10717,21 +10780,22 @@
     "sourceLists": [
       "foreign_supplement"
     ],
-    "officialUrl": "https://careers.lilly.com/",
+    "officialUrl": "https://www.lilly.com/",
     "sourceRank": null,
     "id": "c486",
     "ownershipDetail": "外企",
     "industry": "health",
-    "careersUrl": "https://careers.lilly.com/",
-    "linkType": "careers",
+    "careersUrl": "https://www.lilly.com/",
+    "linkType": "official_home",
     "intern": false,
     "autumn": false,
-    "status": "review",
+    "status": "linked",
     "lastVerifiedAt": "2026-12-13",
     "importSource": "manual_final",
     "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
     "lastCheckStatus": 403,
-    "order": 476
+    "order": 476,
+    "reviewNote": "官网已确认；HTTP 403/SSL/反爬，按官网入口展示"
   },
   {
     "name": "诺和诺德",

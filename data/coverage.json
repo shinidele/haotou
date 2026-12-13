@@ -24,12 +24,12 @@
     "other": 29
   },
   "withEntry": 500,
-  "verified": 384,
-  "review": 116,
-  "careers": 287,
-  "officialHome": 213,
+  "verified": 436,
+  "review": 64,
+  "careers": 277,
+  "officialHome": 223,
   "autumn": 183,
   "intern": 60,
   "missing": 0,
-  "note": "500 家全部有官方入口；384 家 HTTP 核验通过，116 家待复核。"
+  "note": "500 家全部有官方入口；436 家核验通过，64 家待复核。"
 }

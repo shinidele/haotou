@@ -3,13 +3,23 @@ const fs = require("fs");
 const path = require("path");
 
 const DATA = path.resolve(__dirname, "..", "data");
-const input = JSON.parse(fs.readFileSync(path.join(DATA, "review_auto.json"), "utf8"));
-const targets = input.filter((row) => row.auto_result === "manual");
+const CDP_PORT = process.env.CDP_PORT || "9222";
+const companies = JSON.parse(fs.readFileSync(path.join(DATA, "companies.json"), "utf8"));
+const targets = companies.filter((row) => row.status === "review").map((row) => ({
+  id: row.id,
+  name: row.name,
+  shortName: row.shortName,
+  ownership: row.ownership,
+  industry: row.industry,
+  url: row.careersUrl || row.officialUrl || "",
+  officialUrl: row.officialUrl || "",
+  linkType: row.linkType || ""
+}));
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function main() {
-  const target = await fetch("http://127.0.0.1:9222/json/new?about:blank", { method: "PUT" }).then((res) => res.json());
+  const target = await fetch(`http://127.0.0.1:${CDP_PORT}/json/new?about:blank`, { method: "PUT" }).then((res) => res.json());
   const ws = new WebSocket(target.webSocketDebuggerUrl);
   const pending = new Map();
   let id = 0;
@@ -105,10 +115,10 @@ async function main() {
     }
   }
 
-  fs.writeFileSync(path.join(DATA, "review_browser.json"), JSON.stringify(output, null, 2), "utf8");
-  console.log("written", path.join(DATA, "review_browser.json"));
+  fs.writeFileSync(path.join(DATA, "review_browser_all.json"), JSON.stringify(output, null, 2), "utf8");
+  console.log("written", path.join(DATA, "review_browser_all.json"));
   ws.close();
-  await fetch(`http://127.0.0.1:9222/json/close/${target.id}`);
+  await fetch(`http://127.0.0.1:${CDP_PORT}/json/close/${target.id}`);
 }
 
 main().catch((error) => {

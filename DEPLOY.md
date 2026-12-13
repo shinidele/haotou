@@ -16,13 +16,12 @@ Cloudflare Pages 单文件上限 **25 MiB**。整个项目里的 `.chrome-profil
 
 ## 上传这个目录
 
-只上传 `dist/` 里的 14 个文件：
+只上传 `dist/` 里的 13 个文件：
 
 ```text
 dist/
 ├── 404.html
 ├── favicon.svg
-├── feedback.html
 ├── index.html
 ├── privacy.html
 ├── robots.txt
@@ -37,7 +36,7 @@ dist/
     └── styles.css
 ```
 
-总体积约 **0.41 MB**，最大单文件 `assets/data.js` 约 **286 KB**。
+总体积约 **0.40 MB**，最大单文件 `assets/data.js` 约 **286 KB**。
 
 ## 直接上传
 

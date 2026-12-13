@@ -48,8 +48,7 @@ Cloudflare Pages：
 
 1. `assets/config.js` 已填 Umami Cloud 的 `websiteId`；
 2. 64 家官网入口的 HTTP 反爬/SSL 持续抽检；
-3. 在 `assets/config.js` 填 `HAOTOU_FEEDBACK_URL`（金数据/腾讯问卷公开链接）；
-4. 完成 500 家链接抽检后再对外。
+3. 完成 500 家链接抽检后再对外。
 
 ## 数据文件
 
@@ -93,5 +92,4 @@ python tools/verify_links.py
 ## 已知缺口
 
 - 64 家按官网入口展示，HTTP 403/SSL/反爬需要在真实浏览器中抽检；
-- 反馈页已就绪，但 `HAOTOU_FEEDBACK_URL` 还是空的；
-- Umami 已配置；反馈表单链接仍待补。
+- Umami 已配置；反馈功能暂不提供。

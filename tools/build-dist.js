@@ -11,7 +11,6 @@ const files = [
   "index.html",
   "privacy.html",
   "sources.html",
-  "feedback.html",
   "404.html",
   "favicon.svg",
   "robots.txt",

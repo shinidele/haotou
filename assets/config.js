@@ -4,6 +4,3 @@ window.HAOTOU_ANALYTICS = {
   websiteId: "d9bd8389-e46b-4655-8dd4-4295f0b952ee",
   debug: false
 };
-
-/* 金数据 / 腾讯问卷的公开填写链接；留空时反馈页显示“待配置”。 */
-window.HAOTOU_FEEDBACK_URL = "";

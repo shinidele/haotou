@@ -16,8 +16,5 @@
 /sources
   Cache-Control: no-cache
 
-/feedback
-  Cache-Control: no-cache
-
 /404.html
   Cache-Control: no-cache

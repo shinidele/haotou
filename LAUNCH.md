@@ -24,12 +24,11 @@
 - [x] 投递看板、状态、备注、CSV
 - [x] 移动端 390px 无横向滚动
 - [x] 筛选抽屉、看板抽屉
-- [x] 隐私、名单来源、反馈、404
+- [x] 隐私、名单来源、404
 
 ## 3. 数据门
 
 - [x] `assets/config.js` 填 Umami `websiteId`
-- [ ] `assets/config.js` 填 `HAOTOU_FEEDBACK_URL`
 - [ ] 域名替换 `sitemap.xml`、`robots.txt`、canonical 中的 `haotou.example`
 - [ ] 域名 HTTPS 可访问
 - [ ] 404 返回正确状态码
@@ -77,6 +76,6 @@
 
 ## 7. Go / No-Go
 
-**Go 条件**：500 家全部有入口，436 家已核验，64 家按官网入口展示，Umami/反馈/域名已配置。
+**Go 条件**：500 家全部有入口，436 家已核验，64 家按官网入口展示，Umami/域名已配置。
 
 **No-Go 条件**：出现大批 404、移动端阻断、隐私页不可访问、统计脚本阻塞页面、外链指向非官方域名。

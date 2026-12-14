@@ -81,7 +81,7 @@ for row in rows:
             "importSource": "job_radar",
         }
 
-selected = list(best.values())[:140]
+selected = list(best.values())[:221]
 (DATA / "radar_129.json").write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding="utf-8")
 print("unique private-like direct candidates", len(best), "selected", len(selected))
 for item in selected[:20]:

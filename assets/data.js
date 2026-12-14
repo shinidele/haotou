@@ -242,12 +242,12 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.csgc.com.cn",
+      "url": "https://www.csgc.com.cn/csgc/rlzy/rczp/A003006005Gone1.html",
       "officialUrl": "https://www.csgc.com.cn/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
@@ -321,28 +321,6 @@ window.HAOTOU_DATA = {
     },
     {
       "id": "c010",
-      "name": "中国海洋石油集团有限公司",
-      "shortName": "海洋石油",
-      "mark": "海",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.cnooc.com.cn",
-      "officialUrl": "http://www.cnooc.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 10
-    },
-    {
-      "id": "c011",
       "name": "中国南方电网有限责任公司",
       "shortName": "南方电网",
       "mark": "南",
@@ -361,10 +339,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 11
+      "order": 10
     },
     {
-      "id": "c012",
+      "id": "c011",
       "name": "中国华能集团有限公司",
       "shortName": "华能",
       "mark": "华",
@@ -383,10 +361,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 12
+      "order": 11
     },
     {
-      "id": "c013",
+      "id": "c012",
       "name": "中国华电集团有限公司",
       "shortName": "华电",
       "mark": "华",
@@ -405,10 +383,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 13
+      "order": 12
     },
     {
-      "id": "c014",
+      "id": "c013",
       "name": "国家电力投资集团有限公司",
       "shortName": "国家电力投资",
       "mark": "国",
@@ -418,41 +396,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.spic.com.cn",
+      "url": "https://www.spic.com.cn/2021/jrwm/",
       "officialUrl": "http://www.spic.com.cn/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 14
+      "order": 13
     },
     {
-      "id": "c015",
-      "name": "中国长江三峡集团有限公司",
-      "shortName": "长江三峡",
-      "mark": "长",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.ctg.com.cn",
-      "officialUrl": "https://www.ctg.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 15
-    },
-    {
-      "id": "c016",
+      "id": "c014",
       "name": "国家能源投资集团有限责任公司",
       "shortName": "国家能源投资",
       "mark": "国",
@@ -471,10 +427,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 16
+      "order": 14
     },
     {
-      "id": "c017",
+      "id": "c015",
       "name": "中国电信集团有限公司",
       "shortName": "电信",
       "mark": "电",
@@ -493,32 +449,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 17
+      "order": 15
     },
     {
-      "id": "c018",
-      "name": "中国联合网络通信集团有限公司",
-      "shortName": "联合网络通信",
-      "mark": "联",
-      "brand": "#B42318",
-      "industry": "electronics",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.chinaunicom.com.cn/",
-      "officialUrl": "http://www.chinaunicom.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 18
-    },
-    {
-      "id": "c019",
+      "id": "c016",
       "name": "中国移动通信集团有限公司",
       "shortName": "移动通信",
       "mark": "移",
@@ -537,10 +471,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 19
+      "order": 16
     },
     {
-      "id": "c020",
+      "id": "c017",
       "name": "国家数据集团有限公司",
       "shortName": "国家数据",
       "mark": "国",
@@ -559,10 +493,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 20
+      "order": 17
     },
     {
-      "id": "c021",
+      "id": "c018",
       "name": "中国电子信息产业集团有限公司",
       "shortName": "电子信息产业",
       "mark": "电",
@@ -581,10 +515,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 21
+      "order": 18
     },
     {
-      "id": "c022",
+      "id": "c019",
       "name": "东风汽车集团有限公司",
       "shortName": "东风汽车",
       "mark": "东",
@@ -603,10 +537,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 22
+      "order": 19
     },
     {
-      "id": "c023",
+      "id": "c020",
       "name": "中国一重集团有限公司",
       "shortName": "一重",
       "mark": "一",
@@ -616,19 +550,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.cfhi.com",
+      "url": "https://www.cfhi.com/yizhonggroup/rlzy/rczp/index.shtml",
       "officialUrl": "http://www.cfhi.com/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 23
+      "order": 20
     },
     {
-      "id": "c024",
+      "id": "c021",
       "name": "中国机械工业集团有限公司",
       "shortName": "机械工业",
       "mark": "机",
@@ -647,10 +581,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 24
+      "order": 21
     },
     {
-      "id": "c025",
+      "id": "c022",
       "name": "哈尔滨电气集团有限公司",
       "shortName": "哈尔滨电气",
       "mark": "哈",
@@ -669,10 +603,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 25
+      "order": 22
     },
     {
-      "id": "c026",
+      "id": "c023",
       "name": "中国东方电气集团有限公司",
       "shortName": "东方电气",
       "mark": "东",
@@ -691,76 +625,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 26
+      "order": 23
     },
     {
-      "id": "c027",
-      "name": "鞍钢集团有限公司",
-      "shortName": "鞍钢",
-      "mark": "鞍",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.ansteel.cn",
-      "officialUrl": "https://www.ansteel.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 27
-    },
-    {
-      "id": "c028",
-      "name": "中国铝业集团有限公司",
-      "shortName": "铝业",
-      "mark": "铝",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.chinalco.com.cn",
-      "officialUrl": "https://www.chinalco.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 28
-    },
-    {
-      "id": "c029",
-      "name": "中国远洋海运集团有限公司",
-      "shortName": "远洋海运",
-      "mark": "远",
-      "brand": "#B42318",
-      "industry": "logistics",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": true,
-      "autumn": true,
-      "url": "https://www.coscoshipping.com",
-      "officialUrl": "http://www.coscoshipping.com",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 29
-    },
-    {
-      "id": "c030",
+      "id": "c024",
       "name": "中国航空集团有限公司",
       "shortName": "航空",
       "mark": "航",
@@ -779,10 +647,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 30
+      "order": 24
     },
     {
-      "id": "c031",
+      "id": "c025",
       "name": "中国东方航空集团有限公司",
       "shortName": "东方航空",
       "mark": "东",
@@ -801,10 +669,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 31
+      "order": 25
     },
     {
-      "id": "c032",
+      "id": "c026",
       "name": "中国南方航空集团有限公司",
       "shortName": "南方航空",
       "mark": "南",
@@ -823,10 +691,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 32
+      "order": 26
     },
     {
-      "id": "c033",
+      "id": "c027",
       "name": "中国中化控股有限责任公司",
       "shortName": "中化",
       "mark": "中",
@@ -836,41 +704,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.sinochem.com.cn/",
+      "url": "https://sinochem.hotjob.cn/",
       "officialUrl": "http://www.sinochem.com/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 33
+      "order": 27
     },
     {
-      "id": "c034",
-      "name": "中粮集团有限公司",
-      "shortName": "中粮",
-      "mark": "中",
-      "brand": "#B42318",
-      "industry": "agriculture",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.cofco.com",
-      "officialUrl": "http://www.cofco.com",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 34
-    },
-    {
-      "id": "c035",
+      "id": "c028",
       "name": "中国五矿集团有限公司",
       "shortName": "五矿",
       "mark": "五",
@@ -880,19 +726,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": true,
       "autumn": true,
-      "url": "https://www.minmetals.com.cn",
+      "url": "https://www.minmetals.com.cn/jrwm/",
       "officialUrl": "http://www.minmetals.com.cn/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 35
+      "order": 28
     },
     {
-      "id": "c036",
+      "id": "c029",
       "name": "中国通用技术（集团）控股有限责任公司",
       "shortName": "通用技术",
       "mark": "通",
@@ -911,32 +757,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 36
+      "order": 29
     },
     {
-      "id": "c037",
-      "name": "中国储备粮管理集团有限公司",
-      "shortName": "储备粮管理",
-      "mark": "储",
-      "brand": "#B42318",
-      "industry": "agriculture",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.sinograin.com.cn",
-      "officialUrl": "https://www.sinograin.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 37
-    },
-    {
-      "id": "c038",
+      "id": "c030",
       "name": "招商局集团有限公司",
       "shortName": "招商局",
       "mark": "招",
@@ -955,32 +779,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 38
+      "order": 30
     },
     {
-      "id": "c039",
-      "name": "华润（集团）有限公司",
-      "shortName": "华润",
-      "mark": "华",
-      "brand": "#B42318",
-      "industry": "manufacturing",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.crc.com.hk",
-      "officialUrl": "http://www.crc.com.hk/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 39
-    },
-    {
-      "id": "c040",
+      "id": "c031",
       "name": "中国商用飞机有限责任公司",
       "shortName": "商用飞机",
       "mark": "商",
@@ -990,19 +792,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.comac.cc",
+      "url": "http://zhaopin.comac.cc/",
       "officialUrl": "http://www.comac.cc/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 40
+      "order": 31
     },
     {
-      "id": "c041",
+      "id": "c032",
       "name": "中国节能环保集团有限公司",
       "shortName": "节能环保",
       "mark": "节",
@@ -1012,41 +814,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.cecep.cn/",
+      "url": "https://www.cecep.cn/cecep/zyly/rczp/jngs/A008014003001Gone1.html",
       "officialUrl": "http://www.cecep.cn",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 41
+      "order": 32
     },
     {
-      "id": "c042",
-      "name": "中国诚通控股集团有限公司",
-      "shortName": "诚通控股",
-      "mark": "诚",
-      "brand": "#B42318",
-      "industry": "finance",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.cctgroup.com.cn",
-      "officialUrl": "http://www.cctgroup.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 42
-    },
-    {
-      "id": "c043",
+      "id": "c033",
       "name": "中国中煤能源集团有限公司",
       "shortName": "中煤能源",
       "mark": "中",
@@ -1065,10 +845,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 43
+      "order": 33
     },
     {
-      "id": "c044",
+      "id": "c034",
       "name": "中国煤炭科工集团有限公司",
       "shortName": "煤炭科工",
       "mark": "煤",
@@ -1087,10 +867,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 44
+      "order": 34
     },
     {
-      "id": "c045",
+      "id": "c035",
       "name": "中国机械科学研究总院集团有限公司",
       "shortName": "机械科学研究总院",
       "mark": "机",
@@ -1109,32 +889,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 45
+      "order": 35
     },
     {
-      "id": "c046",
-      "name": "中国化学工程集团有限公司",
-      "shortName": "化学工程",
-      "mark": "化",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.cncec.com.cn",
-      "officialUrl": "http://www.cncec.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 46
-    },
-    {
-      "id": "c047",
+      "id": "c036",
       "name": "中国盐业集团有限公司",
       "shortName": "盐业",
       "mark": "盐",
@@ -1153,54 +911,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 47
+      "order": 36
     },
     {
-      "id": "c048",
-      "name": "中国建材集团有限公司",
-      "shortName": "建材",
-      "mark": "建",
-      "brand": "#B42318",
-      "industry": "manufacturing",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": true,
-      "autumn": true,
-      "url": "https://www.cnbm.com.cn",
-      "officialUrl": "http://www.cnbm.com.cn",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 48
-    },
-    {
-      "id": "c049",
-      "name": "中国有色矿业集团有限公司",
-      "shortName": "有色矿业",
-      "mark": "有",
-      "brand": "#B42318",
-      "industry": "energy",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": true,
-      "autumn": true,
-      "url": "https://www.cnmc.com.cn",
-      "officialUrl": "http://www.cnmc.com.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 49
-    },
-    {
-      "id": "c050",
+      "id": "c037",
       "name": "中国稀土集团有限公司",
       "shortName": "稀土",
       "mark": "稀",
@@ -1219,10 +933,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 50
+      "order": 37
     },
     {
-      "id": "c051",
+      "id": "c038",
       "name": "中国国际技术智力合作集团有限公司",
       "shortName": "国际技术智力合作",
       "mark": "国",
@@ -1241,10 +955,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 51
+      "order": 38
     },
     {
-      "id": "c052",
+      "id": "c039",
       "name": "中国中车集团有限公司",
       "shortName": "中车",
       "mark": "中",
@@ -1263,10 +977,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 52
+      "order": 39
     },
     {
-      "id": "c053",
+      "id": "c040",
       "name": "中国长安汽车集团有限公司",
       "shortName": "长安汽车",
       "mark": "长",
@@ -1285,10 +999,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 53
+      "order": 40
     },
     {
-      "id": "c054",
+      "id": "c041",
       "name": "中国铁路工程集团有限公司",
       "shortName": "铁路工程",
       "mark": "铁",
@@ -1298,41 +1012,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.crec.cn",
+      "url": "https://www.crec.cn/web/rlzy65/rczp11/index.html",
       "officialUrl": "http://www.crecg.com/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 54
+      "order": 41
     },
     {
-      "id": "c055",
-      "name": "中国铁道建筑集团有限公司",
-      "shortName": "铁道建筑",
-      "mark": "铁",
-      "brand": "#B42318",
-      "industry": "construction",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.crcc.cn",
-      "officialUrl": "http://www.crcc.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 55
-    },
-    {
-      "id": "c056",
+      "id": "c042",
       "name": "中国交通建设集团有限公司",
       "shortName": "交通建设",
       "mark": "交",
@@ -1351,10 +1043,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 56
+      "order": 42
     },
     {
-      "id": "c057",
+      "id": "c043",
       "name": "中国林业集团有限公司",
       "shortName": "林业",
       "mark": "林",
@@ -1373,10 +1065,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 57
+      "order": 43
     },
     {
-      "id": "c058",
+      "id": "c044",
       "name": "中国医药集团有限公司",
       "shortName": "医药",
       "mark": "医",
@@ -1395,10 +1087,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 58
+      "order": 44
     },
     {
-      "id": "c059",
+      "id": "c045",
       "name": "中国保利集团有限公司",
       "shortName": "保利",
       "mark": "保",
@@ -1417,10 +1109,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 59
+      "order": 45
     },
     {
-      "id": "c060",
+      "id": "c046",
       "name": "中国建设科技有限公司",
       "shortName": "建设",
       "mark": "建",
@@ -1439,10 +1131,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 60
+      "order": 46
     },
     {
-      "id": "c061",
+      "id": "c047",
       "name": "中国冶金地质总局",
       "shortName": "冶金地质总局",
       "mark": "冶",
@@ -1461,10 +1153,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 61
+      "order": 47
     },
     {
-      "id": "c062",
+      "id": "c048",
       "name": "中国煤炭地质总局",
       "shortName": "煤炭地质总局",
       "mark": "煤",
@@ -1483,10 +1175,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 62
+      "order": 48
     },
     {
-      "id": "c063",
+      "id": "c049",
       "name": "中国航空器材集团有限公司",
       "shortName": "航空器材",
       "mark": "航",
@@ -1505,10 +1197,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 63
+      "order": 49
     },
     {
-      "id": "c064",
+      "id": "c050",
       "name": "中国电力建设集团有限公司",
       "shortName": "电力建设",
       "mark": "电",
@@ -1527,32 +1219,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 64
+      "order": 50
     },
     {
-      "id": "c065",
-      "name": "中国能源建设集团有限公司",
-      "shortName": "能源建设",
-      "mark": "能",
-      "brand": "#B42318",
-      "industry": "construction",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.ceec.net.cn",
-      "officialUrl": "http://www.ceec.net.cn/",
-      "linkType": "careers",
-      "source": "sasac_central_soe",
-      "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 65
-    },
-    {
-      "id": "c066",
+      "id": "c051",
       "name": "中国安能建设集团有限公司",
       "shortName": "安能建设",
       "mark": "安",
@@ -1571,10 +1241,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 66
+      "order": 51
     },
     {
-      "id": "c067",
+      "id": "c052",
       "name": "中国黄金集团有限公司",
       "shortName": "黄金",
       "mark": "黄",
@@ -1593,10 +1263,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 67
+      "order": 52
     },
     {
-      "id": "c068",
+      "id": "c053",
       "name": "中国广核集团有限公司",
       "shortName": "广核",
       "mark": "广",
@@ -1615,10 +1285,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 68
+      "order": 53
     },
     {
-      "id": "c069",
+      "id": "c054",
       "name": "华侨城集团有限公司",
       "shortName": "华侨城",
       "mark": "华",
@@ -1637,10 +1307,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 69
+      "order": 54
     },
     {
-      "id": "c070",
+      "id": "c055",
       "name": "中国电气装备集团有限公司",
       "shortName": "电气装备",
       "mark": "电",
@@ -1650,19 +1320,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.cee-group.cn",
+      "url": "https://www.cee-group.cn/xxgk/jrwm.htm",
       "officialUrl": "http://www.cee-group.cn/",
       "linkType": "careers",
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 70
+      "order": 55
     },
     {
-      "id": "c071",
+      "id": "c056",
       "name": "京东集团",
       "shortName": "京东",
       "mark": "京",
@@ -1681,10 +1351,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 71
+      "order": 56
     },
     {
-      "id": "c072",
+      "id": "c057",
       "name": "阿里巴巴(中国)有限公司",
       "shortName": "阿里巴巴",
       "mark": "阿",
@@ -1703,10 +1373,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 72
+      "order": 57
     },
     {
-      "id": "c073",
+      "id": "c058",
       "name": "比亚迪股份有限公司",
       "shortName": "比亚迪",
       "mark": "比",
@@ -1725,10 +1395,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 73
+      "order": 58
     },
     {
-      "id": "c074",
+      "id": "c059",
       "name": "腾讯控股有限公司",
       "shortName": "腾讯",
       "mark": "腾",
@@ -1747,10 +1417,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 74
+      "order": 59
     },
     {
-      "id": "c075",
+      "id": "c060",
       "name": "盛虹控股集团有限公司",
       "shortName": "盛虹控股",
       "mark": "盛",
@@ -1769,10 +1439,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 75
+      "order": 60
     },
     {
-      "id": "c076",
+      "id": "c061",
       "name": "联想控股股份有限公司",
       "shortName": "联想",
       "mark": "联",
@@ -1791,10 +1461,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 76
+      "order": 61
     },
     {
-      "id": "c077",
+      "id": "c062",
       "name": "美的集团股份有限公司",
       "shortName": "美的",
       "mark": "美",
@@ -1813,10 +1483,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 77
+      "order": 62
     },
     {
-      "id": "c078",
+      "id": "c063",
       "name": "敬业集团有限公司",
       "shortName": "敬业",
       "mark": "敬",
@@ -1835,10 +1505,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 78
+      "order": 63
     },
     {
-      "id": "c079",
+      "id": "c064",
       "name": "宁德时代新能源科技股份有限公司",
       "shortName": "宁德时代新能源",
       "mark": "宁",
@@ -1857,10 +1527,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 79
+      "order": 64
     },
     {
-      "id": "c080",
+      "id": "c065",
       "name": "北京三快在线科技有限公司(美团)",
       "shortName": "三快在线",
       "mark": "北",
@@ -1879,10 +1549,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 80
+      "order": 65
     },
     {
-      "id": "c081",
+      "id": "c066",
       "name": "信发集团有限公司",
       "shortName": "信发",
       "mark": "信",
@@ -1901,10 +1571,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 81
+      "order": 66
     },
     {
-      "id": "c082",
+      "id": "c067",
       "name": "顺丰控股股份有限公司",
       "shortName": "顺丰",
       "mark": "顺",
@@ -1923,10 +1593,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 82
+      "order": 67
     },
     {
-      "id": "c083",
+      "id": "c068",
       "name": "海亮集团有限公司",
       "shortName": "海亮",
       "mark": "海",
@@ -1945,10 +1615,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 83
+      "order": 68
     },
     {
-      "id": "c084",
+      "id": "c069",
       "name": "通威集团有限公司",
       "shortName": "通威",
       "mark": "通",
@@ -1967,10 +1637,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 84
+      "order": 69
     },
     {
-      "id": "c085",
+      "id": "c070",
       "name": "长城汽车股份有限公司",
       "shortName": "长城汽车",
       "mark": "长",
@@ -1989,10 +1659,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 85
+      "order": 70
     },
     {
-      "id": "c086",
+      "id": "c071",
       "name": "南山集团有限公司",
       "shortName": "南山",
       "mark": "南",
@@ -2011,10 +1681,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 86
+      "order": 71
     },
     {
-      "id": "c087",
+      "id": "c072",
       "name": "东方希望集团有限公司",
       "shortName": "东方希望",
       "mark": "东",
@@ -2033,10 +1703,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 87
+      "order": 72
     },
     {
-      "id": "c088",
+      "id": "c073",
       "name": "正泰集团股份有限公司",
       "shortName": "正泰",
       "mark": "正",
@@ -2055,10 +1725,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 88
+      "order": 73
     },
     {
-      "id": "c089",
+      "id": "c074",
       "name": "河北新华联合冶金控股集团有限公司",
       "shortName": "新华联合冶金控股",
       "mark": "河",
@@ -2077,10 +1747,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 89
+      "order": 74
     },
     {
-      "id": "c090",
+      "id": "c075",
       "name": "中升(大连)集团有限公司",
       "shortName": "中升",
       "mark": "中",
@@ -2099,10 +1769,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 90
+      "order": 75
     },
     {
-      "id": "c091",
+      "id": "c076",
       "name": "TCL科技集团股份有限公司",
       "shortName": "TCL科技",
       "mark": "T",
@@ -2121,10 +1791,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 91
+      "order": 76
     },
     {
-      "id": "c092",
+      "id": "c077",
       "name": "雅戈尔集团有限公司",
       "shortName": "雅戈尔",
       "mark": "雅",
@@ -2143,10 +1813,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 92
+      "order": 77
     },
     {
-      "id": "c093",
+      "id": "c078",
       "name": "永卓控股有限公司",
       "shortName": "永卓",
       "mark": "永",
@@ -2165,10 +1835,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 93
+      "order": 78
     },
     {
-      "id": "c094",
+      "id": "c079",
       "name": "新奥集团股份有限公司",
       "shortName": "新奥",
       "mark": "新",
@@ -2187,10 +1857,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 94
+      "order": 79
     },
     {
-      "id": "c095",
+      "id": "c080",
       "name": "协鑫集团有限公司",
       "shortName": "协鑫",
       "mark": "协",
@@ -2209,10 +1879,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 95
+      "order": 80
     },
     {
-      "id": "c096",
+      "id": "c081",
       "name": "弘润石化(潍坊)有限责任公司",
       "shortName": "弘润石化",
       "mark": "弘",
@@ -2231,10 +1901,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 96
+      "order": 81
     },
     {
-      "id": "c097",
+      "id": "c082",
       "name": "TCL实业控股股份有限公司",
       "shortName": "TCL实业",
       "mark": "T",
@@ -2253,10 +1923,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 97
+      "order": 82
     },
     {
-      "id": "c098",
+      "id": "c083",
       "name": "赛力斯集团股份有限公司",
       "shortName": "赛力斯",
       "mark": "赛",
@@ -2275,10 +1945,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 98
+      "order": 83
     },
     {
-      "id": "c099",
+      "id": "c084",
       "name": "传化集团有限公司",
       "shortName": "传化",
       "mark": "传",
@@ -2297,10 +1967,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 99
+      "order": 84
     },
     {
-      "id": "c100",
+      "id": "c085",
       "name": "理想汽车",
       "shortName": "理想汽车",
       "mark": "理",
@@ -2319,10 +1989,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 100
+      "order": 85
     },
     {
-      "id": "c101",
+      "id": "c086",
       "name": "中基宁波集团股份有限公司",
       "shortName": "中基宁波",
       "mark": "中",
@@ -2341,10 +2011,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 101
+      "order": 86
     },
     {
-      "id": "c102",
+      "id": "c087",
       "name": "中国民生银行股份有限公司",
       "shortName": "民生银行",
       "mark": "民",
@@ -2354,19 +2024,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "私企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.cmbc.com.cn",
+      "url": "http://career.cmbc.com.cn:8080/index.jsp#/app/home",
       "officialUrl": "",
       "linkType": "careers",
       "source": "private_top500",
       "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 102
+      "order": 87
     },
     {
-      "id": "c103",
+      "id": "c088",
       "name": "富冶集团有限公司",
       "shortName": "富冶",
       "mark": "富",
@@ -2385,10 +2055,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 103
+      "order": 88
     },
     {
-      "id": "c104",
+      "id": "c089",
       "name": "天津荣程祥泰投资控股集团有限公司",
       "shortName": "荣程祥泰投资控股",
       "mark": "天",
@@ -2407,10 +2077,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 104
+      "order": 89
     },
     {
-      "id": "c105",
+      "id": "c090",
       "name": "百度公司",
       "shortName": "百度",
       "mark": "百",
@@ -2429,10 +2099,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 105
+      "order": 90
     },
     {
-      "id": "c106",
+      "id": "c091",
       "name": "神州数码集团股份有限公司",
       "shortName": "神州数码",
       "mark": "神",
@@ -2451,10 +2121,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 106
+      "order": 91
     },
     {
-      "id": "c107",
+      "id": "c092",
       "name": "北京快手科技有限公司",
       "shortName": "快手",
       "mark": "北",
@@ -2464,19 +2134,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "私企",
       "intern": false,
       "autumn": true,
-      "url": "https://zhaogongzuo.kuaishou.com/",
+      "url": "https://zhaopin.kuaishou.cn/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "private_top500",
       "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 107
+      "order": 92
     },
     {
-      "id": "c108",
+      "id": "c093",
       "name": "三一集团有限公司",
       "shortName": "三一",
       "mark": "三",
@@ -2495,10 +2165,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 108
+      "order": 93
     },
     {
-      "id": "c109",
+      "id": "c094",
       "name": "福建大东海实业集团有限公司",
       "shortName": "大东海实业",
       "mark": "福",
@@ -2517,10 +2187,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 109
+      "order": 94
     },
     {
-      "id": "c110",
+      "id": "c095",
       "name": "浙江菜鸟供应链管理有限公司",
       "shortName": "菜鸟供应链管理",
       "mark": "浙",
@@ -2539,10 +2209,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 110
+      "order": 95
     },
     {
-      "id": "c111",
+      "id": "c096",
       "name": "同程旅行集团",
       "shortName": "同程旅行",
       "mark": "同",
@@ -2561,10 +2231,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 111
+      "order": 96
     },
     {
-      "id": "c112",
+      "id": "c097",
       "name": "河北鑫达钢铁集团有限公司",
       "shortName": "鑫达钢铁",
       "mark": "河",
@@ -2583,10 +2253,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 112
+      "order": 97
     },
     {
-      "id": "c113",
+      "id": "c098",
       "name": "内蒙古伊利实业集团股份有限公司",
       "shortName": "伊利实业",
       "mark": "内",
@@ -2605,10 +2275,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 113
+      "order": 98
     },
     {
-      "id": "c114",
+      "id": "c099",
       "name": "广东海大集团股份有限公司",
       "shortName": "海大",
       "mark": "广",
@@ -2627,10 +2297,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 114
+      "order": 99
     },
     {
-      "id": "c115",
+      "id": "c100",
       "name": "浙江卫星控股股份有限公司",
       "shortName": "卫星",
       "mark": "浙",
@@ -2649,10 +2319,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 115
+      "order": 100
     },
     {
-      "id": "c116",
+      "id": "c101",
       "name": "广西盛隆冶金有限公司",
       "shortName": "盛隆冶金",
       "mark": "广",
@@ -2671,10 +2341,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 116
+      "order": 101
     },
     {
-      "id": "c117",
+      "id": "c102",
       "name": "山西鹏飞集团有限公司",
       "shortName": "鹏飞",
       "mark": "山",
@@ -2693,10 +2363,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 117
+      "order": 102
     },
     {
-      "id": "c118",
+      "id": "c103",
       "name": "其亚集团有限公司",
       "shortName": "其亚",
       "mark": "其",
@@ -2715,10 +2385,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 118
+      "order": 103
     },
     {
-      "id": "c119",
+      "id": "c104",
       "name": "华勤技术股份有限公司",
       "shortName": "华勤技术",
       "mark": "华",
@@ -2737,10 +2407,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 119
+      "order": 104
     },
     {
-      "id": "c120",
+      "id": "c105",
       "name": "唯品会(中国)有限公司",
       "shortName": "唯品会",
       "mark": "唯",
@@ -2759,10 +2429,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 120
+      "order": 105
     },
     {
-      "id": "c121",
+      "id": "c106",
       "name": "山东京博控股集团有限公司",
       "shortName": "京博控股",
       "mark": "山",
@@ -2781,10 +2451,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 121
+      "order": 106
     },
     {
-      "id": "c122",
+      "id": "c107",
       "name": "永荣控股集团有限公司",
       "shortName": "永荣控股",
       "mark": "永",
@@ -2803,10 +2473,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 122
+      "order": 107
     },
     {
-      "id": "c123",
+      "id": "c108",
       "name": "新疆特变电工集团有限公司",
       "shortName": "特变电工",
       "mark": "新",
@@ -2825,10 +2495,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 123
+      "order": 108
     },
     {
-      "id": "c124",
+      "id": "c109",
       "name": "歌尔股份有限公司",
       "shortName": "歌尔",
       "mark": "歌",
@@ -2847,10 +2517,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 124
+      "order": 109
     },
     {
-      "id": "c125",
+      "id": "c110",
       "name": "中天科技集团有限公司",
       "shortName": "中天科技",
       "mark": "中",
@@ -2869,10 +2539,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 125
+      "order": 110
     },
     {
-      "id": "c126",
+      "id": "c111",
       "name": "中天控股集团有限公司",
       "shortName": "中天控股",
       "mark": "中",
@@ -2891,10 +2561,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 126
+      "order": 111
     },
     {
-      "id": "c127",
+      "id": "c112",
       "name": "方同舟控股有限公司",
       "shortName": "方同舟",
       "mark": "方",
@@ -2913,10 +2583,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 127
+      "order": 112
     },
     {
-      "id": "c128",
+      "id": "c113",
       "name": "贝壳控股有限公司",
       "shortName": "贝壳",
       "mark": "贝",
@@ -2935,10 +2605,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 128
+      "order": 113
     },
     {
-      "id": "c129",
+      "id": "c114",
       "name": "日照钢铁控股集团有限公司",
       "shortName": "日照钢铁控股",
       "mark": "日",
@@ -2957,10 +2627,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 129
+      "order": 114
     },
     {
-      "id": "c130",
+      "id": "c115",
       "name": "晶科能源股份有限公司",
       "shortName": "晶科能源",
       "mark": "晶",
@@ -2979,10 +2649,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 130
+      "order": 115
     },
     {
-      "id": "c131",
+      "id": "c116",
       "name": "富海集团新能源控股有限公司",
       "shortName": "富海集团新能源",
       "mark": "富",
@@ -3001,10 +2671,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 131
+      "order": 116
     },
     {
-      "id": "c132",
+      "id": "c117",
       "name": "奥克斯集团有限公司",
       "shortName": "奥克斯",
       "mark": "奥",
@@ -3023,10 +2693,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 132
+      "order": 117
     },
     {
-      "id": "c133",
+      "id": "c118",
       "name": "阳光保险集团股份有限公司",
       "shortName": "阳光保险",
       "mark": "阳",
@@ -3045,10 +2715,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 133
+      "order": 118
     },
     {
-      "id": "c134",
+      "id": "c119",
       "name": "新城控股集团股份有限公司",
       "shortName": "新城控股",
       "mark": "新",
@@ -3067,10 +2737,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 134
+      "order": 119
     },
     {
-      "id": "c135",
+      "id": "c120",
       "name": "四川省川威集团有限公司",
       "shortName": "省川威",
       "mark": "四",
@@ -3089,10 +2759,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 135
+      "order": 120
     },
     {
-      "id": "c136",
+      "id": "c121",
       "name": "汇能控股集团有限公司",
       "shortName": "汇能控股",
       "mark": "汇",
@@ -3111,10 +2781,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 136
+      "order": 121
     },
     {
-      "id": "c137",
+      "id": "c122",
       "name": "杭州锦江集团有限公司",
       "shortName": "杭州锦江",
       "mark": "杭",
@@ -3133,10 +2803,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 137
+      "order": 122
     },
     {
-      "id": "c138",
+      "id": "c123",
       "name": "立铠精密科技(盐城)有限公司",
       "shortName": "立铠精密",
       "mark": "立",
@@ -3155,10 +2825,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 138
+      "order": 123
     },
     {
-      "id": "c139",
+      "id": "c124",
       "name": "隆基绿能科技股份有限公司",
       "shortName": "隆基绿能",
       "mark": "隆",
@@ -3177,10 +2847,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 139
+      "order": 124
     },
     {
-      "id": "c140",
+      "id": "c125",
       "name": "上海钢联电子商务股份有限公司",
       "shortName": "钢联电子商务",
       "mark": "上",
@@ -3199,32 +2869,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 140
+      "order": 125
     },
     {
-      "id": "c141",
-      "name": "天合光能股份有限公司",
-      "shortName": "天合光能",
-      "mark": "天",
-      "brand": "#1D4ED8",
-      "industry": "manufacturing",
-      "ownership": "private",
-      "ownershipDetail": "私企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.trinasolar.com",
-      "officialUrl": "",
-      "linkType": "careers",
-      "source": "private_top500",
-      "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 141
-    },
-    {
-      "id": "c142",
+      "id": "c126",
       "name": "陕西泰丰盛合控股集团有限公司",
       "shortName": "泰丰盛合控股",
       "mark": "陕",
@@ -3243,10 +2891,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 142
+      "order": 126
     },
     {
-      "id": "c143",
+      "id": "c127",
       "name": "蓝润集团有限公司",
       "shortName": "蓝润",
       "mark": "蓝",
@@ -3265,10 +2913,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 143
+      "order": 127
     },
     {
-      "id": "c144",
+      "id": "c128",
       "name": "恒信汽车集团股份有限公司",
       "shortName": "恒信汽车",
       "mark": "恒",
@@ -3287,10 +2935,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 144
+      "order": 128
     },
     {
-      "id": "c145",
+      "id": "c129",
       "name": "心里程控股集团有限公司",
       "shortName": "心里程控股",
       "mark": "心",
@@ -3309,10 +2957,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 145
+      "order": 129
     },
     {
-      "id": "c146",
+      "id": "c130",
       "name": "阳光电源股份有限公司",
       "shortName": "阳光电源",
       "mark": "阳",
@@ -3331,10 +2979,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 146
+      "order": 130
     },
     {
-      "id": "c147",
+      "id": "c131",
       "name": "德力西集团有限公司",
       "shortName": "德力西",
       "mark": "德",
@@ -3353,10 +3001,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 147
+      "order": 131
     },
     {
-      "id": "c148",
+      "id": "c132",
       "name": "禾丰食品股份有限公司",
       "shortName": "禾丰食品",
       "mark": "禾",
@@ -3375,10 +3023,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 148
+      "order": 132
     },
     {
-      "id": "c149",
+      "id": "c133",
       "name": "山东海科控股有限公司",
       "shortName": "海科",
       "mark": "山",
@@ -3397,10 +3045,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 149
+      "order": 133
     },
     {
-      "id": "c150",
+      "id": "c134",
       "name": "迁安市九江线材有限责任公司",
       "shortName": "迁安市九江线材",
       "mark": "迁",
@@ -3419,10 +3067,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 150
+      "order": 134
     },
     {
-      "id": "c151",
+      "id": "c135",
       "name": "蓝思科技股份有限公司",
       "shortName": "蓝思",
       "mark": "蓝",
@@ -3441,10 +3089,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 151
+      "order": 135
     },
     {
-      "id": "c152",
+      "id": "c136",
       "name": "江苏满运软件科技有限公司",
       "shortName": "满运软件",
       "mark": "江",
@@ -3463,10 +3111,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 152
+      "order": 136
     },
     {
-      "id": "c153",
+      "id": "c137",
       "name": "伊电控股集团有限公司",
       "shortName": "伊电控股",
       "mark": "伊",
@@ -3485,10 +3133,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 153
+      "order": 137
     },
     {
-      "id": "c154",
+      "id": "c138",
       "name": "宁夏宝丰集团有限公司",
       "shortName": "宝丰",
       "mark": "宁",
@@ -3507,10 +3155,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 154
+      "order": 138
     },
     {
-      "id": "c155",
+      "id": "c139",
       "name": "弘阳集团有限公司",
       "shortName": "弘阳",
       "mark": "弘",
@@ -3529,10 +3177,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 155
+      "order": 139
     },
     {
-      "id": "c156",
+      "id": "c140",
       "name": "永辉超市股份有限公司",
       "shortName": "永辉超市",
       "mark": "永",
@@ -3551,10 +3199,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 156
+      "order": 140
     },
     {
-      "id": "c157",
+      "id": "c141",
       "name": "宁夏天元锰业集团有限公司",
       "shortName": "天元锰业",
       "mark": "宁",
@@ -3573,10 +3221,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 157
+      "order": 141
     },
     {
-      "id": "c158",
+      "id": "c142",
       "name": "山东金岭集团有限公司",
       "shortName": "金岭",
       "mark": "山",
@@ -3595,10 +3243,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 158
+      "order": 142
     },
     {
-      "id": "c159",
+      "id": "c143",
       "name": "蔚来控股有限公司",
       "shortName": "蔚来",
       "mark": "蔚",
@@ -3617,10 +3265,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 159
+      "order": 143
     },
     {
-      "id": "c160",
+      "id": "c144",
       "name": "天津华北集团有限公司",
       "shortName": "华北",
       "mark": "天",
@@ -3639,10 +3287,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 160
+      "order": 144
     },
     {
-      "id": "c161",
+      "id": "c145",
       "name": "通鼎集团有限公司",
       "shortName": "通鼎",
       "mark": "通",
@@ -3661,10 +3309,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 161
+      "order": 145
     },
     {
-      "id": "c162",
+      "id": "c146",
       "name": "山西晋南钢铁集团有限公司",
       "shortName": "晋南钢铁",
       "mark": "山",
@@ -3683,10 +3331,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 502,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 162
+      "order": 146
     },
     {
-      "id": "c163",
+      "id": "c147",
       "name": "明阳新能源投资控股集团有限公司",
       "shortName": "明阳新能源投资控股",
       "mark": "明",
@@ -3705,10 +3353,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 163
+      "order": 147
     },
     {
-      "id": "c164",
+      "id": "c148",
       "name": "鲁丽集团有限公司",
       "shortName": "鲁丽",
       "mark": "鲁",
@@ -3727,10 +3375,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 164
+      "order": 148
     },
     {
-      "id": "c165",
+      "id": "c149",
       "name": "三河汇福粮油集团有限公司",
       "shortName": "三河汇福粮油",
       "mark": "三",
@@ -3749,10 +3397,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 165
+      "order": 149
     },
     {
-      "id": "c166",
+      "id": "c150",
       "name": "创维集团有限公司",
       "shortName": "创维",
       "mark": "创",
@@ -3771,10 +3419,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 166
+      "order": 150
     },
     {
-      "id": "c167",
+      "id": "c151",
       "name": "三花控股集团有限公司",
       "shortName": "三花控股",
       "mark": "三",
@@ -3793,10 +3441,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 167
+      "order": 151
     },
     {
-      "id": "c168",
+      "id": "c152",
       "name": "振石控股集团有限公司",
       "shortName": "振石控股",
       "mark": "振",
@@ -3815,10 +3463,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 168
+      "order": 152
     },
     {
-      "id": "c169",
+      "id": "c153",
       "name": "山东垦利石化集团有限公司",
       "shortName": "垦利石化",
       "mark": "山",
@@ -3837,10 +3485,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 169
+      "order": 153
     },
     {
-      "id": "c170",
+      "id": "c154",
       "name": "北京蓝色光标数据科技集团股份有限公司",
       "shortName": "蓝色光标数据科技",
       "mark": "北",
@@ -3859,10 +3507,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 170
+      "order": 154
     },
     {
-      "id": "c171",
+      "id": "c155",
       "name": "福佳集团有限公司",
       "shortName": "福佳",
       "mark": "福",
@@ -3881,10 +3529,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 171
+      "order": 155
     },
     {
-      "id": "c172",
+      "id": "c156",
       "name": "重庆市博赛矿业(集团)有限公司",
       "shortName": "市博赛矿业",
       "mark": "重",
@@ -3903,10 +3551,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 521,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 172
+      "order": 156
     },
     {
-      "id": "c173",
+      "id": "c157",
       "name": "金发科技股份有限公司",
       "shortName": "金发",
       "mark": "金",
@@ -3925,10 +3573,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 173
+      "order": 157
     },
     {
-      "id": "c174",
+      "id": "c158",
       "name": "华峰集团有限公司",
       "shortName": "华峰",
       "mark": "华",
@@ -3947,10 +3595,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 174
+      "order": 158
     },
     {
-      "id": "c175",
+      "id": "c159",
       "name": "汇通达网络股份有限公司",
       "shortName": "汇通达网络",
       "mark": "汇",
@@ -3969,10 +3617,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 175
+      "order": 159
     },
     {
-      "id": "c176",
+      "id": "c160",
       "name": "河南双汇投资发展股份有限公司",
       "shortName": "双汇投资",
       "mark": "河",
@@ -3991,10 +3639,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 176
+      "order": 160
     },
     {
-      "id": "c177",
+      "id": "c161",
       "name": "河南金利金铅集团有限公司",
       "shortName": "金利金铅",
       "mark": "河",
@@ -4013,10 +3661,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 177
+      "order": 161
     },
     {
-      "id": "c178",
+      "id": "c162",
       "name": "浙江中成控股集团有限公司",
       "shortName": "中成控股",
       "mark": "浙",
@@ -4035,10 +3683,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 178
+      "order": 162
     },
     {
-      "id": "c179",
+      "id": "c163",
       "name": "浙江升华控股集团有限公司",
       "shortName": "升华控股",
       "mark": "浙",
@@ -4057,10 +3705,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 179
+      "order": 163
     },
     {
-      "id": "c180",
+      "id": "c164",
       "name": "红狮控股集团有限公司",
       "shortName": "红狮控股",
       "mark": "红",
@@ -4079,32 +3727,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 180
+      "order": 164
     },
     {
-      "id": "c181",
-      "name": "苏宁易购集团股份有限公司",
-      "shortName": "苏宁易购",
-      "mark": "苏",
-      "brand": "#1D4ED8",
-      "industry": "manufacturing",
-      "ownership": "private",
-      "ownershipDetail": "私企",
-      "intern": true,
-      "autumn": true,
-      "url": "https://www.suning.com",
-      "officialUrl": "",
-      "linkType": "careers",
-      "source": "private_top500",
-      "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 181
-    },
-    {
-      "id": "c182",
+      "id": "c165",
       "name": "龙信建设集团有限公司",
       "shortName": "龙信建设",
       "mark": "龙",
@@ -4123,10 +3749,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 182
+      "order": 165
     },
     {
-      "id": "c183",
+      "id": "c166",
       "name": "卧龙控股集团有限公司",
       "shortName": "卧龙控股",
       "mark": "卧",
@@ -4145,10 +3771,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 183
+      "order": 166
     },
     {
-      "id": "c184",
+      "id": "c167",
       "name": "通州建总集团有限公司",
       "shortName": "通州建总",
       "mark": "通",
@@ -4167,10 +3793,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 184
+      "order": 167
     },
     {
-      "id": "c185",
+      "id": "c168",
       "name": "上海携程商务有限公司",
       "shortName": "携程商务",
       "mark": "上",
@@ -4189,10 +3815,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 185
+      "order": 168
     },
     {
-      "id": "c186",
+      "id": "c169",
       "name": "宗申产业集团有限公司",
       "shortName": "宗申产业",
       "mark": "宗",
@@ -4211,10 +3837,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 186
+      "order": 169
     },
     {
-      "id": "c187",
+      "id": "c170",
       "name": "五得利面粉集团有限公司",
       "shortName": "五得利面粉",
       "mark": "五",
@@ -4233,10 +3859,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 187
+      "order": 170
     },
     {
-      "id": "c188",
+      "id": "c171",
       "name": "万通海欣控股集团股份有限公司",
       "shortName": "万通海欣控股",
       "mark": "万",
@@ -4255,10 +3881,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 188
+      "order": 171
     },
     {
-      "id": "c189",
+      "id": "c172",
       "name": "山东科达集团有限公司",
       "shortName": "科达",
       "mark": "山",
@@ -4277,10 +3903,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 189
+      "order": 172
     },
     {
-      "id": "c190",
+      "id": "c173",
       "name": "大华(集团)有限公司",
       "shortName": "大华",
       "mark": "大",
@@ -4299,10 +3925,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 190
+      "order": 173
     },
     {
-      "id": "c191",
+      "id": "c174",
       "name": "佛山市兴海铜铝业有限公司",
       "shortName": "佛山市兴海铜铝业",
       "mark": "佛",
@@ -4321,10 +3947,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 191
+      "order": 174
     },
     {
-      "id": "c192",
+      "id": "c175",
       "name": "湖南五江控股集团有限公司",
       "shortName": "五江控股",
       "mark": "湖",
@@ -4343,10 +3969,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 192
+      "order": 175
     },
     {
-      "id": "c193",
+      "id": "c176",
       "name": "花园集团有限公司",
       "shortName": "花园",
       "mark": "花",
@@ -4365,10 +3991,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 193
+      "order": 176
     },
     {
-      "id": "c194",
+      "id": "c177",
       "name": "东莞华贝电子科技有限公司",
       "shortName": "东莞华贝电子",
       "mark": "东",
@@ -4387,32 +4013,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 194
+      "order": 177
     },
     {
-      "id": "c195",
-      "name": "道恩集团有限公司",
-      "shortName": "道恩",
-      "mark": "道",
-      "brand": "#1D4ED8",
-      "industry": "manufacturing",
-      "ownership": "private",
-      "ownershipDetail": "私企",
-      "intern": false,
-      "autumn": false,
-      "url": "https://www.dawnprene.com",
-      "officialUrl": "https://www.dawnprene.com",
-      "linkType": "careers",
-      "source": "private_top500",
-      "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 195
-    },
-    {
-      "id": "c196",
+      "id": "c178",
       "name": "法尔胜泓昇集团有限公司",
       "shortName": "法尔胜泓昇",
       "mark": "法",
@@ -4431,10 +4035,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 196
+      "order": 178
     },
     {
-      "id": "c197",
+      "id": "c179",
       "name": "申通快递有限公司",
       "shortName": "申通快递",
       "mark": "申",
@@ -4453,10 +4057,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 197
+      "order": 179
     },
     {
-      "id": "c198",
+      "id": "c180",
       "name": "美的置业集团有限公司",
       "shortName": "美的置业",
       "mark": "美",
@@ -4475,10 +4079,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 198
+      "order": 180
     },
     {
-      "id": "c199",
+      "id": "c181",
       "name": "新和成控股集团有限公司",
       "shortName": "新和成控股",
       "mark": "新",
@@ -4497,10 +4101,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 199
+      "order": 181
     },
     {
-      "id": "c200",
+      "id": "c182",
       "name": "阿特斯阳光电力集团股份有限公司",
       "shortName": "阿特斯阳光电力",
       "mark": "阿",
@@ -4519,10 +4123,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 301,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 200
+      "order": 182
     },
     {
-      "id": "c201",
+      "id": "c183",
       "name": "桂林力源粮油食品集团有限公司",
       "shortName": "桂林力源粮油食品",
       "mark": "桂",
@@ -4541,10 +4145,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 201
+      "order": 183
     },
     {
-      "id": "c202",
+      "id": "c184",
       "name": "扬子江药业集团有限公司",
       "shortName": "扬子江药业",
       "mark": "扬",
@@ -4563,10 +4167,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 202
+      "order": 184
     },
     {
-      "id": "c203",
+      "id": "c185",
       "name": "河北安丰钢铁集团有限公司",
       "shortName": "安丰钢铁",
       "mark": "河",
@@ -4585,10 +4189,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 203
+      "order": 185
     },
     {
-      "id": "c204",
+      "id": "c186",
       "name": "伟星集团有限公司",
       "shortName": "伟星",
       "mark": "伟",
@@ -4607,10 +4211,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 204
+      "order": 186
     },
     {
-      "id": "c205",
+      "id": "c187",
       "name": "河南豫联能源集团有限责任公司",
       "shortName": "豫联能源",
       "mark": "河",
@@ -4629,32 +4233,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 205
+      "order": 187
     },
     {
-      "id": "c206",
-      "name": "中通快递股份有限公司",
-      "shortName": "中通快递",
-      "mark": "中",
-      "brand": "#1D4ED8",
-      "industry": "logistics",
-      "ownership": "private",
-      "ownershipDetail": "私企",
-      "intern": false,
-      "autumn": true,
-      "url": "https://www.zto.com",
-      "officialUrl": "",
-      "linkType": "careers",
-      "source": "private_top500",
-      "sourceLabel": "2025 中国民营企业 500 强",
-      "status": "verified",
-      "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
-      "order": 206
-    },
-    {
-      "id": "c207",
+      "id": "c188",
       "name": "广东领益智造股份有限公司",
       "shortName": "领益智造",
       "mark": "广",
@@ -4673,10 +4255,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 207
+      "order": 188
     },
     {
-      "id": "c208",
+      "id": "c189",
       "name": "极兔速递有限公司",
       "shortName": "极兔速递",
       "mark": "极",
@@ -4695,10 +4277,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 208
+      "order": 189
     },
     {
-      "id": "c209",
+      "id": "c190",
       "name": "零跑汽车有限公司",
       "shortName": "零跑汽车",
       "mark": "零",
@@ -4717,10 +4299,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 209
+      "order": 190
     },
     {
-      "id": "c210",
+      "id": "c191",
       "name": "泰地控股集团有限公司",
       "shortName": "泰地控股",
       "mark": "泰",
@@ -4739,10 +4321,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 210
+      "order": 191
     },
     {
-      "id": "c211",
+      "id": "c192",
       "name": "常熟市龙腾特种钢有限公司",
       "shortName": "常熟市龙腾特种钢",
       "mark": "常",
@@ -4761,10 +4343,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 211
+      "order": 192
     },
     {
-      "id": "c212",
+      "id": "c193",
       "name": "江苏沃得机电集团有限公司",
       "shortName": "沃得机电",
       "mark": "江",
@@ -4783,10 +4365,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 212
+      "order": 193
     },
     {
-      "id": "c213",
+      "id": "c194",
       "name": "农夫山泉股份有限公司",
       "shortName": "农夫山泉",
       "mark": "农",
@@ -4805,10 +4387,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 213
+      "order": 194
     },
     {
-      "id": "c214",
+      "id": "c195",
       "name": "四川德康控股集团有限公司",
       "shortName": "德康控股",
       "mark": "四",
@@ -4827,10 +4409,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 214
+      "order": 195
     },
     {
-      "id": "c215",
+      "id": "c196",
       "name": "华东医药股份有限公司",
       "shortName": "华东医药",
       "mark": "华",
@@ -4849,10 +4431,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 215
+      "order": 196
     },
     {
-      "id": "c216",
+      "id": "c197",
       "name": "甬金科技集团股份有限公司",
       "shortName": "甬金科技",
       "mark": "甬",
@@ -4871,10 +4453,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 216
+      "order": 197
     },
     {
-      "id": "c217",
+      "id": "c198",
       "name": "滨化集团",
       "shortName": "滨化",
       "mark": "滨",
@@ -4893,10 +4475,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 217
+      "order": 198
     },
     {
-      "id": "c218",
+      "id": "c199",
       "name": "山东能链控股有限公司",
       "shortName": "能链",
       "mark": "山",
@@ -4915,10 +4497,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 218
+      "order": 199
     },
     {
-      "id": "c219",
+      "id": "c200",
       "name": "永鼎集团有限公司",
       "shortName": "永鼎",
       "mark": "永",
@@ -4937,10 +4519,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 219
+      "order": 200
     },
     {
-      "id": "c220",
+      "id": "c201",
       "name": "广东邦普循环科技有限公司",
       "shortName": "邦普循环",
       "mark": "广",
@@ -4959,10 +4541,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 220
+      "order": 201
     },
     {
-      "id": "c221",
+      "id": "c202",
       "name": "无棣鑫岳化工集团有限公司",
       "shortName": "无棣鑫岳化工",
       "mark": "无",
@@ -4981,10 +4563,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 221
+      "order": 202
     },
     {
-      "id": "c222",
+      "id": "c203",
       "name": "万丰奥特控股集团有限公司",
       "shortName": "万丰奥特控股",
       "mark": "万",
@@ -5003,10 +4585,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 222
+      "order": 203
     },
     {
-      "id": "c223",
+      "id": "c204",
       "name": "中亿丰控股集团有限公司",
       "shortName": "中亿丰控股",
       "mark": "中",
@@ -5025,10 +4607,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 223
+      "order": 204
     },
     {
-      "id": "c224",
+      "id": "c205",
       "name": "安徽天大企业(集团)有限公司",
       "shortName": "天大企业",
       "mark": "安",
@@ -5047,10 +4629,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 521,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 224
+      "order": 205
     },
     {
-      "id": "c225",
+      "id": "c206",
       "name": "长治市南烨实业集团有限公司",
       "shortName": "长治市南烨实业",
       "mark": "长",
@@ -5069,10 +4651,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 225
+      "order": 206
     },
     {
-      "id": "c226",
+      "id": "c207",
       "name": "宁波海天企业管理有限公司",
       "shortName": "宁波海天企业管理",
       "mark": "宁",
@@ -5091,10 +4673,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 226
+      "order": 207
     },
     {
-      "id": "c227",
+      "id": "c208",
       "name": "湖南鸣鸣很忙商业连锁股份有限公司",
       "shortName": "鸣鸣很忙商业连锁",
       "mark": "湖",
@@ -5113,10 +4695,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 227
+      "order": 208
     },
     {
-      "id": "c228",
+      "id": "c209",
       "name": "海外海集团有限公司",
       "shortName": "海外海",
       "mark": "海",
@@ -5135,10 +4717,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 228
+      "order": 209
     },
     {
-      "id": "c229",
+      "id": "c210",
       "name": "宝洁",
       "shortName": "宝洁",
       "mark": "宝",
@@ -5157,10 +4739,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 229
+      "order": 210
     },
     {
-      "id": "c230",
+      "id": "c211",
       "name": "联合利华",
       "shortName": "联合利华",
       "mark": "联",
@@ -5179,10 +4761,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 230
+      "order": 211
     },
     {
-      "id": "c231",
+      "id": "c212",
       "name": "欧莱雅",
       "shortName": "欧莱雅",
       "mark": "欧",
@@ -5201,10 +4783,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 231
+      "order": 212
     },
     {
-      "id": "c232",
+      "id": "c213",
       "name": "玛氏",
       "shortName": "玛氏",
       "mark": "玛",
@@ -5223,10 +4805,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 232
+      "order": 213
     },
     {
-      "id": "c233",
+      "id": "c214",
       "name": "雀巢",
       "shortName": "雀巢",
       "mark": "雀",
@@ -5245,10 +4827,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 403,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": null,
-      "order": 233
+      "order": 214
     },
     {
-      "id": "c234",
+      "id": "c215",
       "name": "可口可乐",
       "shortName": "可口可乐",
       "mark": "可",
@@ -5267,10 +4849,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 234
+      "order": 215
     },
     {
-      "id": "c235",
+      "id": "c216",
       "name": "百事",
       "shortName": "百事",
       "mark": "百",
@@ -5289,10 +4871,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 235
+      "order": 216
     },
     {
-      "id": "c236",
+      "id": "c217",
       "name": "耐克",
       "shortName": "耐克",
       "mark": "耐",
@@ -5311,10 +4893,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 236
+      "order": 217
     },
     {
-      "id": "c237",
+      "id": "c218",
       "name": "阿迪达斯",
       "shortName": "阿迪达斯",
       "mark": "阿",
@@ -5333,10 +4915,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 237
+      "order": 218
     },
     {
-      "id": "c238",
+      "id": "c219",
       "name": "星巴克",
       "shortName": "星巴克",
       "mark": "星",
@@ -5355,10 +4937,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 238
+      "order": 219
     },
     {
-      "id": "c239",
+      "id": "c220",
       "name": "麦当劳",
       "shortName": "麦当劳",
       "mark": "麦",
@@ -5377,10 +4959,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 403,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 239
+      "order": 220
     },
     {
-      "id": "c240",
+      "id": "c221",
       "name": "肯德基",
       "shortName": "肯德基",
       "mark": "肯",
@@ -5399,10 +4981,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 240
+      "order": 221
     },
     {
-      "id": "c241",
+      "id": "c222",
       "name": "特斯拉",
       "shortName": "特斯拉",
       "mark": "特",
@@ -5412,19 +4994,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "外企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.tesla.cn",
+      "url": "https://www.tesla.com/careers",
       "officialUrl": "",
       "linkType": "careers",
       "source": "foreign_supplement",
       "sourceLabel": "重点外商投资企业补充名单",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 241
+      "order": 222
     },
     {
-      "id": "c242",
+      "id": "c223",
       "name": "大众汽车",
       "shortName": "大众汽车",
       "mark": "大",
@@ -5443,10 +5025,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 242
+      "order": 223
     },
     {
-      "id": "c243",
+      "id": "c224",
       "name": "宝马",
       "shortName": "宝马",
       "mark": "宝",
@@ -5465,10 +5047,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 243
+      "order": 224
     },
     {
-      "id": "c244",
+      "id": "c225",
       "name": "奔驰",
       "shortName": "奔驰",
       "mark": "奔",
@@ -5487,10 +5069,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 244
+      "order": 225
     },
     {
-      "id": "c245",
+      "id": "c226",
       "name": "丰田",
       "shortName": "丰田",
       "mark": "丰",
@@ -5509,10 +5091,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 245
+      "order": 226
     },
     {
-      "id": "c246",
+      "id": "c227",
       "name": "本田",
       "shortName": "本田",
       "mark": "本",
@@ -5531,10 +5113,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 246
+      "order": 227
     },
     {
-      "id": "c247",
+      "id": "c228",
       "name": "日产",
       "shortName": "日产",
       "mark": "日",
@@ -5553,10 +5135,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 247
+      "order": 228
     },
     {
-      "id": "c248",
+      "id": "c229",
       "name": "通用汽车",
       "shortName": "通用汽车",
       "mark": "通",
@@ -5575,10 +5157,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 248
+      "order": 229
     },
     {
-      "id": "c249",
+      "id": "c230",
       "name": "福特",
       "shortName": "福特",
       "mark": "福",
@@ -5597,10 +5179,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 249
+      "order": 230
     },
     {
-      "id": "c250",
+      "id": "c231",
       "name": "博世",
       "shortName": "博世",
       "mark": "博",
@@ -5619,10 +5201,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 250
+      "order": 231
     },
     {
-      "id": "c251",
+      "id": "c232",
       "name": "西门子",
       "shortName": "西门子",
       "mark": "西",
@@ -5641,10 +5223,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 251
+      "order": 232
     },
     {
-      "id": "c252",
+      "id": "c233",
       "name": "施耐德电气",
       "shortName": "施耐德电气",
       "mark": "施",
@@ -5663,10 +5245,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 252
+      "order": 233
     },
     {
-      "id": "c253",
+      "id": "c234",
       "name": "ABB",
       "shortName": "ABB",
       "mark": "A",
@@ -5685,10 +5267,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 253
+      "order": 234
     },
     {
-      "id": "c254",
+      "id": "c235",
       "name": "飞利浦",
       "shortName": "飞利浦",
       "mark": "飞",
@@ -5707,10 +5289,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 254
+      "order": 235
     },
     {
-      "id": "c255",
+      "id": "c236",
       "name": "通用电气",
       "shortName": "通用电气",
       "mark": "通",
@@ -5729,10 +5311,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 255
+      "order": 236
     },
     {
-      "id": "c256",
+      "id": "c237",
       "name": "霍尼韦尔",
       "shortName": "霍尼韦尔",
       "mark": "霍",
@@ -5751,10 +5333,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 256
+      "order": 237
     },
     {
-      "id": "c257",
+      "id": "c238",
       "name": "3M",
       "shortName": "3M",
       "mark": "3",
@@ -5773,10 +5355,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 257
+      "order": 238
     },
     {
-      "id": "c258",
+      "id": "c239",
       "name": "英特尔",
       "shortName": "英特尔",
       "mark": "英",
@@ -5795,10 +5377,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 258
+      "order": 239
     },
     {
-      "id": "c259",
+      "id": "c240",
       "name": "微软",
       "shortName": "微软",
       "mark": "微",
@@ -5817,10 +5399,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 259
+      "order": 240
     },
     {
-      "id": "c260",
+      "id": "c241",
       "name": "苹果",
       "shortName": "苹果",
       "mark": "苹",
@@ -5839,10 +5421,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 260
+      "order": 241
     },
     {
-      "id": "c261",
+      "id": "c242",
       "name": "亚马逊",
       "shortName": "亚马逊",
       "mark": "亚",
@@ -5861,10 +5443,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 261
+      "order": 242
     },
     {
-      "id": "c262",
+      "id": "c243",
       "name": "IBM",
       "shortName": "IBM",
       "mark": "I",
@@ -5883,10 +5465,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 262
+      "order": 243
     },
     {
-      "id": "c263",
+      "id": "c244",
       "name": "甲骨文",
       "shortName": "甲骨文",
       "mark": "甲",
@@ -5905,10 +5487,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 263
+      "order": 244
     },
     {
-      "id": "c264",
+      "id": "c245",
       "name": "SAP",
       "shortName": "SAP",
       "mark": "S",
@@ -5927,10 +5509,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 264
+      "order": 245
     },
     {
-      "id": "c265",
+      "id": "c246",
       "name": "思科",
       "shortName": "思科",
       "mark": "思",
@@ -5949,10 +5531,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 265
+      "order": 246
     },
     {
-      "id": "c266",
+      "id": "c247",
       "name": "戴尔",
       "shortName": "戴尔",
       "mark": "戴",
@@ -5971,10 +5553,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 266
+      "order": 247
     },
     {
-      "id": "c267",
+      "id": "c248",
       "name": "惠普",
       "shortName": "惠普",
       "mark": "惠",
@@ -5993,10 +5575,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 267
+      "order": 248
     },
     {
-      "id": "c268",
+      "id": "c249",
       "name": "三星",
       "shortName": "三星",
       "mark": "三",
@@ -6015,10 +5597,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 268
+      "order": 249
     },
     {
-      "id": "c269",
+      "id": "c250",
       "name": "LG",
       "shortName": "LG",
       "mark": "L",
@@ -6037,10 +5619,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 269
+      "order": 250
     },
     {
-      "id": "c270",
+      "id": "c251",
       "name": "索尼",
       "shortName": "索尼",
       "mark": "索",
@@ -6059,10 +5641,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 270
+      "order": 251
     },
     {
-      "id": "c271",
+      "id": "c252",
       "name": "松下",
       "shortName": "松下",
       "mark": "松",
@@ -6081,10 +5663,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 271
+      "order": 252
     },
     {
-      "id": "c272",
+      "id": "c253",
       "name": "佳能",
       "shortName": "佳能",
       "mark": "佳",
@@ -6103,10 +5685,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 272
+      "order": 253
     },
     {
-      "id": "c273",
+      "id": "c254",
       "name": "尼康",
       "shortName": "尼康",
       "mark": "尼",
@@ -6125,10 +5707,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 273
+      "order": 254
     },
     {
-      "id": "c274",
+      "id": "c255",
       "name": "富士胶片",
       "shortName": "富士胶片",
       "mark": "富",
@@ -6147,10 +5729,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 274
+      "order": 255
     },
     {
-      "id": "c275",
+      "id": "c256",
       "name": "三菱",
       "shortName": "三菱",
       "mark": "三",
@@ -6169,10 +5751,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 403,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 275
+      "order": 256
     },
     {
-      "id": "c276",
+      "id": "c257",
       "name": "日立",
       "shortName": "日立",
       "mark": "日",
@@ -6191,10 +5773,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 276
+      "order": 257
     },
     {
-      "id": "c277",
+      "id": "c258",
       "name": "东芝",
       "shortName": "东芝",
       "mark": "东",
@@ -6213,10 +5795,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 277
+      "order": 258
     },
     {
-      "id": "c278",
+      "id": "c259",
       "name": "花王",
       "shortName": "花王",
       "mark": "花",
@@ -6235,10 +5817,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 278
+      "order": 259
     },
     {
-      "id": "c279",
+      "id": "c260",
       "name": "资生堂",
       "shortName": "资生堂",
       "mark": "资",
@@ -6257,10 +5839,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 279
+      "order": 260
     },
     {
-      "id": "c280",
+      "id": "c261",
       "name": "尤妮佳",
       "shortName": "尤妮佳",
       "mark": "尤",
@@ -6279,10 +5861,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 280
+      "order": 261
     },
     {
-      "id": "c281",
+      "id": "c262",
       "name": "强生",
       "shortName": "强生",
       "mark": "强",
@@ -6301,10 +5883,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 281
+      "order": 262
     },
     {
-      "id": "c282",
+      "id": "c263",
       "name": "辉瑞",
       "shortName": "辉瑞",
       "mark": "辉",
@@ -6323,10 +5905,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 282
+      "order": 263
     },
     {
-      "id": "c283",
+      "id": "c264",
       "name": "默克",
       "shortName": "默克",
       "mark": "默",
@@ -6345,10 +5927,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 283
+      "order": 264
     },
     {
-      "id": "c284",
+      "id": "c265",
       "name": "罗氏",
       "shortName": "罗氏",
       "mark": "罗",
@@ -6367,10 +5949,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 284
+      "order": 265
     },
     {
-      "id": "c285",
+      "id": "c266",
       "name": "诺华",
       "shortName": "诺华",
       "mark": "诺",
@@ -6389,10 +5971,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 285
+      "order": 266
     },
     {
-      "id": "c286",
+      "id": "c267",
       "name": "阿斯利康",
       "shortName": "阿斯利康",
       "mark": "阿",
@@ -6411,10 +5993,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 286
+      "order": 267
     },
     {
-      "id": "c287",
+      "id": "c268",
       "name": "葛兰素史克",
       "shortName": "葛兰素史克",
       "mark": "葛",
@@ -6433,10 +6015,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 287
+      "order": 268
     },
     {
-      "id": "c288",
+      "id": "c269",
       "name": "赛诺菲",
       "shortName": "赛诺菲",
       "mark": "赛",
@@ -6455,10 +6037,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 288
+      "order": 269
     },
     {
-      "id": "c289",
+      "id": "c270",
       "name": "拜耳",
       "shortName": "拜耳",
       "mark": "拜",
@@ -6477,10 +6059,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 289
+      "order": 270
     },
     {
-      "id": "c290",
+      "id": "c271",
       "name": "礼来",
       "shortName": "礼来",
       "mark": "礼",
@@ -6499,10 +6081,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 403,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 290
+      "order": 271
     },
     {
-      "id": "c291",
+      "id": "c272",
       "name": "诺和诺德",
       "shortName": "诺和诺德",
       "mark": "诺",
@@ -6521,10 +6103,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 291
+      "order": 272
     },
     {
-      "id": "c292",
+      "id": "c273",
       "name": "麦肯锡",
       "shortName": "麦肯锡",
       "mark": "麦",
@@ -6534,19 +6116,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "外企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.mckinsey.com.cn",
+      "url": "https://www.mckinsey.com/careers",
       "officialUrl": "",
       "linkType": "careers",
       "source": "foreign_supplement",
       "sourceLabel": "重点外商投资企业补充名单",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 292
+      "order": 273
     },
     {
-      "id": "c293",
+      "id": "c274",
       "name": "波士顿咨询",
       "shortName": "波士顿咨询",
       "mark": "波",
@@ -6565,10 +6147,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 293
+      "order": 274
     },
     {
-      "id": "c294",
+      "id": "c275",
       "name": "贝恩",
       "shortName": "贝恩",
       "mark": "贝",
@@ -6587,10 +6169,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 294
+      "order": 275
     },
     {
-      "id": "c295",
+      "id": "c276",
       "name": "埃森哲",
       "shortName": "埃森哲",
       "mark": "埃",
@@ -6609,10 +6191,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 295
+      "order": 276
     },
     {
-      "id": "c296",
+      "id": "c277",
       "name": "德勤",
       "shortName": "德勤",
       "mark": "德",
@@ -6631,10 +6213,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 296
+      "order": 277
     },
     {
-      "id": "c297",
+      "id": "c278",
       "name": "普华永道",
       "shortName": "普华永道",
       "mark": "普",
@@ -6653,10 +6235,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 302,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 297
+      "order": 278
     },
     {
-      "id": "c298",
+      "id": "c279",
       "name": "安永",
       "shortName": "安永",
       "mark": "安",
@@ -6675,10 +6257,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 298
+      "order": 279
     },
     {
-      "id": "c299",
+      "id": "c280",
       "name": "毕马威",
       "shortName": "毕马威",
       "mark": "毕",
@@ -6697,10 +6279,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 299
+      "order": 280
     },
     {
-      "id": "c300",
+      "id": "c281",
       "name": "奥美",
       "shortName": "奥美",
       "mark": "奥",
@@ -6719,10 +6301,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 300
+      "order": 281
     },
     {
-      "id": "c301",
+      "id": "c282",
       "name": "WPP",
       "shortName": "WPP",
       "mark": "W",
@@ -6741,10 +6323,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 301
+      "order": 282
     },
     {
-      "id": "c302",
+      "id": "c283",
       "name": "阳狮",
       "shortName": "阳狮",
       "mark": "阳",
@@ -6763,10 +6345,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 302
+      "order": 283
     },
     {
-      "id": "c303",
+      "id": "c284",
       "name": "电通",
       "shortName": "电通",
       "mark": "电",
@@ -6785,10 +6367,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 303
+      "order": 284
     },
     {
-      "id": "c304",
+      "id": "c285",
       "name": "宜家",
       "shortName": "宜家",
       "mark": "宜",
@@ -6807,10 +6389,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 404,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 304
+      "order": 285
     },
     {
-      "id": "c305",
+      "id": "c286",
       "name": "中国工商银行股份有限公司",
       "shortName": "工商银行",
       "mark": "工",
@@ -6820,19 +6402,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "https://www.icbc.com.cn",
+      "url": "https://job.icbc.com.cn/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "ndrc_industry_education",
       "sourceLabel": "国家产教融合型企业",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 305
+      "order": 286
     },
     {
-      "id": "c306",
+      "id": "c287",
       "name": "中国建设银行股份有限公司",
       "shortName": "建设银行",
       "mark": "建",
@@ -6851,10 +6433,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 306
+      "order": 287
     },
     {
-      "id": "c307",
+      "id": "c288",
       "name": "中国邮政集团有限公司",
       "shortName": "邮政",
       "mark": "邮",
@@ -6864,19 +6446,19 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": true,
       "autumn": true,
-      "url": "https://www.chinapost.com.cn",
+      "url": "https://job.chinapost.com.cn/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "ndrc_industry_education",
       "sourceLabel": "国家产教融合型企业",
-      "status": "verified",
+      "status": "linked",
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 307
+      "order": 288
     },
     {
-      "id": "c308",
+      "id": "c289",
       "name": "上海喜马拉雅科技有限公司",
       "shortName": "喜马拉雅",
       "mark": "上",
@@ -6895,10 +6477,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 308
+      "order": 289
     },
     {
-      "id": "c309",
+      "id": "c290",
       "name": "赛轮集团股份有限公司",
       "shortName": "赛轮",
       "mark": "赛",
@@ -6917,10 +6499,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 309
+      "order": 290
     },
     {
-      "id": "c310",
+      "id": "c291",
       "name": "厦门国贸集团股份有限公司",
       "shortName": "厦门国贸",
       "mark": "厦",
@@ -6939,10 +6521,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 310
+      "order": 291
     },
     {
-      "id": "c311",
+      "id": "c292",
       "name": "浙江中南建设集团有限公司",
       "shortName": "中南建设",
       "mark": "浙",
@@ -6961,10 +6543,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 311
+      "order": 292
     },
     {
-      "id": "c312",
+      "id": "c293",
       "name": "龙佰集团股份有限公司",
       "shortName": "龙佰",
       "mark": "龙",
@@ -6983,10 +6565,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 312
+      "order": 293
     },
     {
-      "id": "c313",
+      "id": "c294",
       "name": "国轩高科股份有限公司",
       "shortName": "国轩高科",
       "mark": "国",
@@ -7005,10 +6587,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": 200,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-13",
-      "order": 313
+      "order": 294
     },
     {
-      "id": "c314",
+      "id": "c295",
       "name": "中国光大集团股份公司",
       "shortName": "光大集团",
       "mark": "光",
@@ -7027,10 +6609,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
       "lastVerifiedAt": "2026-12-14",
-      "order": 314
+      "order": 295
     },
     {
-      "id": "c315",
+      "id": "c296",
       "name": "上海哔哩哔哩科技有限公司",
       "shortName": "哔哩哔哩",
       "mark": "上",
@@ -7049,10 +6631,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 315
+      "order": 296
     },
     {
-      "id": "c316",
+      "id": "c297",
       "name": "上海米哈游网络科技股份有限公司",
       "shortName": "米哈游",
       "mark": "上",
@@ -7071,10 +6653,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 316
+      "order": 297
     },
     {
-      "id": "c317",
+      "id": "c298",
       "name": "上药控股有限公司",
       "shortName": "上药",
       "mark": "上",
@@ -7093,10 +6675,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 317
+      "order": 298
     },
     {
-      "id": "c318",
+      "id": "c299",
       "name": "东方日升新能源股份有限公司",
       "shortName": "东方日升新能源",
       "mark": "东",
@@ -7115,10 +6697,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 318
+      "order": 299
     },
     {
-      "id": "c319",
+      "id": "c300",
       "name": "东软集团股份有限公司",
       "shortName": "东软",
       "mark": "东",
@@ -7137,10 +6719,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 319
+      "order": 300
     },
     {
-      "id": "c320",
+      "id": "c301",
       "name": "中国石化国际事业有限公司",
       "shortName": "石化国际事业",
       "mark": "石",
@@ -7159,10 +6741,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 320
+      "order": 301
     },
     {
-      "id": "c321",
+      "id": "c302",
       "name": "中文在线数字出版集团股份有限公司",
       "shortName": "中文在线数字出版",
       "mark": "中",
@@ -7181,10 +6763,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 321
+      "order": 302
     },
     {
-      "id": "c322",
+      "id": "c303",
       "name": "云南云天化联合商务有限公司",
       "shortName": "云天化联合商务",
       "mark": "云",
@@ -7203,10 +6785,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 322
+      "order": 303
     },
     {
-      "id": "c323",
+      "id": "c304",
       "name": "云南瑞和锦程实业股份有限公司",
       "shortName": "瑞和锦程",
       "mark": "云",
@@ -7225,10 +6807,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 323
+      "order": 304
     },
     {
-      "id": "c324",
+      "id": "c305",
       "name": "先导科技集团有限公司",
       "shortName": "先导科技",
       "mark": "先",
@@ -7247,10 +6829,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 324
+      "order": 305
     },
     {
-      "id": "c325",
+      "id": "c306",
       "name": "公牛集团股份有限公司",
       "shortName": "公牛",
       "mark": "公",
@@ -7269,10 +6851,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 325
+      "order": 306
     },
     {
-      "id": "c326",
+      "id": "c307",
       "name": "内蒙古蒙牛乳业(集团)股份有限公司",
       "shortName": "蒙牛乳业",
       "mark": "内",
@@ -7291,10 +6873,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 326
+      "order": 307
     },
     {
-      "id": "c327",
+      "id": "c308",
       "name": "北京光线传媒股份有限公司",
       "shortName": "光线",
       "mark": "北",
@@ -7313,10 +6895,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 327
+      "order": 308
     },
     {
-      "id": "c328",
+      "id": "c309",
       "name": "北京爱奇艺科技有限公司",
       "shortName": "爱奇艺",
       "mark": "北",
@@ -7335,10 +6917,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 328
+      "order": 309
     },
     {
-      "id": "c329",
+      "id": "c310",
       "name": "厦门特步投资有限公司",
       "shortName": "厦门特步",
       "mark": "厦",
@@ -7357,10 +6939,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 329
+      "order": 310
     },
     {
-      "id": "c330",
+      "id": "c311",
       "name": "唐人神集团股份有限公司",
       "shortName": "唐人神",
       "mark": "唐",
@@ -7379,10 +6961,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 330
+      "order": 311
     },
     {
-      "id": "c331",
+      "id": "c312",
       "name": "四川科伦药业股份有限公司",
       "shortName": "科伦药业",
       "mark": "四",
@@ -7401,10 +6983,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 331
+      "order": 312
     },
     {
-      "id": "c332",
+      "id": "c313",
       "name": "安徽合力股份有限公司",
       "shortName": "合力",
       "mark": "安",
@@ -7423,32 +7005,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 332
+      "order": 313
     },
     {
-      "id": "c333",
-      "name": "完美世界控股集团有限公司",
-      "shortName": "完美世界控股",
-      "mark": "完",
-      "brand": "#1D4ED8",
-      "industry": "culture",
-      "ownership": "private",
-      "ownershipDetail": "私企",
-      "intern": false,
-      "autumn": false,
-      "url": "https://www.wanmei.com",
-      "officialUrl": "",
-      "linkType": "careers",
-      "source": "mofcom_culture_base",
-      "sourceLabel": "国家文化产业示范基地",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
-      "order": 333
-    },
-    {
-      "id": "c334",
+      "id": "c314",
       "name": "广州数控设备有限公司",
       "shortName": "广州数控设备",
       "mark": "广",
@@ -7467,10 +7027,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 334
+      "order": 314
     },
     {
-      "id": "c335",
+      "id": "c315",
       "name": "广州白云电器设备股份有限公司",
       "shortName": "广州白云电器设备",
       "mark": "广",
@@ -7489,10 +7049,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 335
+      "order": 315
     },
     {
-      "id": "c336",
+      "id": "c316",
       "name": "广州立白凯晟控股有限公司",
       "shortName": "广州立白凯晟",
       "mark": "广",
@@ -7511,10 +7071,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 336
+      "order": 316
     },
     {
-      "id": "c337",
+      "id": "c317",
       "name": "徐工集团工程机械有限公司",
       "shortName": "徐工集团工程机械",
       "mark": "徐",
@@ -7533,10 +7093,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 337
+      "order": 317
     },
     {
-      "id": "c338",
+      "id": "c318",
       "name": "思念食品(河南)有限公司",
       "shortName": "思念食品",
       "mark": "思",
@@ -7555,10 +7115,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 338
+      "order": 318
     },
     {
-      "id": "c339",
+      "id": "c319",
       "name": "新大陆数字技术股份有限公司",
       "shortName": "新大陆数字技术",
       "mark": "新",
@@ -7577,10 +7137,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 339
+      "order": 319
     },
     {
-      "id": "c340",
+      "id": "c320",
       "name": "杭州电魂网络科技股份有限公司",
       "shortName": "杭州电魂",
       "mark": "杭",
@@ -7599,10 +7159,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 340
+      "order": 320
     },
     {
-      "id": "c341",
+      "id": "c321",
       "name": "浙江华海药业股份有限公司",
       "shortName": "华海药业",
       "mark": "浙",
@@ -7621,10 +7181,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 341
+      "order": 321
     },
     {
-      "id": "c342",
+      "id": "c322",
       "name": "浙江建华集团有限公司",
       "shortName": "建华",
       "mark": "浙",
@@ -7643,10 +7203,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 342
+      "order": 322
     },
     {
-      "id": "c343",
+      "id": "c323",
       "name": "海尔卡奥斯物联生态科技有限公司",
       "shortName": "海尔卡奥斯物联生态",
       "mark": "海",
@@ -7665,10 +7225,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 343
+      "order": 323
     },
     {
-      "id": "c344",
+      "id": "c324",
       "name": "海尔集团公司",
       "shortName": "海尔",
       "mark": "海",
@@ -7687,10 +7247,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 344
+      "order": 324
     },
     {
-      "id": "c345",
+      "id": "c325",
       "name": "深圳前海微众银行股份有限公司",
       "shortName": "深圳前海微众银行",
       "mark": "深",
@@ -7700,7 +7260,7 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "私企",
       "intern": false,
       "autumn": false,
-      "url": "https://www.webank.com",
+      "url": "https://hr.webank.com/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "private_top500",
@@ -7709,10 +7269,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 345
+      "order": 325
     },
     {
-      "id": "c346",
+      "id": "c326",
       "name": "深圳市东阳光实业发展有限公司",
       "shortName": "深圳市东阳光实业",
       "mark": "深",
@@ -7731,10 +7291,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 346
+      "order": 326
     },
     {
-      "id": "c347",
+      "id": "c327",
       "name": "深圳市汇川技术股份有限公司",
       "shortName": "深圳市汇川技术",
       "mark": "深",
@@ -7753,10 +7313,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 347
+      "order": 327
     },
     {
-      "id": "c348",
+      "id": "c328",
       "name": "瑞幸咖啡(中国)有限公司",
       "shortName": "瑞幸咖啡",
       "mark": "瑞",
@@ -7775,10 +7335,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 348
+      "order": 328
     },
     {
-      "id": "c349",
+      "id": "c329",
       "name": "科大讯飞股份有限公司",
       "shortName": "科大讯飞",
       "mark": "科",
@@ -7797,10 +7357,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 349
+      "order": 329
     },
     {
-      "id": "c350",
+      "id": "c330",
       "name": "良品铺子股份有限公司",
       "shortName": "良品铺子",
       "mark": "良",
@@ -7810,7 +7370,7 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": false,
-      "url": "https://www.517lppz.com",
+      "url": "http://lppz.zhiye.com/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "mofcom_supply_chain",
@@ -7819,10 +7379,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 350
+      "order": 330
     },
     {
-      "id": "c351",
+      "id": "c331",
       "name": "苏州东山精密制造股份有限公司",
       "shortName": "苏州东山精密制造",
       "mark": "苏",
@@ -7841,10 +7401,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 351
+      "order": 331
     },
     {
-      "id": "c352",
+      "id": "c332",
       "name": "荆门市格林美新材料有限公司",
       "shortName": "荆门市格林美新材料",
       "mark": "荆",
@@ -7863,10 +7423,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 352
+      "order": 332
     },
     {
-      "id": "c353",
+      "id": "c333",
       "name": "软通动力信息技术(集团)股份有限公司",
       "shortName": "软通动力信息技术",
       "mark": "软",
@@ -7885,32 +7445,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 353
+      "order": 333
     },
     {
-      "id": "c354",
-      "name": "通富微电子股份有限公司",
-      "shortName": "通富微电子",
-      "mark": "通",
-      "brand": "#B42318",
-      "industry": "electronics",
-      "ownership": "state",
-      "ownershipDetail": "央国企",
-      "intern": false,
-      "autumn": false,
-      "url": "https://www.tfme.com",
-      "officialUrl": "",
-      "linkType": "careers",
-      "source": "mofcom_supply_chain",
-      "sourceLabel": "全国供应链创新与应用示范企业",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
-      "order": 354
-    },
-    {
-      "id": "c355",
+      "id": "c334",
       "name": "郑州宇通客车股份有限公司",
       "shortName": "郑州宇通客车",
       "mark": "郑",
@@ -7920,7 +7458,7 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": false,
-      "url": "https://www.yutong.com",
+      "url": "https://www.yutong.com/join/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "ndrc_industry_education",
@@ -7929,10 +7467,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 355
+      "order": 334
     },
     {
-      "id": "c356",
+      "id": "c335",
       "name": "长飞光纤光缆股份有限公司",
       "shortName": "长飞光纤光缆",
       "mark": "长",
@@ -7951,10 +7489,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 356
+      "order": 335
     },
     {
-      "id": "c357",
+      "id": "c336",
       "name": "阅文集团",
       "shortName": "阅文",
       "mark": "阅",
@@ -7973,10 +7511,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 357
+      "order": 336
     },
     {
-      "id": "c358",
+      "id": "c337",
       "name": "震坤行工业超市(上海)有限公司",
       "shortName": "震坤行工业超市",
       "mark": "震",
@@ -7995,10 +7533,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 358
+      "order": 337
     },
     {
-      "id": "c359",
+      "id": "c338",
       "name": "香驰控股有限公司",
       "shortName": "香驰",
       "mark": "香",
@@ -8017,10 +7555,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 359
+      "order": 338
     },
     {
-      "id": "c360",
+      "id": "c339",
       "name": "齐鲁制药集团有限公司",
       "shortName": "齐鲁制药",
       "mark": "齐",
@@ -8039,10 +7577,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 360
+      "order": 339
     },
     {
-      "id": "c361",
+      "id": "c340",
       "name": "阿道夫",
       "shortName": "阿道夫",
       "mark": "阿",
@@ -8061,10 +7599,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 361
+      "order": 340
     },
     {
-      "id": "c362",
+      "id": "c341",
       "name": "埃夫特",
       "shortName": "埃夫特",
       "mark": "埃",
@@ -8083,10 +7621,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 362
+      "order": 341
     },
     {
-      "id": "c363",
+      "id": "c342",
       "name": "艾力斯",
       "shortName": "艾力斯",
       "mark": "艾",
@@ -8105,10 +7643,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 363
+      "order": 342
     },
     {
-      "id": "c364",
+      "id": "c343",
       "name": "爱慕",
       "shortName": "爱慕",
       "mark": "爱",
@@ -8127,10 +7665,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 364
+      "order": 343
     },
     {
-      "id": "c365",
+      "id": "c344",
       "name": "爱奇艺",
       "shortName": "爱奇艺",
       "mark": "爱",
@@ -8149,10 +7687,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 365
+      "order": 344
     },
     {
-      "id": "c366",
+      "id": "c345",
       "name": "爱诗科技",
       "shortName": "爱诗科技",
       "mark": "爱",
@@ -8171,10 +7709,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 366
+      "order": 345
     },
     {
-      "id": "c367",
+      "id": "c346",
       "name": "埃斯顿",
       "shortName": "埃斯顿",
       "mark": "埃",
@@ -8193,10 +7731,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 367
+      "order": 346
     },
     {
-      "id": "c368",
+      "id": "c347",
       "name": "艾为电子",
       "shortName": "艾为电子",
       "mark": "艾",
@@ -8215,10 +7753,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 368
+      "order": 347
     },
     {
-      "id": "c369",
+      "id": "c348",
       "name": "爱芯元智",
       "shortName": "爱芯元智",
       "mark": "爱",
@@ -8237,10 +7775,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 369
+      "order": 348
     },
     {
-      "id": "c370",
+      "id": "c349",
       "name": "爱旭股份",
       "shortName": "爱旭股份",
       "mark": "爱",
@@ -8259,10 +7797,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 370
+      "order": 349
     },
     {
-      "id": "c371",
+      "id": "c350",
       "name": "中微公司",
       "shortName": "中微公司",
       "mark": "中",
@@ -8281,10 +7819,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 371
+      "order": 350
     },
     {
-      "id": "c372",
+      "id": "c351",
       "name": "安克创新",
       "shortName": "安克创新",
       "mark": "安",
@@ -8303,10 +7841,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 372
+      "order": 351
     },
     {
-      "id": "c373",
+      "id": "c352",
       "name": "安琪酵母",
       "shortName": "安琪酵母",
       "mark": "安",
@@ -8325,10 +7863,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 373
+      "order": 352
     },
     {
-      "id": "c374",
+      "id": "c353",
       "name": "遨博智能",
       "shortName": "遨博智能",
       "mark": "遨",
@@ -8347,10 +7885,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 374
+      "order": 353
     },
     {
-      "id": "c375",
+      "id": "c354",
       "name": "翱捷科技",
       "shortName": "翱捷科技",
       "mark": "翱",
@@ -8369,10 +7907,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 375
+      "order": 354
     },
     {
-      "id": "c376",
+      "id": "c355",
       "name": "奥翔药业",
       "shortName": "奥翔药业",
       "mark": "奥",
@@ -8391,10 +7929,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 376
+      "order": 355
     },
     {
-      "id": "c377",
+      "id": "c356",
       "name": "澳优乳业",
       "shortName": "澳优乳业",
       "mark": "澳",
@@ -8413,10 +7951,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 377
+      "order": 356
     },
     {
-      "id": "c378",
+      "id": "c357",
       "name": "白象食品",
       "shortName": "白象食品",
       "mark": "白",
@@ -8435,10 +7973,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 378
+      "order": 357
     },
     {
-      "id": "c379",
+      "id": "c358",
       "name": "宝宝巴士",
       "shortName": "宝宝巴士",
       "mark": "宝",
@@ -8457,10 +7995,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 379
+      "order": 358
     },
     {
-      "id": "c380",
+      "id": "c359",
       "name": "贝达药业",
       "shortName": "贝达药业",
       "mark": "贝",
@@ -8479,10 +8017,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 380
+      "order": 359
     },
     {
-      "id": "c381",
+      "id": "c360",
       "name": "北方华创",
       "shortName": "北方华创",
       "mark": "北",
@@ -8501,10 +8039,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 381
+      "order": 360
     },
     {
-      "id": "c382",
+      "id": "c361",
       "name": "百济神州",
       "shortName": "百济神州",
       "mark": "百",
@@ -8523,10 +8061,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 382
+      "order": 361
     },
     {
-      "id": "c383",
+      "id": "c362",
       "name": "北京现代",
       "shortName": "北京现代",
       "mark": "北",
@@ -8545,10 +8083,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 383
+      "order": 362
     },
     {
-      "id": "c384",
+      "id": "c363",
       "name": "北京银行",
       "shortName": "北京银行",
       "mark": "北",
@@ -8567,10 +8105,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 384
+      "order": 363
     },
     {
-      "id": "c385",
+      "id": "c364",
       "name": "北汽集团",
       "shortName": "北汽集团",
       "mark": "北",
@@ -8589,10 +8127,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 385
+      "order": 364
     },
     {
-      "id": "c386",
+      "id": "c365",
       "name": "北森控股",
       "shortName": "北森控股",
       "mark": "北",
@@ -8611,10 +8149,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 386
+      "order": 365
     },
     {
-      "id": "c387",
+      "id": "c366",
       "name": "贝特瑞",
       "shortName": "贝特瑞",
       "mark": "贝",
@@ -8633,10 +8171,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 387
+      "order": 366
     },
     {
-      "id": "c388",
+      "id": "c367",
       "name": "贝因美",
       "shortName": "贝因美",
       "mark": "贝",
@@ -8655,10 +8193,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 388
+      "order": 367
     },
     {
-      "id": "c389",
+      "id": "c368",
       "name": "碧桂园",
       "shortName": "碧桂园",
       "mark": "碧",
@@ -8677,10 +8215,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 389
+      "order": 368
     },
     {
-      "id": "c390",
+      "id": "c369",
       "name": "碧桂园服务",
       "shortName": "碧桂园服务",
       "mark": "碧",
@@ -8699,10 +8237,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 390
+      "order": 369
     },
     {
-      "id": "c391",
+      "id": "c370",
       "name": "哔哩哔哩",
       "shortName": "哔哩哔哩",
       "mark": "哔",
@@ -8721,10 +8259,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 391
+      "order": 370
     },
     {
-      "id": "c392",
+      "id": "c371",
       "name": "渤海银行",
       "shortName": "渤海银行",
       "mark": "渤",
@@ -8743,10 +8281,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 392
+      "order": 371
     },
     {
-      "id": "c393",
+      "id": "c372",
       "name": "波克城市",
       "shortName": "波克城市",
       "mark": "波",
@@ -8765,10 +8303,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 393
+      "order": 372
     },
     {
-      "id": "c394",
+      "id": "c373",
       "name": "博时基金",
       "shortName": "博时基金",
       "mark": "博",
@@ -8787,10 +8325,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 394
+      "order": 373
     },
     {
-      "id": "c395",
+      "id": "c374",
       "name": "博腾股份",
       "shortName": "博腾股份",
       "mark": "博",
@@ -8809,10 +8347,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 395
+      "order": 374
     },
     {
-      "id": "c396",
+      "id": "c375",
       "name": "博彦科技",
       "shortName": "博彦科技",
       "mark": "博",
@@ -8831,10 +8369,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 396
+      "order": 375
     },
     {
-      "id": "c397",
+      "id": "c376",
       "name": "步科",
       "shortName": "步科",
       "mark": "步",
@@ -8853,10 +8391,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 397
+      "order": 376
     },
     {
-      "id": "c398",
+      "id": "c377",
       "name": "字节跳动",
       "shortName": "字节跳动",
       "mark": "字",
@@ -8875,10 +8413,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 398
+      "order": 377
     },
     {
-      "id": "c399",
+      "id": "c378",
       "name": "采埃孚",
       "shortName": "采埃孚",
       "mark": "采",
@@ -8897,10 +8435,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 399
+      "order": 378
     },
     {
-      "id": "c400",
+      "id": "c379",
       "name": "财新传媒",
       "shortName": "财新传媒",
       "mark": "财",
@@ -8919,10 +8457,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 400
+      "order": 379
     },
     {
-      "id": "c401",
+      "id": "c380",
       "name": "寒武纪",
       "shortName": "寒武纪",
       "mark": "寒",
@@ -8941,10 +8479,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 401
+      "order": 380
     },
     {
-      "id": "c402",
+      "id": "c381",
       "name": "灿芯股份",
       "shortName": "灿芯股份",
       "mark": "灿",
@@ -8963,10 +8501,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 402
+      "order": 381
     },
     {
-      "id": "c403",
+      "id": "c382",
       "name": "广发银行",
       "shortName": "广发银行",
       "mark": "广",
@@ -8985,10 +8523,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 403
+      "order": 382
     },
     {
-      "id": "c404",
+      "id": "c383",
       "name": "茶百道",
       "shortName": "茶百道",
       "mark": "茶",
@@ -9007,10 +8545,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 404
+      "order": 383
     },
     {
-      "id": "c405",
+      "id": "c384",
       "name": "禅游科技",
       "shortName": "禅游科技",
       "mark": "禅",
@@ -9029,10 +8567,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 405
+      "order": 384
     },
     {
-      "id": "c406",
+      "id": "c385",
       "name": "潮宏基",
       "shortName": "潮宏基",
       "mark": "潮",
@@ -9051,10 +8589,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 406
+      "order": 385
     },
     {
-      "id": "c407",
+      "id": "c386",
       "name": "成都银行",
       "shortName": "成都银行",
       "mark": "成",
@@ -9073,10 +8611,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 407
+      "order": 386
     },
     {
-      "id": "c408",
+      "id": "c387",
       "name": "诚迈科技",
       "shortName": "诚迈科技",
       "mark": "诚",
@@ -9095,10 +8633,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 408
+      "order": 387
     },
     {
-      "id": "c409",
+      "id": "c388",
       "name": "创梦天地",
       "shortName": "创梦天地",
       "mark": "创",
@@ -9117,10 +8655,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 409
+      "order": 388
     },
     {
-      "id": "c410",
+      "id": "c389",
       "name": "创新奇智",
       "shortName": "创新奇智",
       "mark": "创",
@@ -9139,10 +8677,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 410
+      "order": 389
     },
     {
-      "id": "c411",
+      "id": "c390",
       "name": "传音控股非洲",
       "shortName": "传音控股非洲",
       "mark": "传",
@@ -9161,10 +8699,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 411
+      "order": 390
     },
     {
-      "id": "c412",
+      "id": "c391",
       "name": "出门问问",
       "shortName": "出门问问",
       "mark": "出",
@@ -9183,10 +8721,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 412
+      "order": 391
     },
     {
-      "id": "c413",
+      "id": "c392",
       "name": "中信集团",
       "shortName": "中信集团",
       "mark": "中",
@@ -9205,10 +8743,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 413
+      "order": 392
     },
     {
-      "id": "c414",
+      "id": "c393",
       "name": "大陆集团",
       "shortName": "大陆集团",
       "mark": "大",
@@ -9227,10 +8765,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 414
+      "order": 393
     },
     {
-      "id": "c415",
+      "id": "c394",
       "name": "重庆农商行",
       "shortName": "重庆农商行",
       "mark": "重",
@@ -9249,10 +8787,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 415
+      "order": 394
     },
     {
-      "id": "c416",
+      "id": "c395",
       "name": "石药集团",
       "shortName": "石药集团",
       "mark": "石",
@@ -9271,10 +8809,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 416
+      "order": 395
     },
     {
-      "id": "c417",
+      "id": "c396",
       "name": "财通证券",
       "shortName": "财通证券",
       "mark": "财",
@@ -9293,10 +8831,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 417
+      "order": 396
     },
     {
-      "id": "c418",
+      "id": "c397",
       "name": "大参林",
       "shortName": "大参林",
       "mark": "大",
@@ -9315,10 +8853,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 418
+      "order": 397
     },
     {
-      "id": "c419",
+      "id": "c398",
       "name": "大疆",
       "shortName": "大疆",
       "mark": "大",
@@ -9337,10 +8875,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 419
+      "order": 398
     },
     {
-      "id": "c420",
+      "id": "c399",
       "name": "达梦数据库",
       "shortName": "达梦数据库",
       "mark": "达",
@@ -9359,10 +8897,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 420
+      "order": 399
     },
     {
-      "id": "c421",
+      "id": "c400",
       "name": "当升科技",
       "shortName": "当升科技",
       "mark": "当",
@@ -9381,10 +8919,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 421
+      "order": 400
     },
     {
-      "id": "c422",
+      "id": "c401",
       "name": "大润发",
       "shortName": "大润发",
       "mark": "大",
@@ -9403,10 +8941,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 422
+      "order": 401
     },
     {
-      "id": "c423",
+      "id": "c402",
       "name": "大悦城",
       "shortName": "大悦城",
       "mark": "大",
@@ -9425,10 +8963,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 423
+      "order": 402
     },
     {
-      "id": "c424",
+      "id": "c403",
       "name": "德邦快递",
       "shortName": "德邦快递",
       "mark": "德",
@@ -9447,10 +8985,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 424
+      "order": 403
     },
     {
-      "id": "c425",
+      "id": "c404",
       "name": "得到",
       "shortName": "得到",
       "mark": "得",
@@ -9469,10 +9007,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 425
+      "order": 404
     },
     {
-      "id": "c426",
+      "id": "c405",
       "name": "德方纳米",
       "shortName": "德方纳米",
       "mark": "德",
@@ -9491,10 +9029,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 426
+      "order": 405
     },
     {
-      "id": "c427",
+      "id": "c406",
       "name": "德克士",
       "shortName": "德克士",
       "mark": "德",
@@ -9513,10 +9051,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 427
+      "order": 406
     },
     {
-      "id": "c428",
+      "id": "c407",
       "name": "得物",
       "shortName": "得物",
       "mark": "得",
@@ -9535,10 +9073,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 428
+      "order": 407
     },
     {
-      "id": "c429",
+      "id": "c408",
       "name": "德业股份",
       "shortName": "德业股份",
       "mark": "德",
@@ -9557,10 +9095,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 429
+      "order": 408
     },
     {
-      "id": "c430",
+      "id": "c409",
       "name": "得一微电子",
       "shortName": "得一微电子",
       "mark": "得",
@@ -9579,10 +9117,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 430
+      "order": 409
     },
     {
-      "id": "c431",
+      "id": "c410",
       "name": "东方证券",
       "shortName": "东方证券",
       "mark": "东",
@@ -9601,10 +9139,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 431
+      "order": 410
     },
     {
-      "id": "c432",
+      "id": "c411",
       "name": "电魂网络",
       "shortName": "电魂网络",
       "mark": "电",
@@ -9623,10 +9161,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 432
+      "order": 411
     },
     {
-      "id": "c433",
+      "id": "c412",
       "name": "叠纸",
       "shortName": "叠纸",
       "mark": "叠",
@@ -9645,10 +9183,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 433
+      "order": 412
     },
     {
-      "id": "c434",
+      "id": "c413",
       "name": "叠纸游戏",
       "shortName": "叠纸游戏",
       "mark": "叠",
@@ -9667,10 +9205,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 434
+      "order": 413
     },
     {
-      "id": "c435",
+      "id": "c414",
       "name": "叮咚买菜",
       "shortName": "叮咚买菜",
       "mark": "叮",
@@ -9689,10 +9227,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 435
+      "order": 414
     },
     {
-      "id": "c436",
+      "id": "c415",
       "name": "东方日升",
       "shortName": "东方日升",
       "mark": "东",
@@ -9711,10 +9249,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 436
+      "order": 415
     },
     {
-      "id": "c437",
+      "id": "c416",
       "name": "东华软件",
       "shortName": "东华软件",
       "mark": "东",
@@ -9733,10 +9271,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 437
+      "order": 416
     },
     {
-      "id": "c438",
+      "id": "c417",
       "name": "东软睿驰",
       "shortName": "东软睿驰",
       "mark": "东",
@@ -9755,10 +9293,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 438
+      "order": 417
     },
     {
-      "id": "c439",
+      "id": "c418",
       "name": "东软医疗",
       "shortName": "东软医疗",
       "mark": "东",
@@ -9777,10 +9315,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 439
+      "order": 418
     },
     {
-      "id": "c440",
+      "id": "c419",
       "name": "东山精密",
       "shortName": "东山精密",
       "mark": "东",
@@ -9799,10 +9337,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 440
+      "order": 419
     },
     {
-      "id": "c441",
+      "id": "c420",
       "name": "东吴证券",
       "shortName": "东吴证券",
       "mark": "东",
@@ -9821,10 +9359,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 441
+      "order": 420
     },
     {
-      "id": "c442",
+      "id": "c421",
       "name": "斗鱼",
       "shortName": "斗鱼",
       "mark": "斗",
@@ -9843,10 +9381,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 442
+      "order": 421
     },
     {
-      "id": "c443",
+      "id": "c422",
       "name": "多氟多",
       "shortName": "多氟多",
       "mark": "多",
@@ -9865,10 +9403,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 443
+      "order": 422
     },
     {
-      "id": "c444",
+      "id": "c423",
       "name": "多益网络",
       "shortName": "多益网络",
       "mark": "多",
@@ -9887,10 +9425,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 444
+      "order": 423
     },
     {
-      "id": "c445",
+      "id": "c424",
       "name": "东方财富",
       "shortName": "东方财富",
       "mark": "东",
@@ -9909,10 +9447,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 445
+      "order": 424
     },
     {
-      "id": "c446",
+      "id": "c425",
       "name": "恩捷股份",
       "shortName": "恩捷股份",
       "mark": "恩",
@@ -9931,10 +9469,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 446
+      "order": 425
     },
     {
-      "id": "c447",
+      "id": "c426",
       "name": "国投证券",
       "shortName": "国投证券",
       "mark": "国",
@@ -9953,10 +9491,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 447
+      "order": 426
     },
     {
-      "id": "c448",
+      "id": "c427",
       "name": "进出口银行",
       "shortName": "进出口银行",
       "mark": "进",
@@ -9975,10 +9513,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 448
+      "order": 427
     },
     {
-      "id": "c449",
+      "id": "c428",
       "name": "方太",
       "shortName": "方太",
       "mark": "方",
@@ -9997,10 +9535,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 449
+      "order": 428
     },
     {
-      "id": "c450",
+      "id": "c429",
       "name": "方正证券",
       "shortName": "方正证券",
       "mark": "方",
@@ -10019,10 +9557,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 450
+      "order": 429
     },
     {
-      "id": "c451",
+      "id": "c430",
       "name": "番茄小说",
       "shortName": "番茄小说",
       "mark": "番",
@@ -10041,10 +9579,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 451
+      "order": 430
     },
     {
-      "id": "c452",
+      "id": "c431",
       "name": "帆软",
       "shortName": "帆软",
       "mark": "帆",
@@ -10063,10 +9601,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 452
+      "order": 431
     },
     {
-      "id": "c453",
+      "id": "c432",
       "name": "飞鹤",
       "shortName": "飞鹤",
       "mark": "飞",
@@ -10085,10 +9623,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 453
+      "order": 432
     },
     {
-      "id": "c454",
+      "id": "c433",
       "name": "飞书",
       "shortName": "飞书",
       "mark": "飞",
@@ -10107,10 +9645,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 454
+      "order": 433
     },
     {
-      "id": "c455",
+      "id": "c434",
       "name": "非夕科技",
       "shortName": "非夕科技",
       "mark": "非",
@@ -10129,10 +9667,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 455
+      "order": 434
     },
     {
-      "id": "c456",
+      "id": "c435",
       "name": "分贝通",
       "shortName": "分贝通",
       "mark": "分",
@@ -10151,10 +9689,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 456
+      "order": 435
     },
     {
-      "id": "c457",
+      "id": "c436",
       "name": "蜂巢能源",
       "shortName": "蜂巢能源",
       "mark": "蜂",
@@ -10173,10 +9711,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 457
+      "order": 436
     },
     {
-      "id": "c458",
+      "id": "c437",
       "name": "风华高科",
       "shortName": "风华高科",
       "mark": "风",
@@ -10195,10 +9733,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 458
+      "order": 437
     },
     {
-      "id": "c459",
+      "id": "c438",
       "name": "烽火通信",
       "shortName": "烽火通信",
       "mark": "烽",
@@ -10217,10 +9755,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 459
+      "order": 438
     },
     {
-      "id": "c460",
+      "id": "c439",
       "name": "傅利叶智能",
       "shortName": "傅利叶智能",
       "mark": "傅",
@@ -10239,10 +9777,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 460
+      "order": 439
     },
     {
-      "id": "c461",
+      "id": "c440",
       "name": "富创精密",
       "shortName": "富创精密",
       "mark": "富",
@@ -10261,10 +9799,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 461
+      "order": 440
     },
     {
-      "id": "c462",
+      "id": "c441",
       "name": "敷尔佳",
       "shortName": "敷尔佳",
       "mark": "敷",
@@ -10283,10 +9821,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 462
+      "order": 441
     },
     {
-      "id": "c463",
+      "id": "c442",
       "name": "富国基金",
       "shortName": "富国基金",
       "mark": "富",
@@ -10305,10 +9843,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 463
+      "order": 442
     },
     {
-      "id": "c464",
+      "id": "c443",
       "name": "孚能科技",
       "shortName": "孚能科技",
       "mark": "孚",
@@ -10327,10 +9865,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 464
+      "order": 443
     },
     {
-      "id": "c465",
+      "id": "c444",
       "name": "孚能科技动力",
       "shortName": "孚能科技动力",
       "mark": "孚",
@@ -10349,10 +9887,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 465
+      "order": 444
     },
     {
-      "id": "c466",
+      "id": "c445",
       "name": "福斯特",
       "shortName": "福斯特",
       "mark": "福",
@@ -10371,10 +9909,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 466
+      "order": 445
     },
     {
-      "id": "c467",
+      "id": "c446",
       "name": "福田汽车",
       "shortName": "福田汽车",
       "mark": "福",
@@ -10393,10 +9931,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 467
+      "order": 446
     },
     {
-      "id": "c468",
+      "id": "c447",
       "name": "概伦电子",
       "shortName": "概伦电子",
       "mark": "概",
@@ -10415,10 +9953,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 468
+      "order": 447
     },
     {
-      "id": "c469",
+      "id": "c448",
       "name": "银河通用",
       "shortName": "银河通用",
       "mark": "银",
@@ -10437,10 +9975,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 469
+      "order": 448
     },
     {
-      "id": "c470",
+      "id": "c449",
       "name": "赣锋锂业",
       "shortName": "赣锋锂业",
       "mark": "赣",
@@ -10459,10 +9997,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 470
+      "order": 449
     },
     {
-      "id": "c471",
+      "id": "c450",
       "name": "甘源食品",
       "shortName": "甘源食品",
       "mark": "甘",
@@ -10481,10 +10019,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 471
+      "order": 450
     },
     {
-      "id": "c472",
+      "id": "c451",
       "name": "高途",
       "shortName": "高途",
       "mark": "高",
@@ -10503,10 +10041,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 472
+      "order": 451
     },
     {
-      "id": "c473",
+      "id": "c452",
       "name": "格林美",
       "shortName": "格林美",
       "mark": "格",
@@ -10525,10 +10063,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 473
+      "order": 452
     },
     {
-      "id": "c474",
+      "id": "c453",
       "name": "广发基金",
       "shortName": "广发基金",
       "mark": "广",
@@ -10547,10 +10085,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 474
+      "order": 453
     },
     {
-      "id": "c475",
+      "id": "c454",
       "name": "兆易创新",
       "shortName": "兆易创新",
       "mark": "兆",
@@ -10569,10 +10107,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 475
+      "order": 454
     },
     {
-      "id": "c476",
+      "id": "c455",
       "name": "光大证券",
       "shortName": "光大证券",
       "mark": "光",
@@ -10591,10 +10129,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 476
+      "order": 455
     },
     {
-      "id": "c477",
+      "id": "c456",
       "name": "广汽传祺",
       "shortName": "广汽传祺",
       "mark": "广",
@@ -10613,10 +10151,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 477
+      "order": 456
     },
     {
-      "id": "c478",
+      "id": "c457",
       "name": "广汽集团",
       "shortName": "广汽集团",
       "mark": "广",
@@ -10635,10 +10173,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 478
+      "order": 457
     },
     {
-      "id": "c479",
+      "id": "c458",
       "name": "光线传媒",
       "shortName": "光线传媒",
       "mark": "光",
@@ -10657,10 +10195,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 479
+      "order": 458
     },
     {
-      "id": "c480",
+      "id": "c459",
       "name": "广银理财",
       "shortName": "广银理财",
       "mark": "广",
@@ -10679,10 +10217,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 480
+      "order": 459
     },
     {
-      "id": "c481",
+      "id": "c460",
       "name": "观远数据",
       "shortName": "观远数据",
       "mark": "观",
@@ -10701,10 +10239,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 481
+      "order": 460
     },
     {
-      "id": "c482",
+      "id": "c461",
       "name": "固德威",
       "shortName": "固德威",
       "mark": "固",
@@ -10723,10 +10261,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 482
+      "order": 461
     },
     {
-      "id": "c483",
+      "id": "c462",
       "name": "归创通桥",
       "shortName": "归创通桥",
       "mark": "归",
@@ -10745,10 +10283,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 483
+      "order": 462
     },
     {
-      "id": "c484",
+      "id": "c463",
       "name": "古茗",
       "shortName": "古茗",
       "mark": "古",
@@ -10767,10 +10305,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 484
+      "order": 463
     },
     {
-      "id": "c485",
+      "id": "c464",
       "name": "国电南自",
       "shortName": "国电南自",
       "mark": "国",
@@ -10789,10 +10327,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 485
+      "order": 464
     },
     {
-      "id": "c486",
+      "id": "c465",
       "name": "国金证券",
       "shortName": "国金证券",
       "mark": "国",
@@ -10811,10 +10349,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 486
+      "order": 465
     },
     {
-      "id": "c487",
+      "id": "c466",
       "name": "国联水产",
       "shortName": "国联水产",
       "mark": "国",
@@ -10833,10 +10371,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 487
+      "order": 466
     },
     {
-      "id": "c488",
+      "id": "c467",
       "name": "国民技术",
       "shortName": "国民技术",
       "mark": "国",
@@ -10855,10 +10393,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 488
+      "order": 467
     },
     {
-      "id": "c489",
+      "id": "c468",
       "name": "国泰基金",
       "shortName": "国泰基金",
       "mark": "国",
@@ -10877,10 +10415,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 489
+      "order": 468
     },
     {
-      "id": "c490",
+      "id": "c469",
       "name": "国信证券",
       "shortName": "国信证券",
       "mark": "国",
@@ -10899,10 +10437,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 490
+      "order": 469
     },
     {
-      "id": "c491",
+      "id": "c470",
       "name": "国药集团",
       "shortName": "国药集团",
       "mark": "国",
@@ -10921,10 +10459,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 491
+      "order": 470
     },
     {
-      "id": "c492",
+      "id": "c471",
       "name": "国元证券",
       "shortName": "国元证券",
       "mark": "国",
@@ -10943,10 +10481,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 492
+      "order": 471
     },
     {
-      "id": "c493",
+      "id": "c472",
       "name": "海尔",
       "shortName": "海尔",
       "mark": "海",
@@ -10965,10 +10503,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 493
+      "order": 472
     },
     {
-      "id": "c494",
+      "id": "c473",
       "name": "海柔创新",
       "shortName": "海柔创新",
       "mark": "海",
@@ -10987,10 +10525,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 494
+      "order": 473
     },
     {
-      "id": "c495",
+      "id": "c474",
       "name": "海信",
       "shortName": "海信",
       "mark": "海",
@@ -11009,10 +10547,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 495
+      "order": 474
     },
     {
-      "id": "c496",
+      "id": "c475",
       "name": "海正药业",
       "shortName": "海正药业",
       "mark": "海",
@@ -11031,10 +10569,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 496
+      "order": 475
     },
     {
-      "id": "c497",
+      "id": "c476",
       "name": "哈啰",
       "shortName": "哈啰",
       "mark": "哈",
@@ -11053,10 +10591,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 497
+      "order": 476
     },
     {
-      "id": "c498",
+      "id": "c477",
       "name": "瀚博半导体",
       "shortName": "瀚博半导体",
       "mark": "瀚",
@@ -11075,10 +10613,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 498
+      "order": 477
     },
     {
-      "id": "c499",
+      "id": "c478",
       "name": "汉得信息",
       "shortName": "汉得信息",
       "mark": "汉",
@@ -11097,10 +10635,10 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
-      "order": 499
+      "order": 478
     },
     {
-      "id": "c500",
+      "id": "c479",
       "name": "瀚高数据库",
       "shortName": "瀚高数据库",
       "mark": "瀚",
@@ -11119,6 +10657,468 @@ window.HAOTOU_DATA = {
       "lastCheckStatus": null,
       "lastCheckedAt": null,
       "lastVerifiedAt": null,
+      "order": 479
+    },
+    {
+      "id": "c480",
+      "name": "安恒信息",
+      "shortName": "安恒信息",
+      "mark": "安",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://ahxz.dbappsecurity.com.cn/jobs",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 480
+    },
+    {
+      "id": "c481",
+      "name": "安踏",
+      "shortName": "安踏",
+      "mark": "安",
+      "brand": "#1D4ED8",
+      "industry": "consumer",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://jobs.anta.com/social-recruitment/antahr/146041/",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 481
+    },
+    {
+      "id": "c482",
+      "name": "德赛西威",
+      "shortName": "德赛西威",
+      "mark": "德",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://yesv-desaysv.jobs.feishu.cn/campus/",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 482
+    },
+    {
+      "id": "c483",
+      "name": "亿纬锂能",
+      "shortName": "亿纬锂能",
+      "mark": "亿",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://www.evebattery.com/join-us",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 483
+    },
+    {
+      "id": "c484",
+      "name": "吉利",
+      "shortName": "吉利",
+      "mark": "吉",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 484
+    },
+    {
+      "id": "c485",
+      "name": "海澜之家",
+      "shortName": "海澜之家",
+      "mark": "海",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://www.hotjob.cn/wt/HLA/web/index?brandCode=100001",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 485
+    },
+    {
+      "id": "c486",
+      "name": "杭州银行",
+      "shortName": "杭州银行",
+      "mark": "杭",
+      "brand": "#1D4ED8",
+      "industry": "finance",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://career.hznu.edu.cn/campus/view/id/551337",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 486
+    },
+    {
+      "id": "c487",
+      "name": "韩束",
+      "shortName": "韩束",
+      "mark": "韩",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://chicmaxgroup.zhiye.com/",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 487
+    },
+    {
+      "id": "c488",
+      "name": "豪迈科技",
+      "shortName": "豪迈科技",
+      "mark": "豪",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://himile.zhiye.com/",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 488
+    },
+    {
+      "id": "c489",
+      "name": "好想你",
+      "shortName": "好想你",
+      "mark": "好",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": false,
+      "url": "https://www.haoxiangni.cn/contact/join.aspx",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 489
+    },
+    {
+      "id": "c490",
+      "name": "合合信息",
+      "shortName": "合合信息",
+      "mark": "合",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://intsig.zhiye.com/Campus",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 490
+    },
+    {
+      "id": "c491",
+      "name": "黑芝麻",
+      "shortName": "黑芝麻",
+      "mark": "黑",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": false,
+      "url": "https://www.blacksesame.com/zh/join-us",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 491
+    },
+    {
+      "id": "c492",
+      "name": "黑芝麻智能",
+      "shortName": "黑芝麻智能",
+      "mark": "黑",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://bsthr.zhiye.com/campus",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 492
+    },
+    {
+      "id": "c493",
+      "name": "禾迈股份",
+      "shortName": "禾迈股份",
+      "mark": "禾",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://www.hoymiles.com/zh/talent-stories.html",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 493
+    },
+    {
+      "id": "c494",
+      "name": "恒隆地产",
+      "shortName": "恒隆地产",
+      "mark": "恒",
+      "brand": "#1D4ED8",
+      "industry": "construction",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://www.hanglung.com/en-us/careers",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 494
+    },
+    {
+      "id": "c495",
+      "name": "恒生电子",
+      "shortName": "恒生电子",
+      "mark": "恒",
+      "brand": "#1D4ED8",
+      "industry": "electronics",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://hundsun.zhiye.com/Campus",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 495
+    },
+    {
+      "id": "c496",
+      "name": "恒玄科技",
+      "shortName": "恒玄科技",
+      "mark": "恒",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://bestechnic.zhiye.com/campus",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 496
+    },
+    {
+      "id": "c497",
+      "name": "禾赛科技",
+      "shortName": "禾赛科技",
+      "mark": "禾",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": true,
+      "autumn": false,
+      "url": "https://kwh0jtf778.jobs.feishu.cn/229043",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 497
+    },
+    {
+      "id": "c498",
+      "name": "合思",
+      "shortName": "合思",
+      "mark": "合",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://hosecloud.zhiye.com/",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 498
+    },
+    {
+      "id": "c499",
+      "name": "核桃编程",
+      "shortName": "核桃编程",
+      "mark": "核",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://hetao101.zhiye.com/home",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
+      "order": 499
+    },
+    {
+      "id": "c500",
+      "name": "零一万物",
+      "shortName": "零一万物",
+      "mark": "零",
+      "brand": "#1D4ED8",
+      "industry": "manufacturing",
+      "ownership": "private",
+      "ownershipDetail": "私企",
+      "intern": false,
+      "autumn": true,
+      "url": "https://www.01.ai/careers",
+      "officialUrl": "",
+      "linkType": "careers",
+      "source": "job_radar",
+      "sourceLabel": "招聘日历补充",
+      "status": "linked",
+      "lastCheckStatus": null,
+      "lastCheckedAt": null,
+      "lastVerifiedAt": null,
       "order": 500
     }
   ],
@@ -11127,6 +11127,6 @@ window.HAOTOU_DATA = {
     "industries": 17,
     "ownership": 3,
     "updatedAt": "2026.12",
-    "note": "500 家全部直接链接招聘入口；299 家 HTTP 核验通过，201 家待复核。"
+    "note": "500 家全部直接链接招聘入口；265 家 HTTP 核验通过，235 家待复核。"
   }
 };

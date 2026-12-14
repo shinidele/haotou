@@ -10,14 +10,14 @@
     "electronics": 14,
     "finance": 30,
     "energy": 31,
-    "internet": 25,
+    "internet": 27,
     "auto": 16,
-    "manufacturing": 229,
+    "manufacturing": 226,
     "logistics": 18,
     "public": 1,
     "consumer": 28,
     "consulting": 13,
-    "construction": 12,
+    "construction": 13,
     "agriculture": 12,
     "health": 24,
     "culture": 10,
@@ -29,17 +29,17 @@
   "verified": 265,
   "review": 0,
   "linked": 235,
-  "autumn": 275,
+  "autumn": 272,
   "intern": 86,
   "missing": 0,
   "sourceLists": {
     "sasac_central_soe": 55,
-    "private_top500": 171,
+    "private_top500": 174,
     "foreign_supplement": 76,
     "ndrc_industry_education": 15,
     "mofcom_supply_chain": 16,
     "mofcom_culture_base": 6,
-    "job_radar": 161
+    "job_radar": 158
   },
-  "note": "500 家全部直达招聘页；265 家 HTTP 核验通过，235 家待复核；其中 161 家来自 job_radar 招聘日历。"
+  "note": "500 家全部直达招聘页；265 家 HTTP 核验通过，235 家待复核；其中 158 家来自 job_radar 招聘日历。"
 }

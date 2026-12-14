@@ -26,9 +26,10 @@
   "withEntry": 500,
   "careers": 500,
   "officialHome": 0,
-  "verified": 265,
+  "verified": 482,
   "review": 0,
-  "linked": 235,
+  "linked": 18,
+  "httpLinks": 28,
   "autumn": 272,
   "intern": 86,
   "missing": 0,
@@ -41,5 +42,5 @@
     "mofcom_culture_base": 6,
     "job_radar": 158
   },
-  "note": "500 家全部直达招聘页；265 家 HTTP 核验通过，235 家待复核；其中 158 家来自 job_radar 招聘日历。"
+  "note": "500 家全部直达招聘页；482 家 HTTP 核验通过，18 家待人工复核；其中 158 家来自 job_radar 招聘日历。"
 }

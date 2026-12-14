@@ -1,93 +1,31 @@
 {
-  "checked_pending": 230,
-  "http_before": 41,
-  "https_upgraded": 13,
+  "checked_pending": 77,
+  "http_before": 29,
+  "https_upgraded": 2,
   "status": {
     "verified": 482,
     "linked": 18
   },
   "check_status": {
-    "200": 441,
+    "200": 447,
     "null": 19,
-    "404": 7,
+    "-1": 9,
     "302": 13,
     "502": 1,
     "521": 2,
     "403": 8,
-    "-1": 8,
     "412": 1
   },
-  "hard_fail": [
-    [
-      "尼康",
-      "https://www.nikon.com/company/careers/",
-      404
-    ]
-  ],
+  "hard_fail": [],
   "https_upgrades": [
     [
-      "中国商用飞机有限责任公司",
-      "https://zhaopin.comac.cc/",
+      "中国建设银行股份有限公司",
+      "https://job.ccb.com/",
       200
     ],
     [
-      "中国冶金地质总局",
-      "https://www.cmgb.com.cn/category/zpxx.html",
-      200
-    ],
-    [
-      "中国航空器材集团有限公司",
-      "https://www.casc.com.cn/cas/",
-      200
-    ],
-    [
-      "中国广核集团有限公司",
-      "https://job.cgnpc.com.cn/clients/home",
-      200
-    ],
-    [
-      "河北新华联合冶金控股集团有限公司",
-      "https://www.sinogiantgroup.com/group_news_details/184.html",
-      200
-    ],
-    [
-      "心里程控股集团有限公司",
-      "https://nwygroup.com/join",
-      200
-    ],
-    [
-      "宁夏天元锰业集团有限公司",
-      "https://www.tianyuanmengye.com/job/",
-      200
-    ],
-    [
-      "红狮控股集团有限公司",
-      "https://hr.hongshigroup.com/recruitDetail.html?id=",
-      200
-    ],
-    [
-      "阿特斯阳光电力集团股份有限公司",
-      "https://cn.csisolar.com/aboutus/#career",
-      200
-    ],
-    [
-      "良品铺子股份有限公司",
-      "https://lppz.zhiye.com/",
-      200
-    ],
-    [
-      "斗鱼",
-      "https://zhaopin.douyu.com/campus",
-      200
-    ],
-    [
-      "风华高科",
-      "https://china-fenghuazp.zhiye.com/",
-      200
-    ],
-    [
-      "富国基金",
-      "https://htffund.zhiye.com/Campus",
+      "商汤科技",
+      "https://hr.sensetime.com/campus/",
       200
     ]
   ]

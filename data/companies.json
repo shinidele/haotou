@@ -419,7 +419,7 @@
     "status": "linked",
     "lastVerifiedAt": null,
     "lastCheckedAt": "2026-12-14",
-    "lastCheckStatus": null,
+    "lastCheckStatus": -1,
     "order": 19,
     "reviewNote": ""
   },
@@ -6510,15 +6510,15 @@
     ],
     "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202107/t20210723_1291351_ext.html",
     "officialUrl": "",
-    "careersUrl": "http://job.ccb.com/",
+    "careersUrl": "https://job.ccb.com/",
     "linkType": "careers",
     "intern": false,
     "autumn": true,
     "status": "verified",
-    "lastVerifiedAt": "2026-12-13",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "alternate",
     "sourceRank": null,
-    "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
+    "lastCheckedAt": "2026-12-14",
     "lastCheckStatus": 200,
     "order": 287
   },
@@ -10213,11 +10213,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 441
+    "order": 441,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c442",
@@ -10235,11 +10237,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 442
+    "order": 442,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c443",
@@ -10257,11 +10261,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 443
+    "order": 443,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c444",
@@ -10279,11 +10285,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 444
+    "order": 444,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c445",
@@ -10301,11 +10309,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 445
+    "order": 445,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c446",
@@ -10323,11 +10333,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 446
+    "order": 446,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c447",
@@ -10345,11 +10357,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 447
+    "order": 447,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c448",
@@ -10367,11 +10381,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 448
+    "order": 448,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c449",
@@ -10389,11 +10405,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 449
+    "order": 449,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c450",
@@ -10411,11 +10429,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 450
+    "order": 450,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c451",
@@ -10433,11 +10453,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 451
+    "order": 451,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c452",
@@ -10455,11 +10477,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 452
+    "order": 452,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c453",
@@ -10477,11 +10501,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 453
+    "order": 453,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c454",
@@ -10499,11 +10525,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 454
+    "order": 454,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c455",
@@ -10521,11 +10549,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 455
+    "order": 455,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c456",
@@ -10543,11 +10573,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 456
+    "order": 456,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c457",
@@ -10565,11 +10597,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 457
+    "order": 457,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c458",
@@ -10587,11 +10621,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 458
+    "order": 458,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c459",
@@ -10609,11 +10645,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 459
+    "order": 459,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c460",
@@ -10631,11 +10669,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 460
+    "order": 460,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c461",
@@ -10653,11 +10693,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 461
+    "order": 461,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c462",
@@ -10675,11 +10717,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 462
+    "order": 462,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c463",
@@ -10697,11 +10741,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 463
+    "order": 463,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c464",
@@ -10719,11 +10765,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 464
+    "order": 464,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c465",
@@ -10741,11 +10789,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 465
+    "order": 465,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c466",
@@ -10763,11 +10813,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 466
+    "order": 466,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c467",
@@ -10785,11 +10837,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 467
+    "order": 467,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c468",
@@ -10807,11 +10861,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 468
+    "order": 468,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c469",
@@ -10829,11 +10885,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 469
+    "order": 469,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c470",
@@ -10851,11 +10909,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 470
+    "order": 470,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c471",
@@ -10873,11 +10933,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 471
+    "order": 471,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c472",
@@ -10895,11 +10957,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 472
+    "order": 472,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c473",
@@ -10917,11 +10981,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 473
+    "order": 473,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c474",
@@ -10939,11 +11005,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 474
+    "order": 474,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c475",
@@ -10961,11 +11029,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 475
+    "order": 475,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c476",
@@ -10983,11 +11053,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 476
+    "order": 476,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c477",
@@ -11005,11 +11077,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 477
+    "order": 477,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c478",
@@ -11027,11 +11101,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 478
+    "order": 478,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c479",
@@ -11049,11 +11125,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 479
+    "order": 479,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c480",
@@ -11067,15 +11145,17 @@
     ],
     "sourceUrl": "http://hr.sensetime.com/campus/",
     "officialUrl": "",
-    "careersUrl": "http://hr.sensetime.com/campus/",
+    "careersUrl": "https://hr.sensetime.com/campus/",
     "linkType": "careers",
     "intern": true,
     "autumn": false,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 480
+    "order": 480,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c481",
@@ -11093,11 +11173,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 481
+    "order": 481,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c482",
@@ -11115,11 +11197,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": false,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 482
+    "order": 482,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c483",
@@ -11137,11 +11221,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 483
+    "order": 483,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c484",
@@ -11159,11 +11245,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": false,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 484
+    "order": 484,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c485",
@@ -11181,11 +11269,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 485
+    "order": 485,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c486",
@@ -11203,11 +11293,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 486
+    "order": 486,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c487",
@@ -11225,11 +11317,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 487
+    "order": 487,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c488",
@@ -11247,11 +11341,13 @@
     "linkType": "careers",
     "intern": false,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 488
+    "order": 488,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c489",
@@ -11269,11 +11365,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 489
+    "order": 489,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c490",
@@ -11291,11 +11389,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 490
+    "order": 490,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c491",
@@ -11313,11 +11413,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 491
+    "order": 491,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c492",
@@ -11335,11 +11437,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 492
+    "order": 492,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c493",
@@ -11357,11 +11461,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 493
+    "order": 493,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c494",
@@ -11379,11 +11485,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 494
+    "order": 494,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c495",
@@ -11401,11 +11509,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 495
+    "order": 495,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c496",
@@ -11423,11 +11533,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 496
+    "order": 496,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c497",
@@ -11445,11 +11557,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 497
+    "order": 497,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c498",
@@ -11467,11 +11581,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 498
+    "order": 498,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c499",
@@ -11489,11 +11605,13 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 499
+    "order": 499,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   },
   {
     "id": "c500",
@@ -11511,10 +11629,12 @@
     "linkType": "careers",
     "intern": true,
     "autumn": true,
-    "status": "linked",
-    "lastVerifiedAt": null,
+    "status": "verified",
+    "lastVerifiedAt": "2026-12-14",
     "importSource": "job_radar",
     "sourceRank": null,
-    "order": 500
+    "order": 500,
+    "lastCheckStatus": 200,
+    "lastCheckedAt": "2026-12-14"
   }
 ]

@@ -26,10 +26,10 @@
   "withEntry": 500,
   "careers": 500,
   "officialHome": 0,
-  "verified": 422,
+  "verified": 482,
   "review": 0,
-  "linked": 78,
-  "httpLinks": 29,
+  "linked": 18,
+  "httpLinks": 27,
   "autumn": 284,
   "intern": 125,
   "missing": 0,
@@ -42,5 +42,5 @@
     "mofcom_culture_base": 6,
     "job_radar": 158
   },
-  "note": "500 家全部直达招聘页；按 2026-12-14 招聘日历替换 60 家仅 3–4 个岗位的公司。"
+  "note": "500 家全部直达招聘页；482 家 HTTP 核验通过，18 家待复核。"
 }

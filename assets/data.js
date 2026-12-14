@@ -534,7 +534,7 @@ window.HAOTOU_DATA = {
       "source": "sasac_central_soe",
       "sourceLabel": "国务院国资委央企名录",
       "status": "linked",
-      "lastCheckStatus": null,
+      "lastCheckStatus": -1,
       "lastCheckedAt": "2026-12-14",
       "lastVerifiedAt": null,
       "order": 19
@@ -6424,15 +6424,15 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "央国企",
       "intern": false,
       "autumn": true,
-      "url": "http://job.ccb.com/",
+      "url": "https://job.ccb.com/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "ndrc_industry_education",
       "sourceLabel": "国家产教融合型企业",
       "status": "verified",
       "lastCheckStatus": 200,
-      "lastCheckedAt": "2026-12-13T10:47:04.932671+00:00",
-      "lastVerifiedAt": "2026-12-13",
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 287
     },
     {
@@ -9817,10 +9817,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 441
     },
     {
@@ -9839,10 +9839,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 442
     },
     {
@@ -9861,10 +9861,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 443
     },
     {
@@ -9883,10 +9883,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 444
     },
     {
@@ -9905,10 +9905,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 445
     },
     {
@@ -9927,10 +9927,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 446
     },
     {
@@ -9949,10 +9949,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 447
     },
     {
@@ -9971,10 +9971,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 448
     },
     {
@@ -9993,10 +9993,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 449
     },
     {
@@ -10015,10 +10015,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 450
     },
     {
@@ -10037,10 +10037,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 451
     },
     {
@@ -10059,10 +10059,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 452
     },
     {
@@ -10081,10 +10081,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 453
     },
     {
@@ -10103,10 +10103,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 454
     },
     {
@@ -10125,10 +10125,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 455
     },
     {
@@ -10147,10 +10147,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 456
     },
     {
@@ -10169,10 +10169,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 457
     },
     {
@@ -10191,10 +10191,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 458
     },
     {
@@ -10213,10 +10213,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 459
     },
     {
@@ -10235,10 +10235,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 460
     },
     {
@@ -10257,10 +10257,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 461
     },
     {
@@ -10279,10 +10279,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 462
     },
     {
@@ -10301,10 +10301,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 463
     },
     {
@@ -10323,10 +10323,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 464
     },
     {
@@ -10345,10 +10345,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 465
     },
     {
@@ -10367,10 +10367,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 466
     },
     {
@@ -10389,10 +10389,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 467
     },
     {
@@ -10411,10 +10411,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 468
     },
     {
@@ -10433,10 +10433,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 469
     },
     {
@@ -10455,10 +10455,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 470
     },
     {
@@ -10477,10 +10477,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 471
     },
     {
@@ -10499,10 +10499,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 472
     },
     {
@@ -10521,10 +10521,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 473
     },
     {
@@ -10543,10 +10543,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 474
     },
     {
@@ -10565,10 +10565,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 475
     },
     {
@@ -10587,10 +10587,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 476
     },
     {
@@ -10609,10 +10609,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 477
     },
     {
@@ -10631,10 +10631,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 478
     },
     {
@@ -10653,10 +10653,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 479
     },
     {
@@ -10670,15 +10670,15 @@ window.HAOTOU_DATA = {
       "ownershipDetail": "私企",
       "intern": true,
       "autumn": false,
-      "url": "http://hr.sensetime.com/campus/",
+      "url": "https://hr.sensetime.com/campus/",
       "officialUrl": "",
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 480
     },
     {
@@ -10697,10 +10697,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 481
     },
     {
@@ -10719,10 +10719,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 482
     },
     {
@@ -10741,10 +10741,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 483
     },
     {
@@ -10763,10 +10763,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 484
     },
     {
@@ -10785,10 +10785,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 485
     },
     {
@@ -10807,10 +10807,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 486
     },
     {
@@ -10829,10 +10829,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 487
     },
     {
@@ -10851,10 +10851,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 488
     },
     {
@@ -10873,10 +10873,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 489
     },
     {
@@ -10895,10 +10895,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 490
     },
     {
@@ -10917,10 +10917,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 491
     },
     {
@@ -10939,10 +10939,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 492
     },
     {
@@ -10961,10 +10961,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 493
     },
     {
@@ -10983,10 +10983,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 494
     },
     {
@@ -11005,10 +11005,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 495
     },
     {
@@ -11027,10 +11027,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 496
     },
     {
@@ -11049,10 +11049,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 497
     },
     {
@@ -11071,10 +11071,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 498
     },
     {
@@ -11093,10 +11093,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 499
     },
     {
@@ -11115,10 +11115,10 @@ window.HAOTOU_DATA = {
       "linkType": "careers",
       "source": "job_radar",
       "sourceLabel": "招聘日历补充",
-      "status": "linked",
-      "lastCheckStatus": null,
-      "lastCheckedAt": null,
-      "lastVerifiedAt": null,
+      "status": "verified",
+      "lastCheckStatus": 200,
+      "lastCheckedAt": "2026-12-14",
+      "lastVerifiedAt": "2026-12-14",
       "order": 500
     }
   ],
@@ -11127,6 +11127,6 @@ window.HAOTOU_DATA = {
     "industries": 17,
     "ownership": 3,
     "updatedAt": "2026.12",
-    "note": "500 家全部直接链接招聘入口；422 家 HTTP 核验通过，78 家待复核。"
+    "note": "500 家全部直接链接招聘入口；482 家 HTTP 核验通过，18 家待复核。"
   }
 };

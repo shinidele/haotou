@@ -9,9 +9,10 @@ const height = Number(args[3] || 1200);
 const scrollY = Number(args[4] || 0);
 const isMobile = args[5] === "mobile";
 const script = args[6] || "";
+const cdpPort = process.env.CDP_PORT || "9222";
 
 async function main() {
-  const target = await fetch("http://127.0.0.1:9222/json/new?about:blank", { method: "PUT" }).then((res) => res.json());
+  const target = await fetch(`http://127.0.0.1:${cdpPort}/json/new?about:blank`, { method: "PUT" }).then((res) => res.json());
   const ws = new WebSocket(target.webSocketDebuggerUrl);
   const pending = new Map();
   let id = 0;
@@ -112,7 +113,7 @@ async function main() {
     console.log("CONSOLE ERRORS:", JSON.stringify(consoleErrors));
   }
   ws.close();
-  await fetch(`http://127.0.0.1:9222/json/close/${target.id}`);
+  await fetch(`http://127.0.0.1:${cdpPort}/json/close/${target.id}`);
 }
 
 main().catch((error) => {

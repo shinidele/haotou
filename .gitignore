@@ -1,6 +1,7 @@
 .chrome-profile/
 .chrome-profile-*/
 .chrome-audit/
+.chrome-qa2/
 .wrangler/
 dist/
 review-results.csv

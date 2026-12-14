@@ -1,0 +1,5255 @@
+[
+  {
+    "name": "中国特种化工集团有限公司",
+    "shortName": "特种化工",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "defense",
+    "sourceLists": [
+      "sasac_central_soe"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国雅江集团有限公司",
+    "shortName": "雅江",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "defense",
+    "sourceLists": [
+      "sasac_central_soe"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国卫星网络集团有限公司",
+    "shortName": "卫星网络",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "defense",
+    "sourceLists": [
+      "sasac_central_soe"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "联想集团",
+    "shortName": "联想",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education",
+      "mofcom_supply_chain",
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "联想"
+    ],
+    "careersUrl": "https://jobs.lenovo.com/zh_CN/careers",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京京邦达贸易有限公司",
+    "shortName": "京邦达贸易",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.jdl.com",
+    "origin": "pool"
+  },
+  {
+    "name": "神州数码（中国）有限公司",
+    "shortName": "神州数码",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education",
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "数字中国",
+      "神州数码"
+    ],
+    "careersUrl": "https://digitalchina.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "https://www.digitalchina.com",
+    "origin": "pool"
+  },
+  {
+    "name": "天津汽车模具股份有限公司",
+    "shortName": "汽车模具",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.tqm.com.cn",
+    "origin": "pool"
+  },
+  {
+    "name": "天津天堰科技股份有限公司",
+    "shortName": "天堰",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.tellyes.com",
+    "origin": "pool"
+  },
+  {
+    "name": "山西易通环能科技集团有限公司",
+    "shortName": "易通环能科技",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "兴泰建设集团有限公司",
+    "shortName": "兴泰建设",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.xtjsjt.com.cn",
+    "origin": "pool"
+  },
+  {
+    "name": "东软集团股份有限公司",
+    "shortName": "东软",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "东软集团"
+    ],
+    "careersUrl": "https://www.neusoft.com/careers/",
+    "linkType": "careers",
+    "officialUrl": "https://www.neusoft.com",
+    "origin": "pool"
+  },
+  {
+    "name": "广汇汽车服务集团股份公司",
+    "shortName": "广汇汽车服务集团",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.chinagrandauto.com",
+    "origin": "pool"
+  },
+  {
+    "name": "吉林省通用机械（集团）有限责任公司",
+    "shortName": "省通用机械",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.jltyjx.com",
+    "origin": "pool"
+  },
+  {
+    "name": "上海复旦微电子集团股份有限公司",
+    "shortName": "复旦微电子",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.fmsh.com",
+    "origin": "pool"
+  },
+  {
+    "name": "九如城养老产业投资有限公司",
+    "shortName": "九如城养老产业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江华海药业股份有限公司",
+    "shortName": "华海药业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "华海药业"
+    ],
+    "careersUrl": "https://www.huahaipharm.com/zpgw.html",
+    "linkType": "careers",
+    "officialUrl": "https://www.huahaipharm.com",
+    "origin": "pool"
+  },
+  {
+    "name": "公牛集团股份有限公司",
+    "shortName": "公牛",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "公牛"
+    ],
+    "careersUrl": "https://gongniu.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "https://www.gongniu.cn",
+    "origin": "pool"
+  },
+  {
+    "name": "科大讯飞股份有限公司",
+    "shortName": "科大讯飞",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "科大讯飞"
+    ],
+    "careersUrl": "https://iflytek.zhiye.com/",
+    "linkType": "careers",
+    "officialUrl": "https://www.iflytek.com",
+    "origin": "pool"
+  },
+  {
+    "name": "新大陆数字技术股份有限公司",
+    "shortName": "新大陆数字技术",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://newland.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "https://dt.newland.com.cn",
+    "origin": "pool"
+  },
+  {
+    "name": "景德镇皇窑陶瓷有限公司",
+    "shortName": "景德镇皇窑陶瓷",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.chinahuangyao.com",
+    "origin": "pool"
+  },
+  {
+    "name": "海尔集团公司",
+    "shortName": "海尔",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "海尔"
+    ],
+    "careersUrl": "https://maker.haier.net/client/campus/index",
+    "linkType": "careers",
+    "officialUrl": "https://www.haier.com",
+    "origin": "pool"
+  },
+  {
+    "name": "青岛明月海藻集团有限公司",
+    "shortName": "青岛明月海藻",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.bmsg.com",
+    "origin": "pool"
+  },
+  {
+    "name": "郑州宇通客车股份有限公司",
+    "shortName": "郑州宇通客车",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.yutong.com",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "武汉华星光电技术有限公司",
+    "shortName": "武汉华星光电技术",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广州白云电器设备股份有限公司",
+    "shortName": "广州白云电器设备",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://bydq.zhiye.com/social",
+    "linkType": "careers",
+    "officialUrl": "https://www.bydq.com",
+    "origin": "pool"
+  },
+  {
+    "name": "广州数控设备有限公司",
+    "shortName": "广州数控设备",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.gsk.com.cn/ypxz/index_939.aspx",
+    "linkType": "careers",
+    "officialUrl": "https://www.gsk.com.cn",
+    "origin": "pool"
+  },
+  {
+    "name": "腾讯科技（深圳）有限公司",
+    "shortName": "腾讯",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education",
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "腾讯"
+    ],
+    "careersUrl": "https://join.qq.com/post.html",
+    "linkType": "careers",
+    "officialUrl": "https://www.tencent.com",
+    "origin": "pool"
+  },
+  {
+    "name": "广西博世科环保科技股份有限公司",
+    "shortName": "博世科环保",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.bosch.com/careers/",
+    "linkType": "careers",
+    "officialUrl": "https://www.bossco.cc",
+    "origin": "pool"
+  },
+  {
+    "name": "海南罗牛山食品集团有限公司",
+    "shortName": "罗牛山食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.luoniushanwuliu.com",
+    "origin": "pool"
+  },
+  {
+    "name": "重庆小康工业集团股份有限公司",
+    "shortName": "小康工业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "四川科伦药业股份有限公司",
+    "shortName": "科伦药业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "科伦药业"
+    ],
+    "careersUrl": "https://kelun.zhiye.com/campus/",
+    "linkType": "careers",
+    "officialUrl": "https://kelun.com",
+    "origin": "pool"
+  },
+  {
+    "name": "贵州通源集团",
+    "shortName": "通源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education",
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "甘肃飞翔建设集团有限公司",
+    "shortName": "飞翔建设",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "共享装备股份有限公司",
+    "shortName": "共享装备",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education"
+    ],
+    "jobRadarMatches": [
+      "共享装备"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://www.kocel.com",
+    "origin": "pool"
+  },
+  {
+    "name": "特变电工股份有限公司",
+    "shortName": "特变电工",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "ndrc_industry_education",
+      "mofcom_supply_chain",
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "特变电工"
+    ],
+    "careersUrl": "https://job.xidian.edu.cn/campus/view/id/757599",
+    "linkType": "careers",
+    "officialUrl": "https://www.tbea.com",
+    "origin": "pool"
+  },
+  {
+    "name": "安徽合力股份有限公司",
+    "shortName": "合力",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://ahhl.zhiye.com/social/",
+    "linkType": "careers",
+    "officialUrl": "https://www.helichina.com",
+    "origin": "pool"
+  },
+  {
+    "name": "宝供物流企业集团有限公司",
+    "shortName": "宝供物流企业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "http://www.pgl-world.com",
+    "origin": "pool"
+  },
+  {
+    "name": "北京京东世纪贸易有限公司",
+    "shortName": "京东世纪贸易",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://campus.jd.com/",
+    "linkType": "careers",
+    "officialUrl": "https://www.jd.com",
+    "origin": "pool"
+  },
+  {
+    "name": "北京四联创业化工集团有限公司",
+    "shortName": "四联创业化工",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "长飞光纤光缆股份有限公司",
+    "shortName": "长飞光纤光缆",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://yofc2.zhiye.com/",
+    "linkType": "careers",
+    "officialUrl": "https://www.yofc.com",
+    "origin": "pool"
+  },
+  {
+    "name": "超威电源集团有限公司",
+    "shortName": "超威电源",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://61.175.122.173",
+    "origin": "pool"
+  },
+  {
+    "name": "传化智联股份有限公司",
+    "shortName": "传化智联",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "东方集团股份有限公司",
+    "shortName": "东方",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "佛山众陶联供应链服务有限公司",
+    "shortName": "佛山众陶联供应链服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建斯兰供应链服务有限公司",
+    "shortName": "斯兰供应链服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "甘肃中药材交易中心股份有限公司",
+    "shortName": "中药材交易中心",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广东省纺织品进出口股份有限公司",
+    "shortName": "省纺织品进出口",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广州医药股份有限公司",
+    "shortName": "广州医药",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "海尔卡奥斯物联生态科技有限公司",
+    "shortName": "海尔卡奥斯物联生态",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://maker.haier.net/client/campus/index",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北物流集团金属材料有限公司",
+    "shortName": "物流集团金属材料",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北新发地农副产品有限公司",
+    "shortName": "新发地农副产品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南万邦国际农产品物流股份有限公司",
+    "shortName": "万邦国际农产品物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北黄商集团股份有限公司",
+    "shortName": "黄商",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北融誉亨运城乡供应链管理有限公司",
+    "shortName": "融誉亨运城乡供应链管理",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北神丹健康食品有限公司",
+    "shortName": "神丹健康食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北神地农业科贸有限公司",
+    "shortName": "神地农业科贸",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北裕国菇业股份有限公司",
+    "shortName": "裕国菇业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖南中芯供应链有限公司",
+    "shortName": "中芯供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华润医药商业集团有限公司",
+    "shortName": "华润医药商业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.crc.com.hk",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "汇孚集团有限公司",
+    "shortName": "汇孚",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏汇鸿国际集团股份有限公司",
+    "shortName": "汇鸿国际",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏连云港港物流控股有限公司",
+    "shortName": "连云港港物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏物润船联网络股份有限公司",
+    "shortName": "物润船联网络",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "昆明国际花卉拍卖交易中心有限公司",
+    "shortName": "昆明国际花卉拍卖交易中心",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "林德（中国）叉车有限公司",
+    "shortName": "林德叉车",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "南京医药股份有限公司",
+    "shortName": "南京医药",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "欧冶云商股份有限公司",
+    "shortName": "欧冶云商",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "青岛国赫通供应链有限公司",
+    "shortName": "青岛国赫通供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "青岛酷特智能股份有限公司",
+    "shortName": "青岛酷特智能",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "青岛双星轮胎工业有限公司",
+    "shortName": "青岛双星轮胎工业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "瑞茂通供应链管理股份有限公司",
+    "shortName": "瑞茂通供应链管理",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain",
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海华能电子商务有限公司",
+    "shortName": "华能电子商务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上汽通用汽车有限公司",
+    "shortName": "上汽通用汽车",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://sgm.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上药控股有限公司",
+    "shortName": "上药",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "上药控股"
+    ],
+    "careersUrl": "https://sph2.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市东方嘉盛供应链股份有限公司",
+    "shortName": "深圳市东方嘉盛供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市富森供应链管理有限公司",
+    "shortName": "深圳市富森供应链管理",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市怡亚通供应链股份有限公司",
+    "shortName": "深圳市怡亚通供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市中农网有限公司",
+    "shortName": "深圳市中农网",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳越海全球供应链有限公司",
+    "shortName": "深圳越海全球供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "实达实集团有限公司",
+    "shortName": "实达实",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "四川安吉物流集团有限公司",
+    "shortName": "安吉物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "苏美达国际技术贸易有限公司",
+    "shortName": "苏美达国际技术贸易",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "苏美达国际技术贸易有限公司"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "通富微电子股份有限公司",
+    "shortName": "通富微电子",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.tfme.com",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "物产中大集团股份有限公司",
+    "shortName": "物产中大",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "武汉港航发展集团有限公司",
+    "shortName": "武汉港航发展",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "无锡天鹏集团有限公司",
+    "shortName": "无锡天鹏",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "西安爱菊粮油工业集团有限公司",
+    "shortName": "西安爱菊粮油工业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "西安京迅递供应链科技有限公司",
+    "shortName": "西安京迅递供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门建发股份有限公司",
+    "shortName": "厦门建发",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门象屿股份有限公司",
+    "shortName": "厦门象屿",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "厦门象屿"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "徐工集团工程机械有限公司",
+    "shortName": "徐工集团工程机械",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.xcmg.com/aboutus/job_center.htm",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "亿海蓝（北京）数据技术股份公司",
+    "shortName": "亿海蓝数据技术",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "一汽物流有限公司",
+    "shortName": "一汽物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://faw-zhaopin.hotjob.cn/campusRecruitment",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "云集共享科技有限公司",
+    "shortName": "云集共享",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "云南宝象物流集团有限公司",
+    "shortName": "宝象物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "云南云天化联合商务有限公司",
+    "shortName": "云天化联合商务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://yythzb3.zhiye.com/campus/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江宏伟供应链集团股份有限公司",
+    "shortName": "宏伟供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江明日控股集团股份有限公司",
+    "shortName": "明日控股",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江天畅供应链管理有限公司",
+    "shortName": "天畅供应链管理",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江天轮供应链管理有限公司",
+    "shortName": "天轮供应链管理",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙商中拓集团股份有限公司",
+    "shortName": "浙商中拓",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中百控股集团股份有限公司",
+    "shortName": "中百控股",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中储南京智慧物流科技有限公司",
+    "shortName": "中储南京智慧物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国石化国际事业有限公司",
+    "shortName": "石化国际事业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://job.sinopec.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国物资储运集团有限公司",
+    "shortName": "物资储运",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国中材进出口有限公司",
+    "shortName": "中材进出口",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中铁物贸集团有限公司",
+    "shortName": "中铁物贸",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中外运物流宁波有限公司",
+    "shortName": "中外运物流宁波",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中信金属集团有限公司",
+    "shortName": "中信金属",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "舟山国家远洋渔业基地建设发展集团有限公司",
+    "shortName": "舟山国家远洋渔业基地建设发展",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "企业名称(按所在省份排序)",
+    "shortName": "企业名称",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中国电能成套设备有限公司",
+    "shortName": "电能成套设备",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "鑫方盛数智科技股份有限公司",
+    "shortName": "鑫方盛数智",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北省物流产业集团有限公司",
+    "shortName": "省物流产业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "新奥能源物流有限公司",
+    "shortName": "新奥能源物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://enn.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "内蒙古蒙牛乳业(集团)股份有限公司",
+    "shortName": "蒙牛乳业",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://mengniu.zhiye.com/custom/campus?hideMenu=1",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "领航数贸科技股份有限公司",
+    "shortName": "领航数贸",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海清美绿色食品(集团)有限公司",
+    "shortName": "清美绿色食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "睹煜(上海)信息服务有限公司",
+    "shortName": "睹煜信息服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "震坤行工业超市(上海)有限公司",
+    "shortName": "震坤行工业超市",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "震坤行工业超市"
+    ],
+    "careersUrl": "https://imart360.zhiye.com/intern",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏无锡朝阳集团股份有限公司",
+    "shortName": "无锡朝阳",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain",
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "苏州市南环桥市场发展股份有限公司",
+    "shortName": "苏州市南环桥市场",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "顾家家居股份有限公司",
+    "shortName": "顾家家居",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "鲜丰水果股份有限公司",
+    "shortName": "鲜丰水果",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "杭州盒马网络科技有限公司",
+    "shortName": "杭州盒马",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江青莲食品股份有限公司",
+    "shortName": "青莲食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "安徽彩食鲜供应链发展有限公司",
+    "shortName": "彩食鲜供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "芜湖清水白肉批发市场有限公司",
+    "shortName": "芜湖清水白肉批发市场",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "世纪开元智印互联科技集团股份有限公司",
+    "shortName": "世纪开元智印互联科技",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中大门国际物流服务有限公司",
+    "shortName": "中大门国际物流服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "思念食品(河南)有限公司",
+    "shortName": "思念食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "思念食品"
+    ],
+    "careersUrl": "https://synear.zhiye.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南农购信息科技有限公司",
+    "shortName": "农购",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北交投物流集团有限公司",
+    "shortName": "交投物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北商贸物流集团有限公司",
+    "shortName": "商贸物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "良品铺子股份有限公司",
+    "shortName": "良品铺子",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "良品铺子"
+    ],
+    "careersUrl": "https://www.517lppz.com",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖南德荣医疗健康产业有限公司",
+    "shortName": "德荣医疗健康",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广东美的制冷设备有限公司",
+    "shortName": "美的制冷设备",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://careers.midea.com/schoolOut",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广西供应链服务集团有限公司",
+    "shortName": "供应链服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "海南金盘智能科技股份有限公司",
+    "shortName": "金盘",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [
+      "金盘科技"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "成都兴城供应链集团股份有限公司",
+    "shortName": "成都兴城供应链",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "云南瑞和锦程实业股份有限公司",
+    "shortName": "瑞和锦程",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://nrec.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宁夏新华百货现代物流有限公司",
+    "shortName": "新华百货现代物流",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "乐歌人体工学科技股份有限公司",
+    "shortName": "乐歌人体工学",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "东方日升新能源股份有限公司",
+    "shortName": "东方日升新能源",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://risen.zhiye.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门海辰储能科技股份有限公司",
+    "shortName": "厦门海辰储能",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门特步投资有限公司",
+    "shortName": "厦门特步",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://campus.niuqizp.com/job-vUy5ZLtaz.html",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门元初食品股份有限公司",
+    "shortName": "厦门元初食品",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳开思时代科技有限公司",
+    "shortName": "深圳开思时代",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市朗华供应链服务有限公司",
+    "shortName": "深圳市朗华供应链服务",
+    "ownership": "state",
+    "ownershipDetail": "央国企",
+    "industry": "logistics",
+    "sourceLists": [
+      "mofcom_supply_chain"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京蓝色光标数据科技股份有限公司",
+    "shortName": "蓝色光标",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "蓝色光标"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "完美世界控股集团有限公司",
+    "shortName": "完美世界控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.wanmei.com",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海米哈游网络科技股份有限公司",
+    "shortName": "米哈游",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "米哈游"
+    ],
+    "careersUrl": "https://jobs.mihoyo.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海哔哩哔哩科技有限公司",
+    "shortName": "哔哩哔哩",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "哔哩哔哩"
+    ],
+    "careersUrl": "https://jobs.bilibili.com/campus/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "京东方科技集团股份有限公司",
+    "shortName": "京东方科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://campus.jd.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宋城演艺发展股份有限公司",
+    "shortName": "宋城演艺",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华强方特文化科技集团股份有限公司",
+    "shortName": "华强方特文化科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "芒果超媒股份有限公司",
+    "shortName": "芒果超媒",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "芒果超媒"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京光线传媒股份有限公司",
+    "shortName": "光线",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "光线传媒"
+    ],
+    "careersUrl": "https://liteon.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江华策影视股份有限公司",
+    "shortName": "华策影视",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "华策影视"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中文在线数字出版集团股份有限公司",
+    "shortName": "中文在线数字出版",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://zhongwenzaixian.zhiye.com/campus/jobs",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "掌阅科技股份有限公司",
+    "shortName": "掌阅",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "掌阅科技"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "阅文集团",
+    "shortName": "阅文",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [
+      "阅文集团"
+    ],
+    "careersUrl": "https://campus.yuewen.com/fieldwork",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "天津猫眼微影文化传媒有限公司",
+    "shortName": "猫眼微影文化",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京开心麻花娱乐文化传媒股份有限公司",
+    "shortName": "开心麻花娱乐文化",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京摩登天空文化发展有限公司",
+    "shortName": "摩登天空文化",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "追光人动画设计（北京）有限公司",
+    "shortName": "追光人动画设计",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "杭州玄机科技股份有限公司",
+    "shortName": "杭州玄机",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "杭州电魂网络科技股份有限公司",
+    "shortName": "杭州电魂",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "culture",
+    "sourceLists": [
+      "mofcom_culture_base"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://app.mokahr.com/social-recruitment/dianhun/55952",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北鑫海控股集团有限公司",
+    "shortName": "鑫海控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山东创新金属科技有限公司",
+    "shortName": "创新金属",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "https://120.192.74.74",
+    "origin": "pool"
+  },
+  {
+    "name": "重庆新鸥鹏企业(集团)有限公司",
+    "shortName": "新鸥鹏企业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海归藏投资管理有限公司",
+    "shortName": "归藏投资管理",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "日善电脑配件(嘉善)有限公司",
+    "shortName": "日善电脑配件",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏新霖飞投资有限公司",
+    "shortName": "新霖飞",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "沙师弟(重庆)网络科技有限公司",
+    "shortName": "沙师弟",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北新武安钢铁集团烘熔钢铁有限公司",
+    "shortName": "新武安钢铁集团烘熔钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中新钢铁集团有限公司",
+    "shortName": "中新钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "青岛世纪瑞丰集团有限公司",
+    "shortName": "青岛世纪瑞丰",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江建华集团有限公司",
+    "shortName": "建华",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "建华"
+    ],
+    "careersUrl": "https://jianhuabm.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏万帮金之星车业投资集团有限公司",
+    "shortName": "万帮金之星车业投资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "德华集团控股股份有限公司",
+    "shortName": "德华集团",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江正凯集团有限公司",
+    "shortName": "正凯",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "香驰控股有限公司",
+    "shortName": "香驰",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "香驰"
+    ],
+    "careersUrl": "https://xiangchi.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "大亚科技集团有限公司",
+    "shortName": "大亚科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "东营市亚通石化有限公司",
+    "shortName": "东营市亚通石化",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江阴市金桥化工有限公司",
+    "shortName": "江阴市金桥化工",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "四川渠心科技集团有限公司",
+    "shortName": "渠心科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏徐钢钢铁集团有限公司",
+    "shortName": "徐钢钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "舜宇集团有限公司",
+    "shortName": "舜宇",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "久立集团股份有限公司",
+    "shortName": "久立",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山东神驰控股有限公司",
+    "shortName": "神驰",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳前海微众银行股份有限公司",
+    "shortName": "深圳前海微众银行",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.webank.com",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "齐鲁制药集团有限公司",
+    "shortName": "齐鲁制药",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "齐鲁制药"
+    ],
+    "careersUrl": "https://qilu-pharma.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏三木集团有限公司",
+    "shortName": "三木",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中哲控股集团有限公司",
+    "shortName": "中哲控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中建信控股集团有限公司",
+    "shortName": "中建信控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "天颂建设集团有限公司",
+    "shortName": "天颂建设",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市铜锣湾商业发展有限公司",
+    "shortName": "深圳市铜锣湾商业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "荣民控股集团有限公司",
+    "shortName": "荣民控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江富春江通信集团有限公司",
+    "shortName": "富春江通信",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "精工控股集团有限公司",
+    "shortName": "精工控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "东方恒信集团有限公司",
+    "shortName": "东方恒信",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北兴华钢铁有限公司",
+    "shortName": "兴华钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "金东投资集团有限公司",
+    "shortName": "金东投资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市汇川技术股份有限公司",
+    "shortName": "深圳市汇川技术",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://inovance.zhiye.com/Campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "邯郸正大制管集团股份有限公司",
+    "shortName": "邯郸正大制管",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建百宏聚纤科技实业有限公司",
+    "shortName": "百宏聚纤科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北新武安钢铁集团鑫汇冶金有限公司",
+    "shortName": "新武安钢铁集团鑫汇冶金",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "利时集团股份有限公司",
+    "shortName": "利时",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "苏州东山精密制造股份有限公司",
+    "shortName": "苏州东山精密制造",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://dsbj.zhiye.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "致远控股集团有限公司",
+    "shortName": "致远控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "成都蛟龙港(成都蛟龙投资有限责任公司、成都蛟龙经济开发有限公司)",
+    "shortName": "成都蛟龙港",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳迈瑞生物医疗电子股份有限公司",
+    "shortName": "深圳迈瑞生物医疗电子",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "四联创业集团股份有限公司",
+    "shortName": "四联创业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "亚厦控股有限公司",
+    "shortName": "亚厦",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "方远控股集团有限公司",
+    "shortName": "方远控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏吴中集团有限公司",
+    "shortName": "吴中",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "兴惠化纤集团有限公司",
+    "shortName": "兴惠化纤",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "先导科技集团有限公司",
+    "shortName": "先导科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://vital.zhiye.com/social",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "大全集团有限公司",
+    "shortName": "大全",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "一柏集团有限公司",
+    "shortName": "一柏",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "合肥维天运通信息科技股份有限公司",
+    "shortName": "合肥维天运通",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山东中海化工集团有限公司",
+    "shortName": "中海化工",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏联鑫控股集团有限公司",
+    "shortName": "联鑫控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏省镔鑫钢铁集团有限公司",
+    "shortName": "省镔鑫钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "南通建工集团股份有限公司",
+    "shortName": "南通建工",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "胜达集团有限公司",
+    "shortName": "胜达",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "大自然钢业集团有限公司",
+    "shortName": "大自然钢业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "连云港亚新钢铁有限公司",
+    "shortName": "连云港亚新钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建圣农控股集团有限公司",
+    "shortName": "圣农控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "月星集团有限公司",
+    "shortName": "月星",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏国强镀锌实业有限公司",
+    "shortName": "国强镀锌",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华南物资集团有限公司",
+    "shortName": "华南物资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江协和集团有限公司",
+    "shortName": "协和",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖南博深实业集团有限公司",
+    "shortName": "博深实业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "震雄铜业集团有限公司",
+    "shortName": "震雄铜业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏江都建设集团有限公司",
+    "shortName": "江都建设",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "瑞幸咖啡(中国)有限公司",
+    "shortName": "瑞幸咖啡",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "瑞幸咖啡"
+    ],
+    "careersUrl": "https://app.mokahr.com/apply/lkcoffee/45256",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福星集团控股有限公司",
+    "shortName": "福星集团",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华新水泥股份有限公司",
+    "shortName": "华新水泥",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "红太阳集团有限公司",
+    "shortName": "红太阳",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "兴达投资集团有限公司",
+    "shortName": "兴达投资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "南京金鹰国际集团有限公司",
+    "shortName": "南京金鹰国际",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏上上电缆集团有限公司",
+    "shortName": "上上电缆",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华芳集团有限公司",
+    "shortName": "华芳",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "无锡江南电缆有限公司",
+    "shortName": "无锡江南电缆",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南龙成集团有限公司",
+    "shortName": "龙成",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳市东阳光实业发展有限公司",
+    "shortName": "深圳市东阳光实业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://hec.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "盈峰集团有限公司",
+    "shortName": "盈峰",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山西潞宝集团",
+    "shortName": "潞宝",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "美欣达集团有限公司",
+    "shortName": "美欣达",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "纳爱斯集团有限公司",
+    "shortName": "纳爱斯",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "上海源耀农业股份有限公司",
+    "shortName": "源耀农业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "苏州金螳螂企业(集团)有限公司",
+    "shortName": "苏州金螳螂企业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏扬子江船业集团有限公司",
+    "shortName": "扬子江船业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "日出实业集团有限公司",
+    "shortName": "日出实业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "家家悦控股集团股份有限公司",
+    "shortName": "家家悦控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建万辰生物科技集团股份有限公司",
+    "shortName": "万辰生物科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南明泰铝业股份有限公司",
+    "shortName": "明泰铝业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江龙盛控股有限公司",
+    "shortName": "龙盛",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "瑞钢联集团有限公司",
+    "shortName": "瑞钢联",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江大华技术股份有限公司",
+    "shortName": "大华技术",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://dahua1.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "唐山东华钢铁企业集团有限公司",
+    "shortName": "唐山东华钢铁企业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏中超投资集团有限公司",
+    "shortName": "中超投资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宁波博洋控股集团有限公司",
+    "shortName": "宁波博洋控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河北冠丰冶金工业有限公司",
+    "shortName": "冠丰冶金工业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏华宏实业集团有限公司",
+    "shortName": "华宏实业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江阴长三角钢铁集团有限公司",
+    "shortName": "江阴长三角钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "无锡华东重机科技集团有限公司",
+    "shortName": "无锡华东重机科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "腾达建设集团股份有限公司",
+    "shortName": "腾达建设",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江阴江东集团公司",
+    "shortName": "江阴江东",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "常州市化工轻工材料总公司",
+    "shortName": "常州市化工轻工材料总",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "软通动力信息技术(集团)股份有限公司",
+    "shortName": "软通动力信息技术",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://career.isoftstone.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广州立白凯晟控股有限公司",
+    "shortName": "广州立白凯晟",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://liby.zhiye.com/social",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "荆门市格林美新材料有限公司",
+    "shortName": "荆门市格林美新材料",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://www.gem.com.cn/SchoolRecruitment/index.html",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宝业集团安徽有限公司",
+    "shortName": "宝业集团安徽",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "东华能源股份有限公司",
+    "shortName": "东华能源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "金鹏控股集团有限公司",
+    "shortName": "金鹏控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "杭州青云控股集团有限公司",
+    "shortName": "杭州青云控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "万事利集团有限公司",
+    "shortName": "万事利",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "万事利"
+    ],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "联峰钢铁(张家港)有限公司",
+    "shortName": "联峰钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "唐人神集团股份有限公司",
+    "shortName": "唐人神",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "唐人神"
+    ],
+    "careersUrl": "https://trsgroup1.zhiye.com/campus",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "厦门瑾铖金属资源有限公司",
+    "shortName": "厦门瑾铖金属资源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建闽海能源有限公司",
+    "shortName": "闽海能源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "恒尊控股集团有限公司",
+    "shortName": "恒尊控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "湖北鑫资再生资源集团有限公司",
+    "shortName": "鑫资再生资源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "西子联合控股有限公司",
+    "shortName": "西子联合",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广州美涂士投资控股有限公司",
+    "shortName": "广州美涂士投资",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "深圳华强集团有限公司",
+    "shortName": "深圳华强",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏江中集团有限公司",
+    "shortName": "江中",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "新疆农六师铝业有限公司",
+    "shortName": "农六师铝业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "临沂新程金锣肉制品集团有限公司",
+    "shortName": "临沂新程金锣肉制品",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "安徽灵通集团控股有限公司",
+    "shortName": "灵通集团",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宁波敖晖贸易有限公司",
+    "shortName": "宁波敖晖贸易",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "泰开集团有限公司",
+    "shortName": "泰开",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏大经集团有限公司",
+    "shortName": "大经",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "西子国际控股有限公司",
+    "shortName": "西子国际",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南济源钢铁(集团)有限公司",
+    "shortName": "济源钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江国泰建设集团有限公司",
+    "shortName": "国泰建设",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "海南逸盛石化有限公司",
+    "shortName": "逸盛石化",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "达道工业科技(广东)股份有限公司",
+    "shortName": "达道工业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宁波君安控股有限公司",
+    "shortName": "宁波君安",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏华地国际控股集团有限公司",
+    "shortName": "华地国际控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "新阳科技集团有限公司",
+    "shortName": "新阳科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "公元塑业集团有限公司",
+    "shortName": "公元塑业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "南通五建控股集团有限公司",
+    "shortName": "南通五建控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宁波力勤资源科技股份有限公司",
+    "shortName": "宁波力勤资源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山鹰国际控股股份公司",
+    "shortName": "山鹰国际控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京爱奇艺科技有限公司",
+    "shortName": "爱奇艺",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "爱奇艺"
+    ],
+    "careersUrl": "https://iqiyi.zhiye.com/intern",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宜兴市紫金铜业有限公司",
+    "shortName": "宜兴市紫金铜业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "澳洋集团有限公司",
+    "shortName": "澳洋",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "朴朴科技(福建)有限公司",
+    "shortName": "朴朴",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建晟育投资发展集团有限公司",
+    "shortName": "晟育投资发展",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "卫华集团有限公司",
+    "shortName": "卫华",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "珠海万达商业管理集团股份有限公司",
+    "shortName": "珠海万达商业管理",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京大北农科技集团股份有限公司",
+    "shortName": "大北农科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "云南玉溪玉昆钢铁集团有限公司",
+    "shortName": "玉溪玉昆钢铁",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "利群集团股份有限公司",
+    "shortName": "利群",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏盈泰供应链集团有限公司",
+    "shortName": "盈泰供应链",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "永泰能源集团股份有限公司",
+    "shortName": "永泰能源",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山西安泰控股集团有限公司",
+    "shortName": "安泰控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "中大控股集团有限公司",
+    "shortName": "中大控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "北京东方雨虹防水技术股份有限公司",
+    "shortName": "东方雨虹防水技术",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "https://campus.jd.com/",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "鸿翔控股集团有限公司",
+    "shortName": "鸿翔控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "江苏恒瑞医药股份有限公司",
+    "shortName": "恒瑞医药",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [
+      "恒瑞医药"
+    ],
+    "careersUrl": "https://app.mokahr.com/m/campus-recruitment/hengrui/145997",
+    "linkType": "careers",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "安徽天康(集团)股份有限公司",
+    "shortName": "天康",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "新疆生产建设兵团第八师天山铝业有限公司",
+    "shortName": "生产建设兵团第八师天山铝业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "宝业湖北建工集团有限公司",
+    "shortName": "宝业湖北建工",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "河南正商企业发展集团有限责任公司",
+    "shortName": "正商企业发展",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "淮海控股集团有限公司",
+    "shortName": "淮海控股",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "苏州旭创科技有限公司",
+    "shortName": "苏州旭创",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "浙江新湖集团股份有限公司",
+    "shortName": "新湖",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "南京新华海科技产业集团有限公司",
+    "shortName": "南京新华海科技产业",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "鹰潭铜产业发展投资股份有限公司",
+    "shortName": "鹰潭铜产业发展",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "天津源泰德润钢管制造集团有限公司",
+    "shortName": "源泰德润钢管制造",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "立中四通轻合金集团股份有限公司",
+    "shortName": "立中四通轻合金",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "永兴特种材料科技股份有限公司",
+    "shortName": "永兴特种材料",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "万向三农集团有限公司",
+    "shortName": "万向三农",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "山西锦绣大象农牧集团股份有限公司",
+    "shortName": "锦绣大象农牧",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "诸城外贸有限责任公司",
+    "shortName": "诸城外贸",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "福建纵腾网络有限公司",
+    "shortName": "纵腾网络",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "广东联塑科技实业有限公司",
+    "shortName": "联塑科技",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "华侨凤凰集团股份有限公司",
+    "shortName": "华侨凤凰",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "pool"
+  },
+  {
+    "name": "海南航空控股股份有限公司",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "private500"
+  },
+  {
+    "name": "中国万向控股有限公司",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "private_top500"
+    ],
+    "jobRadarMatches": [],
+    "careersUrl": "",
+    "linkType": "",
+    "officialUrl": "",
+    "origin": "private500"
+  }
+]

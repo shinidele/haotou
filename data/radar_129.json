@@ -1,0 +1,2382 @@
+[
+  {
+    "name": "阿道夫",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://adolph.zhiye.com/",
+    "careersUrl": "https://adolph.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "埃夫特",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://efort.zhiye.com/",
+    "careersUrl": "https://efort.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "艾力斯",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://allist.zhiye.com/",
+    "careersUrl": "https://allist.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "爱慕",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://aimer.zhiye.com/",
+    "careersUrl": "https://aimer.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "爱奇艺",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://careers.iqiyi.com/campus/",
+    "careersUrl": "https://careers.iqiyi.com/campus/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "爱诗科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://aisphere.jobs.feishu.cn/join/position/7264458483567200549/detail",
+    "careersUrl": "https://aisphere.jobs.feishu.cn/join/position/7264458483567200549/detail",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "埃斯顿",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://estun1.zhiye.com/campus",
+    "careersUrl": "https://estun1.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "艾为电子",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://awinic1.zhiye.com/campus/",
+    "careersUrl": "https://awinic1.zhiye.com/campus/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "爱芯元智",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://axera-tech.com/join/1",
+    "careersUrl": "https://axera-tech.com/join/1",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "爱旭股份",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://aikosolar.com/cn/careers/",
+    "careersUrl": "https://aikosolar.com/cn/careers/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "中微公司",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus_apply/amec/4362",
+    "careersUrl": "https://app.mokahr.com/campus_apply/amec/4362",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "安克创新",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://anker-in.jobs.feishu.cn/campushirecn/login?redirect_path=%2Fposition%2Fapplication",
+    "careersUrl": "https://anker-in.jobs.feishu.cn/campushirecn/login?redirect_path=%2Fposition%2Fapplication",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "安琪酵母",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.angelyeast.com/jobs.html",
+    "careersUrl": "https://www.angelyeast.com/jobs.html",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "遨博智能",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.aubo-robotics.cn/career/53.html",
+    "careersUrl": "https://www.aubo-robotics.cn/career/53.html",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "翱捷科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.asrmicro.com/join.html",
+    "careersUrl": "https://www.asrmicro.com/join.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "奥翔药业",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.ausunpharm.com/Jobs.html",
+    "careersUrl": "https://www.ausunpharm.com/Jobs.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "澳优乳业",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.ausnutria.com/joinus.html",
+    "careersUrl": "https://www.ausnutria.com/joinus.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "白象食品",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://baixiangfood.zhiye.com/campus/jobs",
+    "careersUrl": "https://baixiangfood.zhiye.com/campus/jobs",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "宝宝巴士",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://babybus.zhiye.com/Campus",
+    "careersUrl": "https://babybus.zhiye.com/Campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "贝达药业",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.bettapharma.com/Jobs/campus",
+    "careersUrl": "https://www.bettapharma.com/Jobs/campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "北方华创",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://career.naura.com/campus",
+    "careersUrl": "https://career.naura.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "百济神州",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://beonemedicines.com/careers/",
+    "careersUrl": "https://beonemedicines.com/careers/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "北京现代",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://bhmc.zhiye.com/campus/",
+    "careersUrl": "https://bhmc.zhiye.com/campus/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "北京银行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://bankofbeijing.zhiye.com/campus",
+    "careersUrl": "https://bankofbeijing.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "北汽集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://baicgroup.zhiye.com/campus",
+    "careersUrl": "https://baicgroup.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "北森控股",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://beisen.zhiye.com/intern",
+    "careersUrl": "https://beisen.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "贝特瑞",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://btrchina.zhiye.com/campus/",
+    "careersUrl": "https://btrchina.zhiye.com/campus/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "贝因美",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://beingmate.zhiye.com/",
+    "careersUrl": "https://beingmate.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "碧桂园",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.bgy.com.cn/join/training",
+    "careersUrl": "https://www.bgy.com.cn/join/training",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "碧桂园服务",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.bgyfw.com/cn/join.html",
+    "careersUrl": "https://www.bgyfw.com/cn/join.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "哔哩哔哩",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://jobs.bilibili.com/campus/",
+    "careersUrl": "https://jobs.bilibili.com/campus/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "渤海银行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.cbhb.com.cn/cbhbank/jrwm/zpxx/index.shtml",
+    "careersUrl": "https://www.cbhb.com.cn/cbhbank/jrwm/zpxx/index.shtml",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "波克城市",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://boke.jobs.feishu.cn/581609",
+    "careersUrl": "https://boke.jobs.feishu.cn/581609",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "博时基金",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://bosera.hotjob.cn",
+    "careersUrl": "https://bosera.hotjob.cn",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "博腾股份",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://porton.zhiye.com/",
+    "careersUrl": "https://porton.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "博彦科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.beyondsoft.com/joinus/contactus.html",
+    "careersUrl": "https://www.beyondsoft.com/joinus/contactus.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "步科",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://bkhr.hotjob.cn/",
+    "careersUrl": "https://bkhr.hotjob.cn/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "字节跳动",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://jobs.bytedance.com/campus/m/page-6272Gc",
+    "careersUrl": "https://jobs.bytedance.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "采埃孚",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://caf.zhiye.com/",
+    "careersUrl": "https://caf.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "财新传媒",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://corp.caixin.com/joinus/",
+    "careersUrl": "https://corp.caixin.com/joinus/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "寒武纪",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus_apply/cambricon/44201",
+    "careersUrl": "https://app.mokahr.com/campus_apply/cambricon/44201",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "灿芯股份",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.britesemi.com/Join_Us/Campus_Recruitment.jsp",
+    "careersUrl": "https://www.britesemi.com/Join_Us/Campus_Recruitment.jsp",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "广发银行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://chinalife.zhiye.com/custom/gfcampus?hideMenu=1",
+    "careersUrl": "https://chinalife.zhiye.com/custom/gfcampus?hideMenu=1",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "茶百道",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://baichabaidao.zhiye.com/",
+    "careersUrl": "https://baichabaidao.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "禅游科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://cykj.zhiye.com/",
+    "careersUrl": "https://cykj.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "潮宏基",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://chjgroup.zhiye.com/campus/detail?jobAdId=aaf10c4a-2f12-4785-a51d-076ecc1c88f2",
+    "careersUrl": "https://chjgroup.zhiye.com/campus/detail?jobAdId=aaf10c4a-2f12-4785-a51d-076ecc1c88f2",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "成都银行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://bocd.zhiye.com/campus",
+    "careersUrl": "https://bocd.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "诚迈科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.archermind.com/archermind-education/artificial-intelligence-industrial-talent-solutions",
+    "careersUrl": "https://www.archermind.com/archermind-education/artificial-intelligence-industrial-talent-solutions",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "创梦天地",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://idreamsky.jobs.feishu.cn/index",
+    "careersUrl": "https://idreamsky.jobs.feishu.cn/index",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "创新奇智",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://ainnovation.zhiye.com/",
+    "careersUrl": "https://ainnovation.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "传音控股非洲",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://transsion.zhiye.com/",
+    "careersUrl": "https://transsion.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "出门问问",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://mobvoi.jobs.feishu.cn/index/",
+    "careersUrl": "https://mobvoi.jobs.feishu.cn/index/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "中信集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://job.citic.com/recruit",
+    "careersUrl": "https://job.citic.com/recruit",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "大陆集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.continental.com/en/career/",
+    "careersUrl": "https://www.continental.com/en/career/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "重庆农商行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.cqrcb.com/cqrcb/aboutus/job/index.html",
+    "careersUrl": "https://www.cqrcb.com/cqrcb/aboutus/job/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "石药集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://ehr.e-cspc.com:8081/RedseaPlatform/zhaopin/zpChannelQrCode/0beb3022-3214-4333-a2e7-20786c4916d5/officeWebsite.mob",
+    "careersUrl": "https://ehr.e-cspc.com:8081/RedseaPlatform/zhaopin/zpChannelQrCode/0beb3022-3214-4333-a2e7-20786c4916d5/officeWebsite.mob",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "财通证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://wecruit.hotjob.cn/SU60613f74bef57c36adc66d0b/pb/index.html",
+    "careersUrl": "https://wecruit.hotjob.cn/SU60613f74bef57c36adc66d0b/pb/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "大参林",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://campus.dslyy.com/campus-recruitment/dslyy/136052",
+    "careersUrl": "https://campus.dslyy.com/campus-recruitment/dslyy/136052",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "大疆",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://careers.dji.com/zh-CN/campus",
+    "careersUrl": "https://careers.dji.com/zh-CN/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "达梦数据库",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://sdata.zhiye.com/social",
+    "careersUrl": "https://www.dameng.com/about/join.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "当升科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus-recruitment/easpring/102152",
+    "careersUrl": "https://app.mokahr.com/campus-recruitment/easpring/102152",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "大润发",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://rt-mart.zhiye.com/",
+    "careersUrl": "https://rt-mart.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "大悦城",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.joycity.com/user/preTempJoinClause",
+    "careersUrl": "https://www.joycity.com/user/preTempJoinClause",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "德邦快递",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://deppon.zhiye.com/",
+    "careersUrl": "https://deppon.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "得到",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://igetcool.zhiye.com/campus",
+    "careersUrl": "https://igetcool.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "德方纳米",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://dynanonic.zhiye.com/",
+    "careersUrl": "https://dynanonic.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "德克士",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.dicos.com.cn/join/apply.html",
+    "careersUrl": "https://www.dicos.com.cn/join/apply.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "得物",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://jobs.ultraai.site/sources/dewu_campus",
+    "careersUrl": "https://jobs.ultraai.site/sources/dewu_campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "德业股份",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.deye.com.cn/join/campus.html",
+    "careersUrl": "https://www.deye.com.cn/join/campus.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "得一微电子",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://yeestor.zhiye.com/",
+    "careersUrl": "https://yeestor.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东方证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus_apply/dfzq/116289",
+    "careersUrl": "https://app.mokahr.com/campus_apply/dfzq/116289",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "电魂网络",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/social-recruitment/dianhun/55952",
+    "careersUrl": "https://app.mokahr.com/social-recruitment/dianhun/55952",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "叠纸",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://career.papegames.com/campus",
+    "careersUrl": "https://career.papegames.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "叠纸游戏",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://career.papegames.com/campus",
+    "careersUrl": "https://career.papegames.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "叮咚买菜",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://ddmc.zhiye.com/",
+    "careersUrl": "https://ddmc.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东方日升",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://risen.zhiye.com/",
+    "careersUrl": "https://risen.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东华软件",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://neusoft-campus.zhiye.com/",
+    "careersUrl": "https://neusoft-campus.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东软睿驰",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://reachauto.zhiye.com/login?goto=form%3F",
+    "careersUrl": "https://reachauto.zhiye.com/login?goto=form%3F",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东软医疗",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://neusoftmedical.zhiye.com/",
+    "careersUrl": "https://neusoftmedical.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东山精密",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://dsbj.zhiye.com/",
+    "careersUrl": "https://dsbj.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东吴证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://dwzq.zhiye.com/Campus",
+    "careersUrl": "https://dwzq.zhiye.com/Campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "斗鱼",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "http://zhaopin.douyu.com/campus",
+    "careersUrl": "http://zhaopin.douyu.com/campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "多氟多",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.dfdchem.com/recruitment.html",
+    "careersUrl": "https://www.dfdchem.com/recruitment.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "多益网络",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://xsjyzd.jmu.edu.cn/campus/view/id/996979",
+    "careersUrl": "https://xsjyzd.jmu.edu.cn/campus/view/id/996979",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "东方财富",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://zhaopin.eastmoney.com/social-recruitment/eastmoney/57970/",
+    "careersUrl": "https://zhaopin.eastmoney.com/social-recruitment/eastmoney/57970/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "恩捷股份",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.semcorp.com/about/join-us/recruitment-position/campus-recruitment",
+    "careersUrl": "https://www.semcorp.com/about/join-us/recruitment-position/campus-recruitment",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国投证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://wecruit.hotjob.cn/SU625d4a0b2f9d24287db127c8/pb/index.html#/",
+    "careersUrl": "https://wecruit.hotjob.cn/SU625d4a0b2f9d24287db127c8/pb/index.html#/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "进出口银行",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "http://www.eximbank.gov.cn/info/notice/recruit/",
+    "careersUrl": "http://www.eximbank.gov.cn/info/notice/recruit/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "方太",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://fotile.zhiye.com/campus",
+    "careersUrl": "https://fotile.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "方正证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://foundersc.zhiye.com/",
+    "careersUrl": "https://foundersc.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "番茄小说",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://jobs.bytedance.com/campus/position?type=2&keywords=%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4",
+    "careersUrl": "https://jobs.bytedance.com/campus/position?type=2&keywords=%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "帆软",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://join.fanruan.com/campus",
+    "careersUrl": "https://join.fanruan.com/campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "飞鹤",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.feihe.com/about/joinUs/",
+    "careersUrl": "https://www.feihe.com/about/joinUs/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "飞书",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hire.feishu.cn/",
+    "careersUrl": "https://hire.feishu.cn/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "非夕科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.flexiv.cn/join",
+    "careersUrl": "https://www.flexiv.cn/join",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "分贝通",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.fenbeitong.com/joinus.php",
+    "careersUrl": "https://www.fenbeitong.com/joinus.php",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "蜂巢能源",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://svolt.zhiye.com/campus/jobs",
+    "careersUrl": "https://svolt.zhiye.com/campus/jobs",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "风华高科",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "http://china-fenghuazp.zhiye.com/",
+    "careersUrl": "http://china-fenghuazp.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "烽火通信",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.fiberhome.com/joinus.html",
+    "careersUrl": "https://www.fiberhome.com/joinus.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "傅利叶智能",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.fftai.com/careers",
+    "careersUrl": "https://www.fftai.com/careers",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "富创精密",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://syamt.zhiye.com/",
+    "careersUrl": "https://syamt.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "敷尔佳",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hrbs-voolga-net.zhiye.com/campus/jobs",
+    "careersUrl": "https://hrbs-voolga-net.zhiye.com/campus/jobs",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "富国基金",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "http://htffund.zhiye.com/Campus",
+    "careersUrl": "http://htffund.zhiye.com/Campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "孚能科技",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://farasisenergy.zhiye.com/",
+    "careersUrl": "https://farasisenergy.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "孚能科技动力",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.farasis.com/index/contact-recruit/index.html",
+    "careersUrl": "https://www.farasis.com/index/contact-recruit/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "福斯特",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://voss.zhiye.com/campus",
+    "careersUrl": "https://voss.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "福田汽车",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://futurefoton.zhiye.com/campus",
+    "careersUrl": "https://www.foton.com.cn/webback/job/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "概伦电子",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://primarius.zhiye.com/",
+    "careersUrl": "https://primarius.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "银河通用",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.galbot.com/careers",
+    "careersUrl": "https://www.galbot.com/careers",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "赣锋锂业",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://ganfenglithium.zhiye.com/",
+    "careersUrl": "https://ganfenglithium.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "甘源食品",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.ganyuanfood.com/rczp",
+    "careersUrl": "https://www.ganyuanfood.com/rczp",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "高途",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus-recruitment/bjhl/102145",
+    "careersUrl": "https://app.mokahr.com/campus-recruitment/bjhl/102145",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "格林美",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.gem.com.cn/SchoolRecruitment/index.html",
+    "careersUrl": "https://www.gem.com.cn/SchoolRecruitment/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "广发基金",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gffunds.jobs.feishu.cn/index",
+    "careersUrl": "https://gffunds.jobs.feishu.cn/index",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "兆易创新",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus-recruitment/gigadevice/92215",
+    "careersUrl": "https://app.mokahr.com/campus-recruitment/gigadevice/92215",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "光大证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://ebscn.zhiye.com/Campus",
+    "careersUrl": "https://ebscn.zhiye.com/Campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "广汽传祺",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://wecruit.hotjob.cn/SU61407ecabef57c3b638d5e45/pb/index.html",
+    "careersUrl": "https://wecruit.hotjob.cn/SU61407ecabef57c3b638d5e45/pb/index.html",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "广汽集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gacrnd.zhiye.com/",
+    "careersUrl": "https://gacrnd.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "光线传媒",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://liteon.zhiye.com/campus",
+    "careersUrl": "https://liteon.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "广银理财",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://chinalife.zhiye.com/campus/detail?jobAdId=22b89947-1238-463e-ade1-a10f40e5ed17",
+    "careersUrl": "https://chinalife.zhiye.com/campus/detail?jobAdId=22b89947-1238-463e-ade1-a10f40e5ed17",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "观远数据",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://guandata.zhiye.com/",
+    "careersUrl": "https://guandata.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "固德威",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://career.shiep.edu.cn/campus/view/id/667391",
+    "careersUrl": "https://career.shiep.edu.cn/campus/view/id/667391",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "归创通桥",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://www.zyloxmedical.com/join-us",
+    "careersUrl": "https://www.zyloxmedical.com/join-us",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "古茗",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://app.mokahr.com/campus-recruitment/guming/39377",
+    "careersUrl": "https://app.mokahr.com/campus-recruitment/guming/39377",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国电南自",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "http://job.sgepri.sgcc.com.cn/nari-career-ui/homepage",
+    "careersUrl": "http://job.sgepri.sgcc.com.cn/nari-career-ui/homepage",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国金证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gjzq.zhiye.com/campus/?p=3%5E-1&c=3100&PageIndex=0",
+    "careersUrl": "https://gjzq.zhiye.com/campus/?p=3%5E-1&c=3100&PageIndex=0",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国联水产",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://glsc.zhiye.com/",
+    "careersUrl": "https://glsc.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国民技术",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://nsingtech.jobs.feishu.cn/campus",
+    "careersUrl": "https://nsingtech.jobs.feishu.cn/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国泰基金",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gtfund.zhiye.com/campus/jobs?LocId=%5B%7B%22id%22%3A%223100%22%2C%22label%22%3A%22%E4%B8%8A%E6%B5%B7%E5%B8%82%22%7D%5D",
+    "careersUrl": "https://gtfund.zhiye.com/campus/jobs?LocId=%5B%7B%22id%22%3A%223100%22%2C%22label%22%3A%22%E4%B8%8A%E6%B5%B7%E5%B8%82%22%7D%5D",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国信证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://guosen.zhiye.com/campus",
+    "careersUrl": "https://guosen.zhiye.com/campus/jobs",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国药集团",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gyzj.zhiye.com/",
+    "careersUrl": "https://gyzj.zhiye.com/",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "国元证券",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://gyzq.zhiye.com/",
+    "careersUrl": "https://gyzq.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "海尔",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://maker.haier.net/client/campus/index",
+    "careersUrl": "https://maker.haier.net/client/campus/index",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "海柔创新",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hairobotics.zhiye.com/campus",
+    "careersUrl": "https://hairobotics.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "海信",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hisense1.zhiye.com/campus",
+    "careersUrl": "https://jobs.hisense.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "海正药业",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hisunpharm.zhiye.com/campus",
+    "careersUrl": "https://hisunpharm.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": true,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "哈啰",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hellobike.zhiye.com/campus?p=1^11",
+    "careersUrl": "https://hellobike.zhiye.com/campus?p=1^11",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "瀚博半导体",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://vastaitech.zhiye.com/campus",
+    "careersUrl": "https://vastaitech.zhiye.com/campus",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "汉得信息",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://hand-china.zhiye.com/social/jobs",
+    "careersUrl": "https://hand-china.zhiye.com/social/jobs",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": true,
+    "status": "linked",
+    "importSource": "job_radar"
+  },
+  {
+    "name": "瀚高数据库",
+    "shortName": "",
+    "ownership": "private",
+    "ownershipDetail": "私企",
+    "industry": "other",
+    "sourceLists": [
+      "job_radar"
+    ],
+    "sourceUrl": "https://highgo.zhiye.com/",
+    "careersUrl": "https://highgo.zhiye.com/",
+    "linkType": "careers",
+    "intern": false,
+    "autumn": false,
+    "status": "linked",
+    "importSource": "job_radar"
+  }
+]

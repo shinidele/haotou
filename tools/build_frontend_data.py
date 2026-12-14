@@ -10,6 +10,10 @@ source_labels = {
     "sasac_central_soe": "国务院国资委央企名录",
     "private_top500": "2025 中国民营企业 500 强",
     "foreign_supplement": "重点外商投资企业补充名单",
+    "job_radar": "招聘日历补充",
+    "mofcom_supply_chain": "全国供应链创新与应用示范企业",
+    "ndrc_industry_education": "国家产教融合型企业",
+    "mofcom_culture_base": "国家文化产业示范基地",
 }
 ownership_labels = {"state": "央国企", "private": "私企", "foreign": "外企"}
 ownership_colors = {"state": "#B42318", "private": "#1D4ED8", "foreign": "#0F766E"}
@@ -56,10 +60,9 @@ payload = {
         "industries": len(industries),
         "ownership": 3,
         "updatedAt": "2026.12",
-        "note": "500 家全部有官方入口；%d 家核验通过，%d 家官网入口（HTTP 反爬/SSL），%d 家待复核。" % (
+        "note": "500 家全部直接链接招聘入口；%d 家 HTTP 核验通过，%d 家待复核。" % (
             sum(1 for c in companies if c.get("status") == "verified"),
-            sum(1 for c in companies if c.get("status") == "linked"),
-            sum(1 for c in companies if c.get("status") == "review"),
+            sum(1 for c in companies if c.get("status") in {"linked", "review"}),
         )
     }
 }

@@ -7,31 +7,31 @@
   },
   "byIndustry": {
     "defense": 8,
-    "electronics": 14,
-    "finance": 30,
-    "energy": 31,
+    "electronics": 12,
+    "finance": 22,
+    "energy": 30,
     "internet": 27,
     "auto": 16,
-    "manufacturing": 226,
-    "logistics": 18,
+    "manufacturing": 182,
+    "logistics": 17,
     "public": 1,
-    "consumer": 28,
+    "consumer": 26,
     "consulting": 13,
     "construction": 13,
-    "agriculture": 12,
-    "health": 24,
+    "agriculture": 11,
+    "health": 23,
     "culture": 10,
-    "other": 29
+    "other": 89
   },
   "withEntry": 500,
   "careers": 500,
   "officialHome": 0,
-  "verified": 482,
+  "verified": 422,
   "review": 0,
-  "linked": 18,
-  "httpLinks": 28,
-  "autumn": 272,
-  "intern": 86,
+  "linked": 78,
+  "httpLinks": 29,
+  "autumn": 284,
+  "intern": 125,
   "missing": 0,
   "sourceLists": {
     "sasac_central_soe": 55,
@@ -42,5 +42,5 @@
     "mofcom_culture_base": 6,
     "job_radar": 158
   },
-  "note": "500 家全部直达招聘页；482 家 HTTP 核验通过，18 家待人工复核；其中 158 家来自 job_radar 招聘日历。"
+  "note": "500 家全部直达招聘页；按 2026-12-14 招聘日历替换 60 家仅 3–4 个岗位的公司。"
 }
